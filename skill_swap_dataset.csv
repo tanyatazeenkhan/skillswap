@@ -1,0 +1,2161 @@
+﻿tutor,skill,category,wants,price_rs,rating,reviews,level
+Saad R.,Logo design: first steps,Design,Makeup,0,3.9,20,Beginner
+Faizan B.,Logo design: the basics,Design,Music,0,4.5,52,Beginner
+Rida H.,Logo design: guided start,Design,Language,0,3.9,58,Beginner
+Hira B.,Logo design: practice session,Design,Science,100,4.3,4,Intermediate
+Hira Z.,Logo design: mini project,Design,Language,150,4.5,7,Intermediate
+Hira A.,Logo design: fix common mistakes,Design,Science,100,4.8,3,Intermediate
+Saad T.,Logo design: advanced techniques,Design,Study,250,4.5,26,Advanced
+Taha B.,Logo design: masterclass,Design,Public Speaking,350,4.5,52,Advanced
+Umar T.,Logo design: portfolio coaching,Design,Repairs,200,3.9,23,Advanced
+Shahzaib H.,Poster design: first steps,Design,Writing,0,4.6,3,Beginner
+Noor S.,Poster design: the basics,Design,Public Speaking,0,4.9,27,Beginner
+Maryam H.,Poster design: guided start,Design,Accounting,0,4.0,23,Beginner
+Laiba K.,Poster design: practice session,Design,Math,50,4.4,5,Intermediate
+Zoya K.,Poster design: mini project,Design,Freelancing,100,5.0,46,Intermediate
+Areeba F.,Poster design: fix common mistakes,Design,Chess,0,4.2,32,Intermediate
+Ahmed B.,Poster design: advanced techniques,Design,Chess,300,4.5,26,Advanced
+Fatima Z.,Poster design: masterclass,Design,Writing,250,4.5,21,Advanced
+Hassan K.,Poster design: portfolio coaching,Design,Writing,300,4.6,4,Advanced
+Ahmed K.,Canva: first steps,Design,Makeup,0,4.5,4,Beginner
+Zoya K.,Canva: the basics,Design,Repairs,0,4.3,43,Beginner
+Fatima A.,Canva: guided start,Design,Marketing,0,4.2,42,Beginner
+Kashif A.,Canva: practice session,Design,Baking,150,4.7,7,Intermediate
+Hira R.,Canva: mini project,Design,Art,50,4.9,47,Intermediate
+Taha S.,Canva: fix common mistakes,Design,Art,100,4.5,5,Intermediate
+Areeba T.,Canva: advanced techniques,Design,Calligraphy,200,4.6,52,Advanced
+Amna H.,Canva: masterclass,Design,Stitching,250,3.9,43,Advanced
+Hira A.,Canva: portfolio coaching,Design,Writing,200,4.8,14,Advanced
+Iqra K.,Figma: first steps,Design,Coding,0,4.0,11,Beginner
+Fatima Z.,Figma: the basics,Design,Public Speaking,0,4.2,34,Beginner
+Rida Z.,Figma: guided start,Design,Makeup,0,4.6,8,Beginner
+Faizan R.,Figma: practice session,Design,Art,0,4.3,29,Intermediate
+Amna A.,Figma: mini project,Design,Baking,0,3.9,30,Intermediate
+Taha B.,Figma: fix common mistakes,Design,Photography,50,4.5,28,Intermediate
+Laiba F.,Figma: advanced techniques,Design,Science,150,0,0,Advanced
+Fatima Z.,Figma: masterclass,Design,Coding,150,3.9,60,Advanced
+Amna F.,Figma: portfolio coaching,Design,Makeup,200,4.1,39,Advanced
+Shahzaib M.,UI design: first steps,Design,Writing,0,3.9,22,Beginner
+Kashif S.,UI design: the basics,Design,Writing,0,4.4,54,Beginner
+Saad B.,UI design: guided start,Design,Fitness,0,4.2,5,Beginner
+Taha T.,UI design: practice session,Design,Coding,100,4.0,30,Intermediate
+Saad T.,UI design: mini project,Design,Coding,150,4.7,23,Intermediate
+Hassan K.,UI design: fix common mistakes,Design,Math,100,4.2,41,Intermediate
+Hira T.,UI design: advanced techniques,Design,Science,200,4.7,22,Advanced
+Hira Z.,UI design: masterclass,Design,Accounting,250,4.7,40,Advanced
+Hira R.,UI design: portfolio coaching,Design,Fitness,200,4.8,51,Advanced
+Rida S.,Illustrator: first steps,Design,Music,0,4.7,12,Beginner
+Iqra S.,Illustrator: the basics,Design,Calligraphy,0,4.0,1,Beginner
+Fatima S.,Illustrator: guided start,Design,Accounting,0,4.9,38,Beginner
+Hassan H.,Illustrator: practice session,Design,Study,100,4.1,23,Intermediate
+Danish S.,Illustrator: mini project,Design,Freelancing,50,5.0,21,Intermediate
+Ali S.,Illustrator: fix common mistakes,Design,Makeup,150,4.2,53,Intermediate
+Umar R.,Illustrator: advanced techniques,Design,Accounting,400,4.7,5,Advanced
+Taha R.,Illustrator: masterclass,Design,Accounting,200,4.6,30,Advanced
+Amna S.,Illustrator: portfolio coaching,Design,Art,150,4.7,51,Advanced
+Taha F.,Branding: first steps,Design,Stitching,0,3.8,5,Beginner
+Zoya F.,Branding: the basics,Design,Freelancing,0,4.8,37,Beginner
+Fatima F.,Branding: guided start,Design,Science,0,4.5,30,Beginner
+Umar T.,Branding: practice session,Design,Fitness,0,0,0,Intermediate
+Danish H.,Branding: mini project,Design,Coding,50,4.1,27,Intermediate
+Hira Z.,Branding: fix common mistakes,Design,Photography,100,4.1,32,Intermediate
+Saad A.,Branding: advanced techniques,Design,Fitness,300,4.2,53,Advanced
+Laiba T.,Branding: masterclass,Design,Gardening,300,4.8,42,Advanced
+Faizan F.,Branding: portfolio coaching,Design,Math,350,4.4,8,Advanced
+Zoya F.,Infographics: first steps,Design,Freelancing,0,3.8,55,Beginner
+Saad F.,Infographics: the basics,Design,Stitching,0,4.4,51,Beginner
+Umar T.,Infographics: guided start,Design,Language,0,4.2,46,Beginner
+Faizan S.,Infographics: practice session,Design,Accounting,150,4.7,33,Intermediate
+Hira H.,Infographics: mini project,Design,Calligraphy,150,3.9,3,Intermediate
+Zoya T.,Infographics: fix common mistakes,Design,Coding,0,4.7,32,Intermediate
+Noor Z.,Infographics: advanced techniques,Design,Math,150,4.5,28,Advanced
+Iqra S.,Infographics: masterclass,Design,Math,200,4.4,44,Advanced
+Hira T.,Infographics: portfolio coaching,Design,Pottery,300,4.9,32,Advanced
+Iqra T.,Python: first steps,Coding,Pottery,0,4.9,59,Beginner
+Zoya F.,Python: the basics,Coding,Gardening,0,3.9,53,Beginner
+Noor B.,Python: guided start,Coding,Crochet,0,4.1,28,Beginner
+Maryam B.,Python: practice session,Coding,Pottery,0,4.7,13,Intermediate
+Fatima F.,Python: mini project,Coding,Calligraphy,200,4.9,41,Intermediate
+Umar R.,Python: fix common mistakes,Coding,Pottery,100,4.4,14,Intermediate
+Hira F.,Python: advanced techniques,Coding,Repairs,400,4.3,53,Advanced
+Noor R.,Python: masterclass,Coding,Baking,350,4.2,25,Advanced
+Fatima A.,Python: portfolio coaching,Coding,Photography,150,4.5,46,Advanced
+Ali R.,C++: first steps,Coding,Photography,0,4.4,28,Beginner
+Rida B.,C++: the basics,Coding,Study,0,5.0,18,Beginner
+Hira B.,C++: guided start,Coding,Video,0,4.1,50,Beginner
+Taha K.,C++: practice session,Coding,Chess,0,4.0,57,Intermediate
+Iqra R.,C++: mini project,Coding,Stitching,100,4.4,54,Intermediate
+Kashif M.,C++: fix common mistakes,Coding,Video,150,4.1,36,Intermediate
+Areeba B.,C++: advanced techniques,Coding,Calligraphy,400,4.9,11,Advanced
+Iqra B.,C++: masterclass,Coding,Freelancing,400,4.8,5,Advanced
+Umar S.,C++: portfolio coaching,Coding,Design,150,4.2,16,Advanced
+Areeba K.,Java: first steps,Coding,Freelancing,0,4.0,35,Beginner
+Hira B.,Java: the basics,Coding,Embroidery,0,4.1,33,Beginner
+Danish K.,Java: guided start,Coding,Makeup,0,4.2,11,Beginner
+Zoya T.,Java: practice session,Coding,Crochet,50,4.0,18,Intermediate
+Ali K.,Java: mini project,Coding,Language,100,3.8,51,Intermediate
+Faizan H.,Java: fix common mistakes,Coding,Math,200,4.4,32,Intermediate
+Areeba S.,Java: advanced techniques,Coding,Science,300,4.8,6,Advanced
+Maryam H.,Java: masterclass,Coding,Cooking,300,4.2,32,Advanced
+Saad R.,Java: portfolio coaching,Coding,Music,400,5.0,46,Advanced
+Saad A.,Web development: first steps,Coding,Video,0,4.6,53,Beginner
+Iqra R.,Web development: the basics,Coding,Embroidery,0,3.9,56,Beginner
+Amna T.,Web development: guided start,Coding,Crochet,0,5.0,42,Beginner
+Maryam A.,Web development: practice session,Coding,Marketing,150,4.0,15,Intermediate
+Ali K.,Web development: mini project,Coding,Music,100,5.0,28,Intermediate
+Hira A.,Web development: fix common mistakes,Coding,Pottery,150,4.2,20,Intermediate
+Ali M.,Web development: advanced techniques,Coding,Art,250,3.9,11,Advanced
+Danish H.,Web development: masterclass,Coding,Math,250,4.7,32,Advanced
+Hassan F.,Web development: portfolio coaching,Coding,Art,150,4.5,16,Advanced
+Ali K.,JavaScript: first steps,Coding,Mehndi,0,4.6,25,Beginner
+Laiba T.,JavaScript: the basics,Coding,Woodwork,0,4.7,5,Beginner
+Shahzaib R.,JavaScript: guided start,Coding,Chess,0,4.2,42,Beginner
+Maryam Z.,JavaScript: practice session,Coding,Makeup,100,4.0,9,Intermediate
+Rida R.,JavaScript: mini project,Coding,Fitness,200,4.6,57,Intermediate
+Rida T.,JavaScript: fix common mistakes,Coding,Public Speaking,150,4.8,8,Intermediate
+Laiba H.,JavaScript: advanced techniques,Coding,Video,150,3.8,52,Advanced
+Fatima B.,JavaScript: masterclass,Coding,Art,200,4.8,40,Advanced
+Ali T.,JavaScript: portfolio coaching,Coding,Crochet,350,4.1,3,Advanced
+Ali S.,App development: first steps,Coding,Accounting,0,3.9,16,Beginner
+Rida T.,App development: the basics,Coding,Video,0,4.6,59,Beginner
+Kashif K.,App development: guided start,Coding,Accounting,0,3.9,4,Beginner
+Danish H.,App development: practice session,Coding,Fitness,100,4.6,15,Intermediate
+Amna B.,App development: mini project,Coding,Writing,100,4.9,31,Intermediate
+Ahmed Z.,App development: fix common mistakes,Coding,Makeup,100,4.6,49,Intermediate
+Saad M.,App development: advanced techniques,Coding,Calligraphy,150,4.6,38,Advanced
+Shahzaib Z.,App development: masterclass,Coding,Stitching,400,3.8,19,Advanced
+Iqra B.,App development: portfolio coaching,Coding,Repairs,150,4.1,31,Advanced
+Maryam T.,SQL: first steps,Coding,Mehndi,0,4.4,31,Beginner
+Umar T.,SQL: the basics,Coding,Baking,0,4.2,29,Beginner
+Kashif A.,SQL: guided start,Coding,Mehndi,0,4.4,5,Beginner
+Iqra R.,SQL: practice session,Coding,Baking,150,4.9,28,Intermediate
+Laiba B.,SQL: mini project,Coding,Stitching,50,4.7,4,Intermediate
+Fatima F.,SQL: fix common mistakes,Coding,Freelancing,100,4.8,60,Intermediate
+Umar M.,SQL: advanced techniques,Coding,Cooking,350,4.4,17,Advanced
+Ali F.,SQL: masterclass,Coding,Design,300,4.9,25,Advanced
+Amna K.,SQL: portfolio coaching,Coding,Fitness,400,4.0,28,Advanced
+Amna M.,Git: first steps,Coding,Study,0,4.8,22,Beginner
+Noor M.,Git: the basics,Coding,Data,0,0,0,Beginner
+Umar H.,Git: guided start,Coding,Repairs,0,3.8,25,Beginner
+Iqra M.,Git: practice session,Coding,Video,200,4.3,18,Intermediate
+Fatima R.,Git: mini project,Coding,Chess,150,4.1,4,Intermediate
+Umar A.,Git: fix common mistakes,Coding,Data,0,4.6,17,Intermediate
+Saad H.,Git: advanced techniques,Coding,Calligraphy,400,4.3,59,Advanced
+Fatima R.,Git: masterclass,Coding,Pottery,250,3.8,12,Advanced
+Faizan T.,Git: portfolio coaching,Coding,Baking,400,4.7,25,Advanced
+Areeba S.,Spoken English: first steps,Language,Freelancing,0,4.7,3,Beginner
+Maryam S.,Spoken English: the basics,Language,Coding,0,4.9,41,Beginner
+Saad F.,Spoken English: guided start,Language,Writing,0,4.3,35,Beginner
+Iqra K.,Spoken English: practice session,Language,Art,100,4.6,19,Intermediate
+Faizan R.,Spoken English: mini project,Language,Study,100,4.0,30,Intermediate
+Danish T.,Spoken English: fix common mistakes,Language,Pottery,50,4.8,4,Intermediate
+Zoya M.,Spoken English: advanced techniques,Language,Chess,350,4.3,14,Advanced
+Danish H.,Spoken English: masterclass,Language,Video,200,4.0,35,Advanced
+Noor H.,Spoken English: portfolio coaching,Language,Music,350,4.1,5,Advanced
+Danish A.,IELTS: first steps,Language,Fitness,0,4.8,36,Beginner
+Areeba T.,IELTS: the basics,Language,Baking,0,4.3,24,Beginner
+Ahmed S.,IELTS: guided start,Language,Calligraphy,0,4.5,21,Beginner
+Rida T.,IELTS: practice session,Language,Makeup,100,4.7,8,Intermediate
+Iqra H.,IELTS: mini project,Language,Art,50,4.3,5,Intermediate
+Maryam A.,IELTS: fix common mistakes,Language,Stitching,100,3.8,27,Intermediate
+Kashif Z.,IELTS: advanced techniques,Language,Writing,400,3.8,48,Advanced
+Rida S.,IELTS: masterclass,Language,Marketing,300,4.1,59,Advanced
+Saad F.,IELTS: portfolio coaching,Language,Math,150,5.0,14,Advanced
+Zoya B.,Urdu writing: first steps,Language,Science,0,4.7,6,Beginner
+Saad H.,Urdu writing: the basics,Language,Public Speaking,0,0,0,Beginner
+Ahmed K.,Urdu writing: guided start,Language,Stitching,0,4.6,58,Beginner
+Areeba B.,Urdu writing: practice session,Language,Study,150,3.9,40,Intermediate
+Laiba H.,Urdu writing: mini project,Language,Art,150,4.1,60,Intermediate
+Ali T.,Urdu writing: fix common mistakes,Language,Mehndi,150,0,0,Intermediate
+Noor H.,Urdu writing: advanced techniques,Language,Writing,300,4.4,17,Advanced
+Ali R.,Urdu writing: masterclass,Language,Repairs,350,4.6,15,Advanced
+Danish S.,Urdu writing: portfolio coaching,Language,Pottery,150,4.6,1,Advanced
+Hassan K.,Arabic: first steps,Language,Cooking,0,4.6,26,Beginner
+Fatima H.,Arabic: the basics,Language,Writing,0,3.8,59,Beginner
+Areeba M.,Arabic: guided start,Language,Crochet,0,4.3,21,Beginner
+Maryam T.,Arabic: practice session,Language,Video,0,4.0,51,Intermediate
+Danish H.,Arabic: mini project,Language,Marketing,50,4.1,19,Intermediate
+Shahzaib S.,Arabic: fix common mistakes,Language,Freelancing,100,4.0,6,Intermediate
+Areeba A.,Arabic: advanced techniques,Language,Freelancing,200,4.0,31,Advanced
+Danish A.,Arabic: masterclass,Language,Freelancing,300,4.0,3,Advanced
+Ahmed F.,Arabic: portfolio coaching,Language,Art,150,4.3,45,Advanced
+Noor B.,Chinese: first steps,Language,Video,0,4.9,45,Beginner
+Danish F.,Chinese: the basics,Language,Makeup,0,4.9,21,Beginner
+Zoya A.,Chinese: guided start,Language,Mehndi,0,4.6,47,Beginner
+Fatima M.,Chinese: practice session,Language,Marketing,100,4.0,53,Intermediate
+Iqra B.,Chinese: mini project,Language,Music,0,4.3,5,Intermediate
+Danish R.,Chinese: fix common mistakes,Language,Music,0,4.7,35,Intermediate
+Areeba B.,Chinese: advanced techniques,Language,Coding,250,4.6,52,Advanced
+Faizan S.,Chinese: masterclass,Language,Baking,200,4.2,23,Advanced
+Kashif A.,Chinese: portfolio coaching,Language,Makeup,400,4.3,57,Advanced
+Amna A.,German: first steps,Language,Art,0,3.8,51,Beginner
+Ahmed K.,German: the basics,Language,Baking,0,4.7,4,Beginner
+Shahzaib M.,German: guided start,Language,Music,0,4.1,57,Beginner
+Iqra M.,German: practice session,Language,Calligraphy,150,4.2,2,Intermediate
+Shahzaib B.,German: mini project,Language,Design,200,4.8,48,Intermediate
+Zoya R.,German: fix common mistakes,Language,Accounting,0,4.1,30,Intermediate
+Kashif F.,German: advanced techniques,Language,Writing,300,4.0,52,Advanced
+Saad Z.,German: masterclass,Language,Cooking,400,4.2,19,Advanced
+Fatima Z.,German: portfolio coaching,Language,Video,250,4.4,29,Advanced
+Taha H.,Punjabi: first steps,Language,Gardening,0,3.9,25,Beginner
+Kashif T.,Punjabi: the basics,Language,Science,0,4.2,2,Beginner
+Umar B.,Punjabi: guided start,Language,Calligraphy,0,4.5,27,Beginner
+Areeba S.,Punjabi: practice session,Language,Repairs,50,5.0,6,Intermediate
+Saad R.,Punjabi: mini project,Language,Marketing,50,4.5,14,Intermediate
+Faizan B.,Punjabi: fix common mistakes,Language,Chess,200,4.8,15,Intermediate
+Laiba K.,Punjabi: advanced techniques,Language,Music,250,4.1,17,Advanced
+Zoya H.,Punjabi: masterclass,Language,Embroidery,250,4.1,12,Advanced
+Laiba H.,Punjabi: portfolio coaching,Language,Photography,200,3.9,18,Advanced
+Hira T.,Turkish: first steps,Language,Math,0,4.1,16,Beginner
+Umar S.,Turkish: the basics,Language,Coding,0,3.9,51,Beginner
+Hira S.,Turkish: guided start,Language,Music,0,3.8,30,Beginner
+Umar A.,Turkish: practice session,Language,Baking,100,4.5,14,Intermediate
+Hassan M.,Turkish: mini project,Language,Math,150,4.8,12,Intermediate
+Iqra A.,Turkish: fix common mistakes,Language,Study,100,4.6,38,Intermediate
+Fatima H.,Turkish: advanced techniques,Language,Coding,400,4.2,39,Advanced
+Danish K.,Turkish: masterclass,Language,Coding,200,4.5,2,Advanced
+Danish A.,Turkish: portfolio coaching,Language,Data,400,4.2,58,Advanced
+Fatima F.,CapCut: first steps,Video,Freelancing,0,4.2,43,Beginner
+Ahmed S.,CapCut: the basics,Video,Science,0,4.4,13,Beginner
+Umar R.,CapCut: guided start,Video,Crochet,0,4.5,26,Beginner
+Hassan F.,CapCut: practice session,Video,Art,200,4.6,34,Intermediate
+Maryam R.,CapCut: mini project,Video,Coding,100,4.2,18,Intermediate
+Fatima R.,CapCut: fix common mistakes,Video,Gardening,150,3.8,56,Intermediate
+Danish R.,CapCut: advanced techniques,Video,Fitness,250,4.3,41,Advanced
+Taha R.,CapCut: masterclass,Video,Study,150,4.8,27,Advanced
+Fatima S.,CapCut: portfolio coaching,Video,Chess,300,4.0,36,Advanced
+Ahmed T.,Premiere Pro: first steps,Video,Stitching,0,0,0,Beginner
+Amna B.,Premiere Pro: the basics,Video,Public Speaking,0,4.5,41,Beginner
+Rida F.,Premiere Pro: guided start,Video,Stitching,0,4.2,23,Beginner
+Taha B.,Premiere Pro: practice session,Video,Study,50,4.3,33,Intermediate
+Saad A.,Premiere Pro: mini project,Video,Writing,50,4.2,19,Intermediate
+Amna B.,Premiere Pro: fix common mistakes,Video,Pottery,150,4.7,59,Intermediate
+Taha H.,Premiere Pro: advanced techniques,Video,Freelancing,400,4.3,52,Advanced
+Kashif F.,Premiere Pro: masterclass,Video,Public Speaking,200,4.1,53,Advanced
+Rida F.,Premiere Pro: portfolio coaching,Video,Art,300,4.2,60,Advanced
+Hira H.,Reels: first steps,Video,Coding,0,4.9,9,Beginner
+Ahmed M.,Reels: the basics,Video,Study,0,4.3,53,Beginner
+Faizan K.,Reels: guided start,Video,Makeup,0,4.3,29,Beginner
+Areeba R.,Reels: practice session,Video,Crochet,150,4.2,15,Intermediate
+Taha A.,Reels: mini project,Video,Design,150,4.5,28,Intermediate
+Hira S.,Reels: fix common mistakes,Video,Chess,100,4.5,29,Intermediate
+Taha S.,Reels: advanced techniques,Video,Art,300,3.9,53,Advanced
+Areeba M.,Reels: masterclass,Video,Language,200,4.8,22,Advanced
+Ahmed A.,Reels: portfolio coaching,Video,Makeup,350,4.0,32,Advanced
+Noor T.,YouTube editing: first steps,Video,Language,0,3.9,59,Beginner
+Amna F.,YouTube editing: the basics,Video,Design,0,4.8,32,Beginner
+Umar H.,YouTube editing: guided start,Video,Stitching,0,5.0,39,Beginner
+Taha H.,YouTube editing: practice session,Video,Language,100,4.8,18,Intermediate
+Iqra F.,YouTube editing: mini project,Video,Photography,150,4.9,48,Intermediate
+Zoya F.,YouTube editing: fix common mistakes,Video,Calligraphy,100,4.4,57,Intermediate
+Laiba K.,YouTube editing: advanced techniques,Video,Freelancing,300,4.4,13,Advanced
+Ahmed H.,YouTube editing: masterclass,Video,Embroidery,250,4.3,23,Advanced
+Iqra M.,YouTube editing: portfolio coaching,Video,Pottery,400,4.3,59,Advanced
+Iqra B.,Animation: first steps,Video,Chess,0,4.4,50,Beginner
+Fatima S.,Animation: the basics,Video,Science,0,4.4,40,Beginner
+Umar K.,Animation: guided start,Video,Science,0,4.6,44,Beginner
+Fatima K.,Animation: practice session,Video,Art,100,5.0,47,Intermediate
+Fatima M.,Animation: mini project,Video,Chess,150,3.9,9,Intermediate
+Shahzaib A.,Animation: fix common mistakes,Video,Mehndi,50,4.8,11,Intermediate
+Laiba M.,Animation: advanced techniques,Video,Fitness,250,3.8,19,Advanced
+Saad K.,Animation: masterclass,Video,Freelancing,150,4.6,14,Advanced
+Fatima A.,Animation: portfolio coaching,Video,Stitching,300,4.4,32,Advanced
+Ahmed A.,Motion graphics: first steps,Video,Coding,0,3.8,39,Beginner
+Maryam B.,Motion graphics: the basics,Video,Math,0,4.2,22,Beginner
+Areeba Z.,Motion graphics: guided start,Video,Mehndi,0,4.5,14,Beginner
+Shahzaib S.,Motion graphics: practice session,Video,Embroidery,50,4.0,23,Intermediate
+Saad S.,Motion graphics: mini project,Video,Study,50,3.9,45,Intermediate
+Iqra R.,Motion graphics: fix common mistakes,Video,Accounting,50,4.1,55,Intermediate
+Faizan M.,Motion graphics: advanced techniques,Video,Freelancing,150,4.6,3,Advanced
+Rida S.,Motion graphics: masterclass,Video,Cooking,300,4.0,38,Advanced
+Ahmed T.,Motion graphics: portfolio coaching,Video,Design,150,4.3,2,Advanced
+Taha A.,Subtitling: first steps,Video,Chess,0,3.9,15,Beginner
+Faizan H.,Subtitling: the basics,Video,Stitching,0,4.3,39,Beginner
+Shahzaib T.,Subtitling: guided start,Video,Makeup,0,4.6,33,Beginner
+Rida K.,Subtitling: practice session,Video,Language,150,4.2,11,Intermediate
+Kashif T.,Subtitling: mini project,Video,Design,0,4.3,56,Intermediate
+Zoya B.,Subtitling: fix common mistakes,Video,Fitness,100,4.6,47,Intermediate
+Umar K.,Subtitling: advanced techniques,Video,Cooking,200,4.6,14,Advanced
+Iqra A.,Subtitling: masterclass,Video,Calligraphy,150,4.6,21,Advanced
+Rida K.,Subtitling: portfolio coaching,Video,Mehndi,400,4.6,27,Advanced
+Danish B.,Storyboarding: first steps,Video,Pottery,0,4.4,57,Beginner
+Iqra H.,Storyboarding: the basics,Video,Data,0,4.7,10,Beginner
+Taha M.,Storyboarding: guided start,Video,Baking,0,4.9,60,Beginner
+Hira R.,Storyboarding: practice session,Video,Woodwork,100,4.6,38,Intermediate
+Faizan S.,Storyboarding: mini project,Video,Writing,200,4.8,42,Intermediate
+Ali R.,Storyboarding: fix common mistakes,Video,Fitness,200,0,0,Intermediate
+Maryam H.,Storyboarding: advanced techniques,Video,Art,200,4.5,36,Advanced
+Taha F.,Storyboarding: masterclass,Video,Coding,150,3.8,36,Advanced
+Taha M.,Storyboarding: portfolio coaching,Video,Stitching,150,4.6,39,Advanced
+Ahmed F.,Excel: first steps,Study,Repairs,0,4.6,1,Beginner
+Hassan A.,Excel: the basics,Study,Language,0,4.8,2,Beginner
+Fatima H.,Excel: guided start,Study,Data,0,4.9,48,Beginner
+Hassan R.,Excel: practice session,Study,Video,150,4.1,57,Intermediate
+Ahmed A.,Excel: mini project,Study,Woodwork,50,4.9,7,Intermediate
+Maryam S.,Excel: fix common mistakes,Study,Video,200,4.0,5,Intermediate
+Maryam M.,Excel: advanced techniques,Study,Photography,400,4.3,13,Advanced
+Iqra K.,Excel: masterclass,Study,Coding,150,4.7,22,Advanced
+Noor Z.,Excel: portfolio coaching,Study,Math,250,4.4,58,Advanced
+Shahzaib A.,Note taking: first steps,Study,Accounting,0,4.3,18,Beginner
+Rida B.,Note taking: the basics,Study,Music,0,4.4,27,Beginner
+Faizan Z.,Note taking: guided start,Study,Baking,0,4.7,3,Beginner
+Maryam F.,Note taking: practice session,Study,Gardening,0,3.8,36,Intermediate
+Ahmed A.,Note taking: mini project,Study,Music,50,4.4,18,Intermediate
+Taha S.,Note taking: fix common mistakes,Study,Public Speaking,100,4.2,44,Intermediate
+Laiba F.,Note taking: advanced techniques,Study,Mehndi,350,4.8,16,Advanced
+Kashif F.,Note taking: masterclass,Study,Video,400,4.9,14,Advanced
+Faizan B.,Note taking: portfolio coaching,Study,Makeup,150,4.2,31,Advanced
+Amna R.,Research: first steps,Study,Pottery,0,4.9,6,Beginner
+Areeba A.,Research: the basics,Study,Music,0,4.0,5,Beginner
+Areeba T.,Research: guided start,Study,Math,0,4.0,16,Beginner
+Zoya F.,Research: practice session,Study,Science,200,4.5,14,Intermediate
+Shahzaib A.,Research: mini project,Study,Music,200,4.5,48,Intermediate
+Zoya T.,Research: fix common mistakes,Study,Fitness,150,4.2,9,Intermediate
+Iqra Z.,Research: advanced techniques,Study,Cooking,300,4.0,28,Advanced
+Hira T.,Research: masterclass,Study,Baking,300,4.1,41,Advanced
+Shahzaib F.,Research: portfolio coaching,Study,Fitness,400,4.0,52,Advanced
+Noor Z.,Presentations: first steps,Study,Math,0,4.2,15,Beginner
+Noor H.,Presentations: the basics,Study,Calligraphy,0,5.0,15,Beginner
+Umar F.,Presentations: guided start,Study,Crochet,0,3.9,46,Beginner
+Saad K.,Presentations: practice session,Study,Fitness,100,4.2,9,Intermediate
+Umar B.,Presentations: mini project,Study,Calligraphy,100,4.0,12,Intermediate
+Ahmed A.,Presentations: fix common mistakes,Study,Art,100,4.8,29,Intermediate
+Hira T.,Presentations: advanced techniques,Study,Makeup,300,4.2,44,Advanced
+Iqra Z.,Presentations: masterclass,Study,Fitness,150,4.3,9,Advanced
+Areeba Z.,Presentations: portfolio coaching,Study,Public Speaking,400,4.7,15,Advanced
+Hira Z.,Exam planning: first steps,Study,Woodwork,0,4.1,26,Beginner
+Umar S.,Exam planning: the basics,Study,Gardening,0,4.2,11,Beginner
+Umar R.,Exam planning: guided start,Study,Cooking,0,4.7,40,Beginner
+Taha K.,Exam planning: practice session,Study,Woodwork,200,4.3,45,Intermediate
+Shahzaib R.,Exam planning: mini project,Study,Math,100,4.6,1,Intermediate
+Noor A.,Exam planning: fix common mistakes,Study,Art,50,4.8,57,Intermediate
+Iqra T.,Exam planning: advanced techniques,Study,Baking,150,4.0,2,Advanced
+Fatima B.,Exam planning: masterclass,Study,Woodwork,200,4.5,33,Advanced
+Kashif T.,Exam planning: portfolio coaching,Study,Design,350,4.6,13,Advanced
+Fatima T.,Referencing: first steps,Study,Photography,0,4.3,53,Beginner
+Zoya H.,Referencing: the basics,Study,Crochet,0,4.0,60,Beginner
+Umar Z.,Referencing: guided start,Study,Music,0,4.6,32,Beginner
+Amna R.,Referencing: practice session,Study,Coding,100,3.8,17,Intermediate
+Areeba M.,Referencing: mini project,Study,Public Speaking,100,4.1,58,Intermediate
+Amna T.,Referencing: fix common mistakes,Study,Cooking,50,5.0,19,Intermediate
+Danish F.,Referencing: advanced techniques,Study,Stitching,300,4.9,29,Advanced
+Danish S.,Referencing: masterclass,Study,Makeup,150,4.5,51,Advanced
+Saad M.,Referencing: portfolio coaching,Study,Crochet,200,4.6,52,Advanced
+Areeba S.,Word formatting: first steps,Study,Mehndi,0,4.7,52,Beginner
+Saad S.,Word formatting: the basics,Study,Music,0,4.7,41,Beginner
+Iqra R.,Word formatting: guided start,Study,Crochet,0,4.1,14,Beginner
+Taha S.,Word formatting: practice session,Study,Design,100,4.8,43,Intermediate
+Hira K.,Word formatting: mini project,Study,Photography,100,4.4,22,Intermediate
+Hassan M.,Word formatting: fix common mistakes,Study,Stitching,100,4.9,39,Intermediate
+Hassan Z.,Word formatting: advanced techniques,Study,Pottery,300,4.2,3,Advanced
+Fatima Z.,Word formatting: masterclass,Study,Design,200,4.6,33,Advanced
+Hassan K.,Word formatting: portfolio coaching,Study,Calligraphy,200,4.5,60,Advanced
+Saad H.,Time management: first steps,Study,Embroidery,0,4.7,37,Beginner
+Saad H.,Time management: the basics,Study,Pottery,0,4.3,22,Beginner
+Taha Z.,Time management: guided start,Study,Pottery,0,4.6,34,Beginner
+Faizan K.,Time management: practice session,Study,Baking,0,4.4,42,Intermediate
+Hassan S.,Time management: mini project,Study,Crochet,50,4.9,33,Intermediate
+Iqra R.,Time management: fix common mistakes,Study,Cooking,150,4.8,7,Intermediate
+Faizan A.,Time management: advanced techniques,Study,Writing,300,4.4,31,Advanced
+Kashif H.,Time management: masterclass,Study,Writing,200,4.0,44,Advanced
+Ali F.,Time management: portfolio coaching,Study,Data,350,4.2,55,Advanced
+Laiba S.,Hand sewing: first steps,Stitching,Crochet,0,4.2,44,Beginner
+Fatima R.,Hand sewing: the basics,Stitching,Gardening,0,5.0,29,Beginner
+Hassan F.,Hand sewing: guided start,Stitching,Makeup,0,4.2,43,Beginner
+Ali Z.,Hand sewing: practice session,Stitching,Coding,200,4.6,1,Intermediate
+Umar T.,Hand sewing: mini project,Stitching,Writing,100,4.4,51,Intermediate
+Danish R.,Hand sewing: fix common mistakes,Stitching,Makeup,50,4.0,2,Intermediate
+Fatima M.,Hand sewing: advanced techniques,Stitching,Writing,150,4.7,55,Advanced
+Danish K.,Hand sewing: masterclass,Stitching,Gardening,350,4.2,49,Advanced
+Ahmed K.,Hand sewing: portfolio coaching,Stitching,Mehndi,250,4.2,35,Advanced
+Amna M.,Kurta stitching: first steps,Stitching,Math,0,5.0,31,Beginner
+Rida M.,Kurta stitching: the basics,Stitching,Baking,0,4.6,55,Beginner
+Umar M.,Kurta stitching: guided start,Stitching,Baking,0,4.2,50,Beginner
+Laiba B.,Kurta stitching: practice session,Stitching,Accounting,100,5.0,8,Intermediate
+Faizan R.,Kurta stitching: mini project,Stitching,Science,100,4.5,46,Intermediate
+Umar A.,Kurta stitching: fix common mistakes,Stitching,Coding,100,4.0,19,Intermediate
+Ahmed T.,Kurta stitching: advanced techniques,Stitching,Science,300,4.5,38,Advanced
+Shahzaib B.,Kurta stitching: masterclass,Stitching,Baking,350,3.8,9,Advanced
+Taha B.,Kurta stitching: portfolio coaching,Stitching,Crochet,400,4.0,29,Advanced
+Areeba B.,Pattern cutting: first steps,Stitching,Makeup,0,3.8,2,Beginner
+Saad K.,Pattern cutting: the basics,Stitching,Science,0,4.7,55,Beginner
+Maryam F.,Pattern cutting: guided start,Stitching,Gardening,0,3.8,55,Beginner
+Laiba Z.,Pattern cutting: practice session,Stitching,Coding,0,4.4,27,Intermediate
+Umar R.,Pattern cutting: mini project,Stitching,Public Speaking,150,4.6,2,Intermediate
+Hassan A.,Pattern cutting: fix common mistakes,Stitching,Crochet,100,4.3,28,Intermediate
+Saad S.,Pattern cutting: advanced techniques,Stitching,Chess,350,4.3,60,Advanced
+Kashif H.,Pattern cutting: masterclass,Stitching,Pottery,150,4.0,5,Advanced
+Ali A.,Pattern cutting: portfolio coaching,Stitching,Crochet,150,4.6,27,Advanced
+Hassan H.,Alterations: first steps,Stitching,Woodwork,0,3.9,54,Beginner
+Ali K.,Alterations: the basics,Stitching,Fitness,0,4.5,30,Beginner
+Taha A.,Alterations: guided start,Stitching,Music,0,4.7,28,Beginner
+Saad B.,Alterations: practice session,Stitching,Mehndi,200,4.6,44,Intermediate
+Zoya K.,Alterations: mini project,Stitching,Coding,200,4.7,31,Intermediate
+Ali Z.,Alterations: fix common mistakes,Stitching,Language,0,4.3,3,Intermediate
+Shahzaib F.,Alterations: advanced techniques,Stitching,Woodwork,250,4.8,46,Advanced
+Noor M.,Alterations: masterclass,Stitching,Public Speaking,350,4.7,3,Advanced
+Taha F.,Alterations: portfolio coaching,Stitching,Accounting,300,3.9,43,Advanced
+Taha R.,Machine sewing: first steps,Stitching,Writing,0,4.3,41,Beginner
+Zoya K.,Machine sewing: the basics,Stitching,Accounting,0,4.7,50,Beginner
+Maryam K.,Machine sewing: guided start,Stitching,Coding,0,4.5,21,Beginner
+Shahzaib M.,Machine sewing: practice session,Stitching,Woodwork,200,4.5,45,Intermediate
+Saad Z.,Machine sewing: mini project,Stitching,Data,0,4.2,53,Intermediate
+Hira R.,Machine sewing: fix common mistakes,Stitching,Art,100,4.6,56,Intermediate
+Hira S.,Machine sewing: advanced techniques,Stitching,Mehndi,350,4.6,49,Advanced
+Iqra R.,Machine sewing: masterclass,Stitching,Embroidery,250,4.5,16,Advanced
+Saad Z.,Machine sewing: portfolio coaching,Stitching,Study,150,4.1,18,Advanced
+Faizan S.,Shalwar stitching: first steps,Stitching,Music,0,4.4,54,Beginner
+Faizan S.,Shalwar stitching: the basics,Stitching,Accounting,0,4.3,34,Beginner
+Hira K.,Shalwar stitching: guided start,Stitching,Freelancing,0,3.9,50,Beginner
+Danish K.,Shalwar stitching: practice session,Stitching,Public Speaking,100,4.7,29,Intermediate
+Faizan B.,Shalwar stitching: mini project,Stitching,Science,100,4.8,29,Intermediate
+Amna Z.,Shalwar stitching: fix common mistakes,Stitching,Math,0,4.9,14,Intermediate
+Kashif T.,Shalwar stitching: advanced techniques,Stitching,Public Speaking,350,4.0,20,Advanced
+Hassan F.,Shalwar stitching: masterclass,Stitching,Accounting,200,4.6,12,Advanced
+Laiba M.,Shalwar stitching: portfolio coaching,Stitching,Art,250,4.7,36,Advanced
+Saad H.,Button and zip fixing: first steps,Stitching,Coding,0,4.9,54,Beginner
+Fatima B.,Button and zip fixing: the basics,Stitching,Music,0,4.6,31,Beginner
+Hassan F.,Button and zip fixing: guided start,Stitching,Photography,0,4.5,50,Beginner
+Rida Z.,Button and zip fixing: practice session,Stitching,Design,100,3.9,17,Intermediate
+Laiba S.,Button and zip fixing: mini project,Stitching,Public Speaking,50,4.5,55,Intermediate
+Iqra R.,Button and zip fixing: fix common mistakes,Stitching,Video,100,4.9,59,Intermediate
+Shahzaib F.,Button and zip fixing: advanced techniques,Stitching,Calligraphy,350,4.8,52,Advanced
+Taha R.,Button and zip fixing: masterclass,Stitching,Language,250,3.8,12,Advanced
+Fatima S.,Button and zip fixing: portfolio coaching,Stitching,Writing,150,4.9,35,Advanced
+Hassan Z.,Kids clothing: first steps,Stitching,Makeup,0,4.3,58,Beginner
+Hassan K.,Kids clothing: the basics,Stitching,Photography,0,4.5,7,Beginner
+Hassan T.,Kids clothing: guided start,Stitching,Art,0,4.0,41,Beginner
+Hira H.,Kids clothing: practice session,Stitching,Embroidery,50,3.8,23,Intermediate
+Fatima A.,Kids clothing: mini project,Stitching,Pottery,100,4.5,60,Intermediate
+Ahmed K.,Kids clothing: fix common mistakes,Stitching,Accounting,0,4.4,53,Intermediate
+Kashif A.,Kids clothing: advanced techniques,Stitching,Video,400,4.0,41,Advanced
+Danish K.,Kids clothing: masterclass,Stitching,Public Speaking,150,4.5,60,Advanced
+Kashif M.,Kids clothing: portfolio coaching,Stitching,Music,400,4.1,6,Advanced
+Fatima S.,Hand embroidery: first steps,Embroidery,Art,0,4.0,7,Beginner
+Saad A.,Hand embroidery: the basics,Embroidery,Marketing,0,4.7,15,Beginner
+Ahmed F.,Hand embroidery: guided start,Embroidery,Data,0,4.1,12,Beginner
+Fatima F.,Hand embroidery: practice session,Embroidery,Chess,150,4.3,55,Intermediate
+Amna A.,Hand embroidery: mini project,Embroidery,Makeup,0,3.9,59,Intermediate
+Hira S.,Hand embroidery: fix common mistakes,Embroidery,Video,100,4.6,20,Intermediate
+Hira A.,Hand embroidery: advanced techniques,Embroidery,Stitching,200,4.7,21,Advanced
+Saad S.,Hand embroidery: masterclass,Embroidery,Woodwork,350,4.0,56,Advanced
+Hira F.,Hand embroidery: portfolio coaching,Embroidery,Design,300,4.1,26,Advanced
+Maryam M.,Mirror work: first steps,Embroidery,Accounting,0,4.0,53,Beginner
+Umar M.,Mirror work: the basics,Embroidery,Marketing,0,4.9,31,Beginner
+Saad T.,Mirror work: guided start,Embroidery,Coding,0,4.6,7,Beginner
+Danish T.,Mirror work: practice session,Embroidery,Writing,200,4.8,59,Intermediate
+Danish M.,Mirror work: mini project,Embroidery,Gardening,0,5.0,16,Intermediate
+Hira B.,Mirror work: fix common mistakes,Embroidery,Art,50,4.1,59,Intermediate
+Maryam F.,Mirror work: advanced techniques,Embroidery,Makeup,200,3.8,3,Advanced
+Rida F.,Mirror work: masterclass,Embroidery,Marketing,350,3.8,21,Advanced
+Taha M.,Mirror work: portfolio coaching,Embroidery,Gardening,350,3.8,18,Advanced
+Danish K.,Tarkashi: first steps,Embroidery,Public Speaking,0,4.0,26,Beginner
+Taha T.,Tarkashi: the basics,Embroidery,Chess,0,4.1,53,Beginner
+Danish Z.,Tarkashi: guided start,Embroidery,Language,0,4.8,11,Beginner
+Kashif K.,Tarkashi: practice session,Embroidery,Stitching,150,4.0,46,Intermediate
+Danish Z.,Tarkashi: mini project,Embroidery,Mehndi,150,4.0,42,Intermediate
+Rida R.,Tarkashi: fix common mistakes,Embroidery,Data,0,4.7,44,Intermediate
+Fatima M.,Tarkashi: advanced techniques,Embroidery,Mehndi,150,4.8,33,Advanced
+Ali R.,Tarkashi: masterclass,Embroidery,Chess,300,4.4,5,Advanced
+Hira F.,Tarkashi: portfolio coaching,Embroidery,Public Speaking,400,4.8,17,Advanced
+Ahmed F.,Cross stitch: first steps,Embroidery,Repairs,0,4.2,23,Beginner
+Ali M.,Cross stitch: the basics,Embroidery,Math,0,4.9,38,Beginner
+Hassan B.,Cross stitch: guided start,Embroidery,Music,0,4.7,33,Beginner
+Amna Z.,Cross stitch: practice session,Embroidery,Chess,100,4.9,49,Intermediate
+Umar S.,Cross stitch: mini project,Embroidery,Marketing,100,4.4,55,Intermediate
+Faizan F.,Cross stitch: fix common mistakes,Embroidery,Design,150,4.1,51,Intermediate
+Shahzaib F.,Cross stitch: advanced techniques,Embroidery,Stitching,150,3.9,14,Advanced
+Ali A.,Cross stitch: masterclass,Embroidery,Video,250,4.9,35,Advanced
+Iqra A.,Cross stitch: portfolio coaching,Embroidery,Data,400,4.5,12,Advanced
+Zoya T.,Zardozi: first steps,Embroidery,Cooking,0,4.6,36,Beginner
+Fatima B.,Zardozi: the basics,Embroidery,Repairs,0,4.0,6,Beginner
+Umar S.,Zardozi: guided start,Embroidery,Writing,0,4.5,17,Beginner
+Umar B.,Zardozi: practice session,Embroidery,Art,100,4.9,7,Intermediate
+Hira H.,Zardozi: mini project,Embroidery,Study,150,4.6,37,Intermediate
+Amna F.,Zardozi: fix common mistakes,Embroidery,Data,100,3.8,47,Intermediate
+Areeba Z.,Zardozi: advanced techniques,Embroidery,Data,400,4.5,24,Advanced
+Ahmed M.,Zardozi: masterclass,Embroidery,Photography,150,4.3,25,Advanced
+Areeba Z.,Zardozi: portfolio coaching,Embroidery,Accounting,250,5.0,45,Advanced
+Amna T.,Sindhi embroidery: first steps,Embroidery,Coding,0,4.2,20,Beginner
+Fatima H.,Sindhi embroidery: the basics,Embroidery,Woodwork,0,4.3,9,Beginner
+Ali M.,Sindhi embroidery: guided start,Embroidery,Video,0,4.4,40,Beginner
+Areeba H.,Sindhi embroidery: practice session,Embroidery,Math,0,4.6,20,Intermediate
+Areeba R.,Sindhi embroidery: mini project,Embroidery,Chess,50,5.0,8,Intermediate
+Ahmed A.,Sindhi embroidery: fix common mistakes,Embroidery,Coding,100,4.8,40,Intermediate
+Shahzaib K.,Sindhi embroidery: advanced techniques,Embroidery,Makeup,350,4.5,17,Advanced
+Umar K.,Sindhi embroidery: masterclass,Embroidery,Video,150,4.4,39,Advanced
+Ahmed K.,Sindhi embroidery: portfolio coaching,Embroidery,Video,300,4.2,15,Advanced
+Taha B.,Phulkari: first steps,Embroidery,Coding,0,4.5,41,Beginner
+Rida K.,Phulkari: the basics,Embroidery,Language,0,4.4,58,Beginner
+Saad S.,Phulkari: guided start,Embroidery,Video,0,4.4,34,Beginner
+Areeba Z.,Phulkari: practice session,Embroidery,Mehndi,100,4.1,58,Intermediate
+Faizan K.,Phulkari: mini project,Embroidery,Data,200,4.3,5,Intermediate
+Hira R.,Phulkari: fix common mistakes,Embroidery,Baking,200,4.5,36,Intermediate
+Faizan K.,Phulkari: advanced techniques,Embroidery,Freelancing,250,4.4,29,Advanced
+Hira M.,Phulkari: masterclass,Embroidery,Cooking,250,4.0,1,Advanced
+Laiba R.,Phulkari: portfolio coaching,Embroidery,Design,350,4.9,24,Advanced
+Hira M.,Beadwork: first steps,Embroidery,Science,0,4.2,10,Beginner
+Maryam H.,Beadwork: the basics,Embroidery,Mehndi,0,3.9,17,Beginner
+Taha T.,Beadwork: guided start,Embroidery,Language,0,4.5,1,Beginner
+Ahmed T.,Beadwork: practice session,Embroidery,Art,100,4.8,28,Intermediate
+Umar T.,Beadwork: mini project,Embroidery,Cooking,100,5.0,47,Intermediate
+Saad R.,Beadwork: fix common mistakes,Embroidery,Photography,200,4.6,47,Intermediate
+Danish Z.,Beadwork: advanced techniques,Embroidery,Freelancing,200,4.8,43,Advanced
+Kashif K.,Beadwork: masterclass,Embroidery,Accounting,350,4.6,6,Advanced
+Saad R.,Beadwork: portfolio coaching,Embroidery,Woodwork,400,3.9,58,Advanced
+Faizan Z.,Cakes: first steps,Baking,Video,0,4.4,26,Beginner
+Saad R.,Cakes: the basics,Baking,Woodwork,0,4.7,36,Beginner
+Shahzaib Z.,Cakes: guided start,Baking,Video,0,4.3,55,Beginner
+Zoya K.,Cakes: practice session,Baking,Fitness,100,4.2,44,Intermediate
+Rida T.,Cakes: mini project,Baking,Freelancing,100,4.3,25,Intermediate
+Kashif R.,Cakes: fix common mistakes,Baking,Marketing,100,0,0,Intermediate
+Faizan K.,Cakes: advanced techniques,Baking,Accounting,250,4.0,11,Advanced
+Laiba H.,Cakes: masterclass,Baking,Language,350,4.8,24,Advanced
+Shahzaib H.,Cakes: portfolio coaching,Baking,Photography,250,4.0,20,Advanced
+Ali A.,Bread: first steps,Baking,Coding,0,4.1,27,Beginner
+Kashif K.,Bread: the basics,Baking,Science,0,4.7,57,Beginner
+Shahzaib R.,Bread: guided start,Baking,Math,0,4.8,34,Beginner
+Areeba R.,Bread: practice session,Baking,Marketing,200,4.2,43,Intermediate
+Fatima S.,Bread: mini project,Baking,Design,150,4.6,43,Intermediate
+Umar R.,Bread: fix common mistakes,Baking,Music,150,4.4,14,Intermediate
+Laiba F.,Bread: advanced techniques,Baking,Pottery,400,4.0,35,Advanced
+Amna S.,Bread: masterclass,Baking,Chess,300,4.5,31,Advanced
+Rida B.,Bread: portfolio coaching,Baking,Stitching,350,4.2,21,Advanced
+Hassan K.,Cookies: first steps,Baking,Math,0,4.0,23,Beginner
+Maryam M.,Cookies: the basics,Baking,Data,0,4.9,41,Beginner
+Areeba F.,Cookies: guided start,Baking,Math,0,4.1,32,Beginner
+Rida H.,Cookies: practice session,Baking,Gardening,150,4.0,13,Intermediate
+Shahzaib B.,Cookies: mini project,Baking,Music,200,4.5,36,Intermediate
+Ahmed R.,Cookies: fix common mistakes,Baking,Design,200,4.7,40,Intermediate
+Faizan A.,Cookies: advanced techniques,Baking,Mehndi,250,4.3,45,Advanced
+Ali A.,Cookies: masterclass,Baking,Embroidery,150,4.0,37,Advanced
+Iqra T.,Cookies: portfolio coaching,Baking,Math,350,5.0,36,Advanced
+Danish R.,Cupcakes: first steps,Baking,Freelancing,0,3.9,36,Beginner
+Rida T.,Cupcakes: the basics,Baking,Video,0,3.8,10,Beginner
+Taha T.,Cupcakes: guided start,Baking,Writing,0,4.8,4,Beginner
+Ahmed A.,Cupcakes: practice session,Baking,Crochet,150,4.7,27,Intermediate
+Hira M.,Cupcakes: mini project,Baking,Calligraphy,100,4.0,9,Intermediate
+Umar Z.,Cupcakes: fix common mistakes,Baking,Language,100,4.2,40,Intermediate
+Amna A.,Cupcakes: advanced techniques,Baking,Coding,300,4.1,39,Advanced
+Ahmed S.,Cupcakes: masterclass,Baking,Coding,300,4.5,37,Advanced
+Ahmed F.,Cupcakes: portfolio coaching,Baking,Public Speaking,200,4.8,14,Advanced
+Ali S.,Icing: first steps,Baking,Mehndi,0,4.3,20,Beginner
+Kashif B.,Icing: the basics,Baking,Cooking,0,4.6,16,Beginner
+Laiba H.,Icing: guided start,Baking,Gardening,0,4.2,43,Beginner
+Ali H.,Icing: practice session,Baking,Language,200,4.0,31,Intermediate
+Taha A.,Icing: mini project,Baking,Pottery,100,4.1,24,Intermediate
+Umar M.,Icing: fix common mistakes,Baking,Science,150,4.8,23,Intermediate
+Hassan B.,Icing: advanced techniques,Baking,Gardening,250,4.8,25,Advanced
+Hira R.,Icing: masterclass,Baking,Embroidery,250,4.4,35,Advanced
+Areeba A.,Icing: portfolio coaching,Baking,Calligraphy,250,4.6,15,Advanced
+Saad H.,Pizza dough: first steps,Baking,Repairs,0,4.0,21,Beginner
+Iqra T.,Pizza dough: the basics,Baking,Data,0,4.7,12,Beginner
+Zoya S.,Pizza dough: guided start,Baking,Data,0,4.8,35,Beginner
+Fatima M.,Pizza dough: practice session,Baking,Embroidery,50,4.7,10,Intermediate
+Laiba H.,Pizza dough: mini project,Baking,Mehndi,100,4.9,40,Intermediate
+Hira S.,Pizza dough: fix common mistakes,Baking,Crochet,150,4.0,13,Intermediate
+Shahzaib S.,Pizza dough: advanced techniques,Baking,Public Speaking,400,5.0,16,Advanced
+Amna Z.,Pizza dough: masterclass,Baking,Math,350,4.1,15,Advanced
+Rida B.,Pizza dough: portfolio coaching,Baking,Science,150,4.8,43,Advanced
+Amna A.,Pastry: first steps,Baking,Crochet,0,4.7,47,Beginner
+Maryam A.,Pastry: the basics,Baking,Art,0,4.7,9,Beginner
+Taha H.,Pastry: guided start,Baking,Photography,0,4.0,44,Beginner
+Faizan M.,Pastry: practice session,Baking,Accounting,0,4.4,4,Intermediate
+Hassan K.,Pastry: mini project,Baking,Language,100,4.1,12,Intermediate
+Amna K.,Pastry: fix common mistakes,Baking,Music,50,4.3,52,Intermediate
+Saad K.,Pastry: advanced techniques,Baking,Stitching,300,3.8,49,Advanced
+Fatima R.,Pastry: masterclass,Baking,Design,400,4.6,51,Advanced
+Hira R.,Pastry: portfolio coaching,Baking,Music,400,4.9,29,Advanced
+Taha K.,Brownies: first steps,Baking,Video,0,4.1,6,Beginner
+Hira A.,Brownies: the basics,Baking,Art,0,3.8,38,Beginner
+Areeba H.,Brownies: guided start,Baking,Chess,0,4.2,10,Beginner
+Ahmed T.,Brownies: practice session,Baking,Mehndi,100,4.6,47,Intermediate
+Hira Z.,Brownies: mini project,Baking,Writing,50,4.7,36,Intermediate
+Areeba Z.,Brownies: fix common mistakes,Baking,Music,100,4.9,59,Intermediate
+Maryam A.,Brownies: advanced techniques,Baking,Pottery,150,4.8,53,Advanced
+Ahmed H.,Brownies: masterclass,Baking,Crochet,350,3.9,44,Advanced
+Fatima B.,Brownies: portfolio coaching,Baking,Gardening,250,4.6,13,Advanced
+Shahzaib H.,Biryani: first steps,Cooking,Calligraphy,0,4.4,25,Beginner
+Areeba S.,Biryani: the basics,Cooking,Photography,0,4.6,22,Beginner
+Zoya T.,Biryani: guided start,Cooking,Coding,0,4.6,47,Beginner
+Rida F.,Biryani: practice session,Cooking,Writing,50,4.7,27,Intermediate
+Faizan K.,Biryani: mini project,Cooking,Stitching,0,4.5,60,Intermediate
+Faizan K.,Biryani: fix common mistakes,Cooking,Baking,200,5.0,15,Intermediate
+Fatima R.,Biryani: advanced techniques,Cooking,Language,200,4.0,22,Advanced
+Saad S.,Biryani: masterclass,Cooking,Crochet,250,4.4,8,Advanced
+Ali T.,Biryani: portfolio coaching,Cooking,Repairs,400,4.3,15,Advanced
+Fatima K.,Karahi: first steps,Cooking,Study,0,4.9,59,Beginner
+Laiba Z.,Karahi: the basics,Cooking,Baking,0,4.2,9,Beginner
+Umar T.,Karahi: guided start,Cooking,Gardening,0,4.7,52,Beginner
+Saad Z.,Karahi: practice session,Cooking,Marketing,50,4.8,43,Intermediate
+Danish B.,Karahi: mini project,Cooking,Repairs,100,4.1,53,Intermediate
+Danish A.,Karahi: fix common mistakes,Cooking,Coding,100,4.9,31,Intermediate
+Umar K.,Karahi: advanced techniques,Cooking,Marketing,250,5.0,12,Advanced
+Zoya S.,Karahi: masterclass,Cooking,Public Speaking,200,4.2,20,Advanced
+Hassan A.,Karahi: portfolio coaching,Cooking,Design,200,4.4,35,Advanced
+Kashif B.,Chinese dishes: first steps,Cooking,Fitness,0,4.7,48,Beginner
+Laiba K.,Chinese dishes: the basics,Cooking,Video,0,4.6,47,Beginner
+Kashif H.,Chinese dishes: guided start,Cooking,Accounting,0,4.5,27,Beginner
+Hassan K.,Chinese dishes: practice session,Cooking,Makeup,0,4.5,22,Intermediate
+Iqra H.,Chinese dishes: mini project,Cooking,Language,200,4.0,41,Intermediate
+Amna F.,Chinese dishes: fix common mistakes,Cooking,Mehndi,0,4.2,1,Intermediate
+Taha B.,Chinese dishes: advanced techniques,Cooking,Accounting,400,4.7,33,Advanced
+Shahzaib M.,Chinese dishes: masterclass,Cooking,Art,250,4.0,47,Advanced
+Hira M.,Chinese dishes: portfolio coaching,Cooking,Study,250,4.5,20,Advanced
+Iqra H.,Breakfast: first steps,Cooking,Coding,0,3.8,23,Beginner
+Amna A.,Breakfast: the basics,Cooking,Embroidery,0,4.4,36,Beginner
+Taha K.,Breakfast: guided start,Cooking,Freelancing,0,4.5,31,Beginner
+Hira F.,Breakfast: practice session,Cooking,Study,0,4.3,9,Intermediate
+Ahmed S.,Breakfast: mini project,Cooking,Writing,100,4.0,5,Intermediate
+Ali A.,Breakfast: fix common mistakes,Cooking,Data,200,4.5,23,Intermediate
+Saad K.,Breakfast: advanced techniques,Cooking,Language,350,4.6,27,Advanced
+Areeba M.,Breakfast: masterclass,Cooking,Language,350,4.3,45,Advanced
+Taha F.,Breakfast: portfolio coaching,Cooking,Art,400,4.2,52,Advanced
+Laiba M.,Healthy lunch boxes: first steps,Cooking,Public Speaking,0,4.0,28,Beginner
+Faizan M.,Healthy lunch boxes: the basics,Cooking,Math,0,4.4,5,Beginner
+Saad R.,Healthy lunch boxes: guided start,Cooking,Freelancing,0,4.5,34,Beginner
+Noor Z.,Healthy lunch boxes: practice session,Cooking,Crochet,0,4.2,46,Intermediate
+Fatima S.,Healthy lunch boxes: mini project,Cooking,Crochet,150,4.6,26,Intermediate
+Noor T.,Healthy lunch boxes: fix common mistakes,Cooking,Pottery,100,4.6,55,Intermediate
+Zoya B.,Healthy lunch boxes: advanced techniques,Cooking,Study,200,4.6,14,Advanced
+Laiba R.,Healthy lunch boxes: masterclass,Cooking,Music,250,4.4,35,Advanced
+Amna K.,Healthy lunch boxes: portfolio coaching,Cooking,Video,350,4.1,28,Advanced
+Danish T.,Chutneys: first steps,Cooking,Fitness,0,3.9,56,Beginner
+Iqra B.,Chutneys: the basics,Cooking,Embroidery,0,4.4,55,Beginner
+Kashif H.,Chutneys: guided start,Cooking,Science,0,4.3,16,Beginner
+Umar T.,Chutneys: practice session,Cooking,Public Speaking,150,4.5,36,Intermediate
+Hassan S.,Chutneys: mini project,Cooking,Study,100,4.8,43,Intermediate
+Umar T.,Chutneys: fix common mistakes,Cooking,Video,150,4.4,32,Intermediate
+Faizan F.,Chutneys: advanced techniques,Cooking,Embroidery,400,4.5,25,Advanced
+Fatima Z.,Chutneys: masterclass,Cooking,Coding,150,4.3,8,Advanced
+Ahmed A.,Chutneys: portfolio coaching,Cooking,Repairs,150,4.5,23,Advanced
+Zoya K.,Desserts: first steps,Cooking,Video,0,4.6,13,Beginner
+Hassan Z.,Desserts: the basics,Cooking,Woodwork,0,4.0,27,Beginner
+Fatima F.,Desserts: guided start,Cooking,Music,0,4.7,7,Beginner
+Ali K.,Desserts: practice session,Cooking,Video,100,4.1,51,Intermediate
+Rida M.,Desserts: mini project,Cooking,Fitness,150,4.4,47,Intermediate
+Umar M.,Desserts: fix common mistakes,Cooking,Science,150,4.2,22,Intermediate
+Ahmed H.,Desserts: advanced techniques,Cooking,Calligraphy,350,4.2,7,Advanced
+Ali Z.,Desserts: masterclass,Cooking,Marketing,400,3.9,28,Advanced
+Umar B.,Desserts: portfolio coaching,Cooking,Accounting,150,4.1,31,Advanced
+Faizan K.,Barbecue: first steps,Cooking,Woodwork,0,4.6,9,Beginner
+Saad Z.,Barbecue: the basics,Cooking,Pottery,0,4.1,24,Beginner
+Iqra S.,Barbecue: guided start,Cooking,Design,0,3.8,44,Beginner
+Rida S.,Barbecue: practice session,Cooking,Woodwork,50,3.8,31,Intermediate
+Taha Z.,Barbecue: mini project,Cooking,Data,0,4.6,4,Intermediate
+Kashif F.,Barbecue: fix common mistakes,Cooking,Repairs,150,4.8,25,Intermediate
+Shahzaib T.,Barbecue: advanced techniques,Cooking,Language,300,4.2,14,Advanced
+Maryam F.,Barbecue: masterclass,Cooking,Public Speaking,350,4.5,13,Advanced
+Fatima S.,Barbecue: portfolio coaching,Cooking,Photography,200,4.5,10,Advanced
+Fatima M.,Urdu calligraphy: first steps,Calligraphy,Design,0,4.2,24,Beginner
+Noor H.,Urdu calligraphy: the basics,Calligraphy,Design,0,4.1,30,Beginner
+Shahzaib A.,Urdu calligraphy: guided start,Calligraphy,Makeup,0,4.0,56,Beginner
+Iqra R.,Urdu calligraphy: practice session,Calligraphy,Cooking,200,3.9,9,Intermediate
+Laiba Z.,Urdu calligraphy: mini project,Calligraphy,Math,100,4.5,22,Intermediate
+Ahmed T.,Urdu calligraphy: fix common mistakes,Calligraphy,Pottery,50,4.7,44,Intermediate
+Areeba Z.,Urdu calligraphy: advanced techniques,Calligraphy,Makeup,200,3.9,49,Advanced
+Hira F.,Urdu calligraphy: masterclass,Calligraphy,Crochet,250,3.9,50,Advanced
+Fatima T.,Urdu calligraphy: portfolio coaching,Calligraphy,Woodwork,250,4.6,47,Advanced
+Faizan R.,Arabic calligraphy: first steps,Calligraphy,Photography,0,3.9,22,Beginner
+Noor S.,Arabic calligraphy: the basics,Calligraphy,Math,0,4.2,21,Beginner
+Hira M.,Arabic calligraphy: guided start,Calligraphy,Study,0,4.0,15,Beginner
+Zoya R.,Arabic calligraphy: practice session,Calligraphy,Marketing,0,4.3,56,Intermediate
+Taha Z.,Arabic calligraphy: mini project,Calligraphy,Language,100,4.0,59,Intermediate
+Iqra Z.,Arabic calligraphy: fix common mistakes,Calligraphy,Science,200,4.6,19,Intermediate
+Danish Z.,Arabic calligraphy: advanced techniques,Calligraphy,Language,250,4.5,4,Advanced
+Fatima S.,Arabic calligraphy: masterclass,Calligraphy,Music,250,5.0,37,Advanced
+Hassan S.,Arabic calligraphy: portfolio coaching,Calligraphy,Photography,400,4.9,27,Advanced
+Iqra T.,Modern lettering: first steps,Calligraphy,Design,0,4.7,17,Beginner
+Iqra H.,Modern lettering: the basics,Calligraphy,Repairs,0,3.8,40,Beginner
+Amna S.,Modern lettering: guided start,Calligraphy,Embroidery,0,4.9,3,Beginner
+Rida B.,Modern lettering: practice session,Calligraphy,Embroidery,100,4.1,55,Intermediate
+Shahzaib A.,Modern lettering: mini project,Calligraphy,Language,0,3.9,8,Intermediate
+Saad A.,Modern lettering: fix common mistakes,Calligraphy,Embroidery,150,4.1,21,Intermediate
+Ali M.,Modern lettering: advanced techniques,Calligraphy,Design,400,4.1,56,Advanced
+Ali S.,Modern lettering: masterclass,Calligraphy,Art,250,4.5,55,Advanced
+Ahmed R.,Modern lettering: portfolio coaching,Calligraphy,Accounting,250,3.9,11,Advanced
+Shahzaib M.,Brush pen: first steps,Calligraphy,Chess,0,4.4,40,Beginner
+Amna K.,Brush pen: the basics,Calligraphy,Marketing,0,4.8,38,Beginner
+Noor Z.,Brush pen: guided start,Calligraphy,Makeup,0,5.0,1,Beginner
+Shahzaib M.,Brush pen: practice session,Calligraphy,Stitching,0,3.9,26,Intermediate
+Saad T.,Brush pen: mini project,Calligraphy,Chess,50,4.8,13,Intermediate
+Fatima R.,Brush pen: fix common mistakes,Calligraphy,Music,100,4.4,52,Intermediate
+Faizan F.,Brush pen: advanced techniques,Calligraphy,Crochet,350,5.0,55,Advanced
+Hira Z.,Brush pen: masterclass,Calligraphy,Cooking,350,4.8,21,Advanced
+Ahmed K.,Brush pen: portfolio coaching,Calligraphy,Makeup,300,4.7,48,Advanced
+Zoya T.,Nastaliq: first steps,Calligraphy,Cooking,0,4.2,45,Beginner
+Iqra F.,Nastaliq: the basics,Calligraphy,Cooking,0,3.8,33,Beginner
+Umar M.,Nastaliq: guided start,Calligraphy,Study,0,5.0,30,Beginner
+Hassan A.,Nastaliq: practice session,Calligraphy,Freelancing,50,4.0,25,Intermediate
+Rida H.,Nastaliq: mini project,Calligraphy,Science,0,4.7,34,Intermediate
+Shahzaib M.,Nastaliq: fix common mistakes,Calligraphy,Fitness,100,4.0,60,Intermediate
+Taha T.,Nastaliq: advanced techniques,Calligraphy,Design,200,4.2,55,Advanced
+Zoya S.,Nastaliq: masterclass,Calligraphy,Embroidery,400,4.6,15,Advanced
+Amna S.,Nastaliq: portfolio coaching,Calligraphy,Embroidery,250,4.2,57,Advanced
+Ali B.,Card lettering: first steps,Calligraphy,Crochet,0,4.7,57,Beginner
+Amna M.,Card lettering: the basics,Calligraphy,Coding,0,4.1,4,Beginner
+Areeba R.,Card lettering: guided start,Calligraphy,Crochet,0,4.6,24,Beginner
+Iqra A.,Card lettering: practice session,Calligraphy,Cooking,50,4.7,1,Intermediate
+Fatima H.,Card lettering: mini project,Calligraphy,Photography,50,4.7,14,Intermediate
+Maryam S.,Card lettering: fix common mistakes,Calligraphy,Embroidery,200,5.0,17,Intermediate
+Iqra F.,Card lettering: advanced techniques,Calligraphy,Data,200,4.2,30,Advanced
+Ali S.,Card lettering: masterclass,Calligraphy,Woodwork,150,4.9,21,Advanced
+Shahzaib Z.,Card lettering: portfolio coaching,Calligraphy,Marketing,200,4.1,20,Advanced
+Danish M.,Wall lettering: first steps,Calligraphy,Coding,0,4.7,3,Beginner
+Zoya F.,Wall lettering: the basics,Calligraphy,Gardening,0,4.8,55,Beginner
+Maryam A.,Wall lettering: guided start,Calligraphy,Accounting,0,3.9,59,Beginner
+Maryam F.,Wall lettering: practice session,Calligraphy,Math,0,4.7,8,Intermediate
+Taha S.,Wall lettering: mini project,Calligraphy,Crochet,0,4.3,48,Intermediate
+Amna M.,Wall lettering: fix common mistakes,Calligraphy,Pottery,100,3.8,21,Intermediate
+Ali A.,Wall lettering: advanced techniques,Calligraphy,Study,200,4.4,12,Advanced
+Areeba B.,Wall lettering: masterclass,Calligraphy,Fitness,200,3.8,36,Advanced
+Umar B.,Wall lettering: portfolio coaching,Calligraphy,Writing,250,5.0,4,Advanced
+Areeba A.,Handwriting: first steps,Calligraphy,Stitching,0,4.1,33,Beginner
+Saad T.,Handwriting: the basics,Calligraphy,Math,0,5.0,34,Beginner
+Fatima S.,Handwriting: guided start,Calligraphy,Language,0,4.2,33,Beginner
+Hira B.,Handwriting: practice session,Calligraphy,Cooking,50,4.6,54,Intermediate
+Iqra B.,Handwriting: mini project,Calligraphy,Coding,0,4.0,16,Intermediate
+Faizan M.,Handwriting: fix common mistakes,Calligraphy,Cooking,0,3.8,26,Intermediate
+Zoya T.,Handwriting: advanced techniques,Calligraphy,Mehndi,400,4.5,2,Advanced
+Iqra R.,Handwriting: masterclass,Calligraphy,Gardening,400,4.2,26,Advanced
+Saad R.,Handwriting: portfolio coaching,Calligraphy,Chess,300,4.3,24,Advanced
+Saad A.,Bridal mehndi: first steps,Mehndi,Baking,0,4.5,26,Beginner
+Iqra Z.,Bridal mehndi: the basics,Mehndi,Fitness,0,4.3,59,Beginner
+Danish B.,Bridal mehndi: guided start,Mehndi,Language,0,4.8,15,Beginner
+Ahmed R.,Bridal mehndi: practice session,Mehndi,Repairs,0,4.5,58,Intermediate
+Zoya T.,Bridal mehndi: mini project,Mehndi,Crochet,200,4.2,41,Intermediate
+Kashif S.,Bridal mehndi: fix common mistakes,Mehndi,Math,150,0,0,Intermediate
+Faizan R.,Bridal mehndi: advanced techniques,Mehndi,Baking,250,4.8,37,Advanced
+Amna M.,Bridal mehndi: masterclass,Mehndi,Repairs,400,3.9,55,Advanced
+Shahzaib M.,Bridal mehndi: portfolio coaching,Mehndi,Language,350,4.6,17,Advanced
+Hira Z.,Arabic mehndi: first steps,Mehndi,Chess,0,4.1,34,Beginner
+Kashif M.,Arabic mehndi: the basics,Mehndi,Math,0,4.5,58,Beginner
+Hira F.,Arabic mehndi: guided start,Mehndi,Language,0,4.9,36,Beginner
+Rida H.,Arabic mehndi: practice session,Mehndi,Math,150,4.0,23,Intermediate
+Taha F.,Arabic mehndi: mini project,Mehndi,Data,100,4.6,15,Intermediate
+Ahmed M.,Arabic mehndi: fix common mistakes,Mehndi,Art,50,4.2,40,Intermediate
+Areeba F.,Arabic mehndi: advanced techniques,Mehndi,Repairs,300,4.1,7,Advanced
+Fatima T.,Arabic mehndi: masterclass,Mehndi,Math,150,4.2,23,Advanced
+Iqra R.,Arabic mehndi: portfolio coaching,Mehndi,Calligraphy,400,5.0,5,Advanced
+Umar S.,Simple patterns: first steps,Mehndi,Makeup,0,4.4,44,Beginner
+Taha T.,Simple patterns: the basics,Mehndi,Study,0,3.8,51,Beginner
+Fatima S.,Simple patterns: guided start,Mehndi,Math,0,4.6,8,Beginner
+Rida M.,Simple patterns: practice session,Mehndi,Accounting,150,4.3,23,Intermediate
+Danish A.,Simple patterns: mini project,Mehndi,Public Speaking,0,4.1,35,Intermediate
+Maryam T.,Simple patterns: fix common mistakes,Mehndi,Cooking,150,4.9,11,Intermediate
+Iqra S.,Simple patterns: advanced techniques,Mehndi,Language,250,4.4,15,Advanced
+Hassan H.,Simple patterns: masterclass,Mehndi,Study,300,4.3,54,Advanced
+Fatima A.,Simple patterns: portfolio coaching,Mehndi,Repairs,250,4.3,39,Advanced
+Ahmed K.,Cone making: first steps,Mehndi,Gardening,0,4.3,23,Beginner
+Iqra M.,Cone making: the basics,Mehndi,Baking,0,4.3,38,Beginner
+Saad Z.,Cone making: guided start,Mehndi,Embroidery,0,5.0,37,Beginner
+Fatima B.,Cone making: practice session,Mehndi,Crochet,200,4.0,37,Intermediate
+Zoya R.,Cone making: mini project,Mehndi,Art,0,4.4,5,Intermediate
+Ali B.,Cone making: fix common mistakes,Mehndi,Public Speaking,100,4.5,59,Intermediate
+Areeba R.,Cone making: advanced techniques,Mehndi,Writing,300,4.0,44,Advanced
+Amna S.,Cone making: masterclass,Mehndi,Study,150,4.4,28,Advanced
+Hira H.,Cone making: portfolio coaching,Mehndi,Art,150,4.4,42,Advanced
+Maryam T.,Finger designs: first steps,Mehndi,Photography,0,4.7,59,Beginner
+Zoya B.,Finger designs: the basics,Mehndi,Language,0,4.1,49,Beginner
+Laiba A.,Finger designs: guided start,Mehndi,Video,0,4.4,4,Beginner
+Zoya A.,Finger designs: practice session,Mehndi,Data,50,4.6,36,Intermediate
+Kashif A.,Finger designs: mini project,Mehndi,Science,200,4.6,21,Intermediate
+Laiba F.,Finger designs: fix common mistakes,Mehndi,Gardening,100,4.8,53,Intermediate
+Noor M.,Finger designs: advanced techniques,Mehndi,Embroidery,400,4.4,9,Advanced
+Faizan K.,Finger designs: masterclass,Mehndi,Math,150,4.1,11,Advanced
+Iqra K.,Finger designs: portfolio coaching,Mehndi,Science,250,4.3,24,Advanced
+Areeba A.,Kids mehndi: first steps,Mehndi,Calligraphy,0,4.2,56,Beginner
+Amna R.,Kids mehndi: the basics,Mehndi,Woodwork,0,4.4,55,Beginner
+Danish F.,Kids mehndi: guided start,Mehndi,Coding,0,4.0,19,Beginner
+Zoya S.,Kids mehndi: practice session,Mehndi,Repairs,200,4.5,23,Intermediate
+Noor H.,Kids mehndi: mini project,Mehndi,Marketing,100,4.9,59,Intermediate
+Ahmed M.,Kids mehndi: fix common mistakes,Mehndi,Design,150,4.4,42,Intermediate
+Laiba M.,Kids mehndi: advanced techniques,Mehndi,Coding,300,4.1,60,Advanced
+Danish H.,Kids mehndi: masterclass,Mehndi,Accounting,300,5.0,18,Advanced
+Amna S.,Kids mehndi: portfolio coaching,Mehndi,Embroidery,350,4.9,29,Advanced
+Taha R.,Glitter designs: first steps,Mehndi,Woodwork,0,4.6,3,Beginner
+Saad B.,Glitter designs: the basics,Mehndi,Data,0,4.5,3,Beginner
+Ali T.,Glitter designs: guided start,Mehndi,Fitness,0,4.8,11,Beginner
+Maryam H.,Glitter designs: practice session,Mehndi,Science,100,4.8,14,Intermediate
+Danish T.,Glitter designs: mini project,Mehndi,Video,50,4.4,49,Intermediate
+Hassan A.,Glitter designs: fix common mistakes,Mehndi,Gardening,50,4.1,50,Intermediate
+Zoya R.,Glitter designs: advanced techniques,Mehndi,Study,250,4.8,45,Advanced
+Ahmed F.,Glitter designs: masterclass,Mehndi,Data,400,4.3,8,Advanced
+Laiba M.,Glitter designs: portfolio coaching,Mehndi,Repairs,200,4.5,55,Advanced
+Maryam K.,Feet designs: first steps,Mehndi,Photography,0,4.5,9,Beginner
+Saad H.,Feet designs: the basics,Mehndi,Art,0,5.0,13,Beginner
+Amna F.,Feet designs: guided start,Mehndi,Makeup,0,4.1,20,Beginner
+Hassan H.,Feet designs: practice session,Mehndi,Marketing,200,4.0,34,Intermediate
+Noor R.,Feet designs: mini project,Mehndi,Video,50,3.8,27,Intermediate
+Danish T.,Feet designs: fix common mistakes,Mehndi,Math,100,3.9,7,Intermediate
+Ali S.,Feet designs: advanced techniques,Mehndi,Pottery,300,4.9,22,Advanced
+Kashif K.,Feet designs: masterclass,Mehndi,Woodwork,150,4.2,12,Advanced
+Hassan H.,Feet designs: portfolio coaching,Mehndi,Study,350,4.4,34,Advanced
+Hira Z.,Mobile photography: first steps,Photography,Calligraphy,0,3.8,49,Beginner
+Umar A.,Mobile photography: the basics,Photography,Music,0,4.0,38,Beginner
+Maryam A.,Mobile photography: guided start,Photography,Stitching,0,4.2,9,Beginner
+Hira M.,Mobile photography: practice session,Photography,Fitness,100,4.2,30,Intermediate
+Maryam B.,Mobile photography: mini project,Photography,Fitness,0,4.5,50,Intermediate
+Faizan B.,Mobile photography: fix common mistakes,Photography,Accounting,0,4.0,47,Intermediate
+Ahmed A.,Mobile photography: advanced techniques,Photography,Coding,300,4.4,29,Advanced
+Saad R.,Mobile photography: masterclass,Photography,Public Speaking,150,4.8,26,Advanced
+Taha M.,Mobile photography: portfolio coaching,Photography,Stitching,150,4.6,23,Advanced
+Noor A.,Portraits: first steps,Photography,Data,0,4.6,5,Beginner
+Kashif K.,Portraits: the basics,Photography,Study,0,4.1,53,Beginner
+Hira B.,Portraits: guided start,Photography,Study,0,4.4,6,Beginner
+Umar M.,Portraits: practice session,Photography,Marketing,150,4.1,34,Intermediate
+Ahmed T.,Portraits: mini project,Photography,Cooking,150,4.2,34,Intermediate
+Amna T.,Portraits: fix common mistakes,Photography,Embroidery,50,5.0,18,Intermediate
+Faizan T.,Portraits: advanced techniques,Photography,Baking,200,4.9,46,Advanced
+Ahmed S.,Portraits: masterclass,Photography,Accounting,150,4.7,6,Advanced
+Hira B.,Portraits: portfolio coaching,Photography,Chess,350,4.0,13,Advanced
+Iqra A.,Product photos: first steps,Photography,Gardening,0,4.3,53,Beginner
+Umar K.,Product photos: the basics,Photography,Public Speaking,0,4.9,33,Beginner
+Laiba H.,Product photos: guided start,Photography,Baking,0,4.1,5,Beginner
+Ahmed H.,Product photos: practice session,Photography,Language,150,4.5,45,Intermediate
+Danish Z.,Product photos: mini project,Photography,Chess,0,4.6,2,Intermediate
+Hassan S.,Product photos: fix common mistakes,Photography,Public Speaking,100,4.9,21,Intermediate
+Areeba R.,Product photos: advanced techniques,Photography,Coding,150,3.9,20,Advanced
+Rida F.,Product photos: masterclass,Photography,Study,200,4.8,9,Advanced
+Danish H.,Product photos: portfolio coaching,Photography,Crochet,200,4.2,13,Advanced
+Ali S.,Lighting: first steps,Photography,Coding,0,4.4,4,Beginner
+Noor B.,Lighting: the basics,Photography,Chess,0,4.5,49,Beginner
+Danish A.,Lighting: guided start,Photography,Woodwork,0,4.2,4,Beginner
+Fatima Z.,Lighting: practice session,Photography,Stitching,100,4.8,5,Intermediate
+Kashif F.,Lighting: mini project,Photography,Cooking,100,4.8,43,Intermediate
+Ahmed S.,Lighting: fix common mistakes,Photography,Data,100,4.7,57,Intermediate
+Taha R.,Lighting: advanced techniques,Photography,Art,400,4.8,37,Advanced
+Laiba T.,Lighting: masterclass,Photography,Makeup,350,4.9,19,Advanced
+Iqra H.,Lighting: portfolio coaching,Photography,Baking,150,4.0,4,Advanced
+Faizan H.,Lightroom: first steps,Photography,Pottery,0,4.4,29,Beginner
+Ahmed R.,Lightroom: the basics,Photography,Crochet,0,4.7,58,Beginner
+Noor R.,Lightroom: guided start,Photography,Art,0,4.9,50,Beginner
+Noor Z.,Lightroom: practice session,Photography,Pottery,50,4.8,41,Intermediate
+Maryam S.,Lightroom: mini project,Photography,Freelancing,100,0,0,Intermediate
+Umar S.,Lightroom: fix common mistakes,Photography,Gardening,0,4.3,60,Intermediate
+Saad M.,Lightroom: advanced techniques,Photography,Science,250,4.1,29,Advanced
+Zoya Z.,Lightroom: masterclass,Photography,Coding,250,4.2,25,Advanced
+Taha S.,Lightroom: portfolio coaching,Photography,Gardening,150,4.6,17,Advanced
+Hira B.,Food photos: first steps,Photography,Embroidery,0,4.6,51,Beginner
+Amna F.,Food photos: the basics,Photography,Art,0,4.1,2,Beginner
+Fatima F.,Food photos: guided start,Photography,Baking,0,4.2,9,Beginner
+Amna K.,Food photos: practice session,Photography,Writing,150,4.2,56,Intermediate
+Shahzaib H.,Food photos: mini project,Photography,Woodwork,150,4.8,50,Intermediate
+Rida A.,Food photos: fix common mistakes,Photography,Design,50,4.8,25,Intermediate
+Hira S.,Food photos: advanced techniques,Photography,Public Speaking,150,4.8,60,Advanced
+Fatima B.,Food photos: masterclass,Photography,Science,250,4.7,47,Advanced
+Amna F.,Food photos: portfolio coaching,Photography,Chess,350,4.9,42,Advanced
+Areeba B.,Street photography: first steps,Photography,Math,0,4.5,42,Beginner
+Iqra K.,Street photography: the basics,Photography,Music,0,4.2,28,Beginner
+Amna T.,Street photography: guided start,Photography,Accounting,0,4.6,45,Beginner
+Kashif M.,Street photography: practice session,Photography,Repairs,200,5.0,31,Intermediate
+Umar T.,Street photography: mini project,Photography,Art,0,4.3,56,Intermediate
+Saad Z.,Street photography: fix common mistakes,Photography,Fitness,150,4.4,57,Intermediate
+Saad A.,Street photography: advanced techniques,Photography,Pottery,250,4.1,30,Advanced
+Laiba T.,Street photography: masterclass,Photography,Coding,200,5.0,37,Advanced
+Laiba K.,Street photography: portfolio coaching,Photography,Makeup,200,4.7,47,Advanced
+Faizan A.,Event coverage: first steps,Photography,Gardening,0,4.5,18,Beginner
+Hassan R.,Event coverage: the basics,Photography,Writing,0,5.0,26,Beginner
+Fatima K.,Event coverage: guided start,Photography,Mehndi,0,4.0,45,Beginner
+Ahmed T.,Event coverage: practice session,Photography,Music,150,4.9,31,Intermediate
+Ahmed F.,Event coverage: mini project,Photography,Calligraphy,50,4.7,33,Intermediate
+Maryam A.,Event coverage: fix common mistakes,Photography,Public Speaking,50,4.2,43,Intermediate
+Fatima F.,Event coverage: advanced techniques,Photography,Cooking,300,4.2,49,Advanced
+Shahzaib M.,Event coverage: masterclass,Photography,Marketing,300,4.3,12,Advanced
+Fatima R.,Event coverage: portfolio coaching,Photography,Mehndi,400,4.3,16,Advanced
+Iqra B.,Guitar: first steps,Music,Embroidery,0,4.9,30,Beginner
+Zoya T.,Guitar: the basics,Music,Data,0,4.3,39,Beginner
+Noor A.,Guitar: guided start,Music,Study,0,4.1,10,Beginner
+Faizan R.,Guitar: practice session,Music,Chess,150,3.9,30,Intermediate
+Amna T.,Guitar: mini project,Music,Accounting,100,4.1,23,Intermediate
+Iqra S.,Guitar: fix common mistakes,Music,Chess,200,3.8,7,Intermediate
+Laiba K.,Guitar: advanced techniques,Music,Photography,350,4.5,52,Advanced
+Hira B.,Guitar: masterclass,Music,Pottery,250,4.5,16,Advanced
+Areeba B.,Guitar: portfolio coaching,Music,Calligraphy,350,4.0,43,Advanced
+Umar R.,Ukulele: first steps,Music,Art,0,4.8,11,Beginner
+Noor R.,Ukulele: the basics,Music,Art,0,4.4,50,Beginner
+Fatima F.,Ukulele: guided start,Music,Repairs,0,4.8,21,Beginner
+Rida R.,Ukulele: practice session,Music,Crochet,150,4.9,47,Intermediate
+Danish M.,Ukulele: mini project,Music,Crochet,100,3.9,8,Intermediate
+Rida A.,Ukulele: fix common mistakes,Music,Woodwork,100,4.5,4,Intermediate
+Areeba R.,Ukulele: advanced techniques,Music,Embroidery,200,4.5,36,Advanced
+Saad F.,Ukulele: masterclass,Music,Baking,250,4.6,50,Advanced
+Umar K.,Ukulele: portfolio coaching,Music,Pottery,200,3.8,32,Advanced
+Amna K.,Keyboard: first steps,Music,Study,0,4.6,52,Beginner
+Amna Z.,Keyboard: the basics,Music,Pottery,0,4.1,56,Beginner
+Shahzaib Z.,Keyboard: guided start,Music,Data,0,4.4,4,Beginner
+Hira K.,Keyboard: practice session,Music,Video,150,4.2,13,Intermediate
+Hassan M.,Keyboard: mini project,Music,Design,150,4.6,56,Intermediate
+Noor H.,Keyboard: fix common mistakes,Music,Design,0,4.3,7,Intermediate
+Iqra T.,Keyboard: advanced techniques,Music,Coding,200,5.0,28,Advanced
+Shahzaib A.,Keyboard: masterclass,Music,Coding,350,4.4,35,Advanced
+Kashif H.,Keyboard: portfolio coaching,Music,Calligraphy,300,4.6,7,Advanced
+Noor T.,Tabla: first steps,Music,Public Speaking,0,4.1,21,Beginner
+Danish K.,Tabla: the basics,Music,Data,0,5.0,35,Beginner
+Faizan A.,Tabla: guided start,Music,Baking,0,4.7,36,Beginner
+Rida K.,Tabla: practice session,Music,Gardening,0,4.2,51,Intermediate
+Hassan Z.,Tabla: mini project,Music,Video,200,4.3,17,Intermediate
+Areeba H.,Tabla: fix common mistakes,Music,Crochet,150,4.8,37,Intermediate
+Fatima T.,Tabla: advanced techniques,Music,Mehndi,150,4.6,51,Advanced
+Kashif Z.,Tabla: masterclass,Music,Study,250,4.3,4,Advanced
+Shahzaib S.,Tabla: portfolio coaching,Music,Embroidery,400,4.2,56,Advanced
+Umar R.,Singing: first steps,Music,Stitching,0,4.1,12,Beginner
+Hassan T.,Singing: the basics,Music,Design,0,4.3,12,Beginner
+Danish K.,Singing: guided start,Music,Embroidery,0,4.5,12,Beginner
+Maryam A.,Singing: practice session,Music,Fitness,200,4.7,53,Intermediate
+Hassan M.,Singing: mini project,Music,Embroidery,200,4.3,1,Intermediate
+Faizan K.,Singing: fix common mistakes,Music,Science,200,4.2,46,Intermediate
+Noor M.,Singing: advanced techniques,Music,Calligraphy,200,3.9,36,Advanced
+Fatima R.,Singing: masterclass,Music,Pottery,400,3.8,11,Advanced
+Umar M.,Singing: portfolio coaching,Music,Video,400,4.8,29,Advanced
+Kashif S.,Flute: first steps,Music,Language,0,4.9,23,Beginner
+Noor S.,Flute: the basics,Music,Pottery,0,4.8,50,Beginner
+Umar T.,Flute: guided start,Music,Public Speaking,0,4.1,8,Beginner
+Fatima K.,Flute: practice session,Music,Crochet,100,3.8,13,Intermediate
+Iqra T.,Flute: mini project,Music,Gardening,50,4.7,45,Intermediate
+Taha R.,Flute: fix common mistakes,Music,Study,200,4.0,24,Intermediate
+Laiba T.,Flute: advanced techniques,Music,Art,150,3.8,13,Advanced
+Ahmed H.,Flute: masterclass,Music,Pottery,150,4.5,29,Advanced
+Noor M.,Flute: portfolio coaching,Music,Freelancing,150,4.5,54,Advanced
+Kashif H.,Music production: first steps,Music,Design,0,4.1,29,Beginner
+Fatima R.,Music production: the basics,Music,Pottery,0,3.9,57,Beginner
+Saad H.,Music production: guided start,Music,Marketing,0,4.3,37,Beginner
+Zoya B.,Music production: practice session,Music,Public Speaking,150,4.7,58,Intermediate
+Kashif F.,Music production: mini project,Music,Art,0,4.6,55,Intermediate
+Kashif S.,Music production: fix common mistakes,Music,Freelancing,200,4.0,15,Intermediate
+Amna B.,Music production: advanced techniques,Music,Repairs,300,4.1,38,Advanced
+Amna Z.,Music production: masterclass,Music,Accounting,200,0,0,Advanced
+Hira A.,Music production: portfolio coaching,Music,Baking,400,3.9,52,Advanced
+Ali A.,Rabab: first steps,Music,Marketing,0,3.9,12,Beginner
+Hira A.,Rabab: the basics,Music,Science,0,4.6,15,Beginner
+Areeba K.,Rabab: guided start,Music,Coding,0,4.0,58,Beginner
+Umar B.,Rabab: practice session,Music,Stitching,0,4.0,30,Intermediate
+Shahzaib T.,Rabab: mini project,Music,Mehndi,150,3.9,10,Intermediate
+Ali B.,Rabab: fix common mistakes,Music,Woodwork,100,3.8,58,Intermediate
+Hassan T.,Rabab: advanced techniques,Music,Science,400,4.5,52,Advanced
+Faizan B.,Rabab: masterclass,Music,Repairs,350,3.9,50,Advanced
+Maryam S.,Rabab: portfolio coaching,Music,Art,350,4.6,39,Advanced
+Danish A.,Sketching: first steps,Art,Stitching,0,4.8,35,Beginner
+Zoya H.,Sketching: the basics,Art,Video,0,4.6,51,Beginner
+Danish R.,Sketching: guided start,Art,Video,0,4.5,47,Beginner
+Rida M.,Sketching: practice session,Art,Crochet,0,3.9,34,Intermediate
+Umar B.,Sketching: mini project,Art,Photography,200,4.1,15,Intermediate
+Maryam F.,Sketching: fix common mistakes,Art,Writing,100,4.5,48,Intermediate
+Danish A.,Sketching: advanced techniques,Art,Language,250,3.9,49,Advanced
+Shahzaib H.,Sketching: masterclass,Art,Math,150,4.3,43,Advanced
+Shahzaib Z.,Sketching: portfolio coaching,Art,Makeup,300,4.1,59,Advanced
+Hassan A.,Watercolour: first steps,Art,Data,0,3.9,48,Beginner
+Ali F.,Watercolour: the basics,Art,Woodwork,0,4.9,46,Beginner
+Ahmed F.,Watercolour: guided start,Art,Freelancing,0,4.9,51,Beginner
+Saad K.,Watercolour: practice session,Art,Accounting,100,4.2,16,Intermediate
+Noor R.,Watercolour: mini project,Art,Video,100,4.0,1,Intermediate
+Kashif Z.,Watercolour: fix common mistakes,Art,Data,50,4.7,60,Intermediate
+Hira A.,Watercolour: advanced techniques,Art,Gardening,250,4.4,17,Advanced
+Faizan M.,Watercolour: masterclass,Art,Data,250,4.2,14,Advanced
+Noor B.,Watercolour: portfolio coaching,Art,Science,200,4.0,56,Advanced
+Noor R.,Acrylic painting: first steps,Art,Makeup,0,4.2,2,Beginner
+Faizan B.,Acrylic painting: the basics,Art,Marketing,0,4.0,4,Beginner
+Ahmed T.,Acrylic painting: guided start,Art,Baking,0,4.9,33,Beginner
+Rida B.,Acrylic painting: practice session,Art,Makeup,100,4.1,59,Intermediate
+Ali K.,Acrylic painting: mini project,Art,Gardening,100,4.7,48,Intermediate
+Zoya Z.,Acrylic painting: fix common mistakes,Art,Crochet,50,4.0,39,Intermediate
+Amna H.,Acrylic painting: advanced techniques,Art,Mehndi,400,4.1,18,Advanced
+Danish K.,Acrylic painting: masterclass,Art,Freelancing,150,5.0,5,Advanced
+Laiba F.,Acrylic painting: portfolio coaching,Art,Makeup,400,3.9,47,Advanced
+Amna K.,Truck art: first steps,Art,Language,0,3.9,4,Beginner
+Faizan A.,Truck art: the basics,Art,Language,0,4.2,4,Beginner
+Faizan B.,Truck art: guided start,Art,Fitness,0,4.4,9,Beginner
+Iqra S.,Truck art: practice session,Art,Stitching,150,4.9,44,Intermediate
+Amna R.,Truck art: mini project,Art,Repairs,100,4.6,19,Intermediate
+Umar S.,Truck art: fix common mistakes,Art,Mehndi,100,4.2,46,Intermediate
+Amna H.,Truck art: advanced techniques,Art,Video,200,4.8,1,Advanced
+Noor K.,Truck art: masterclass,Art,Freelancing,250,3.8,42,Advanced
+Hassan F.,Truck art: portfolio coaching,Art,Accounting,200,4.6,4,Advanced
+Maryam K.,Comics: first steps,Art,Stitching,0,3.9,37,Beginner
+Umar A.,Comics: the basics,Art,Music,0,4.1,30,Beginner
+Laiba Z.,Comics: guided start,Art,Baking,0,3.9,5,Beginner
+Iqra F.,Comics: practice session,Art,Photography,100,0,0,Intermediate
+Taha F.,Comics: mini project,Art,Photography,100,4.7,34,Intermediate
+Fatima F.,Comics: fix common mistakes,Art,Math,100,4.6,23,Intermediate
+Taha K.,Comics: advanced techniques,Art,Chess,200,4.3,58,Advanced
+Danish H.,Comics: masterclass,Art,Chess,150,4.3,14,Advanced
+Kashif K.,Comics: portfolio coaching,Art,Woodwork,250,3.8,15,Advanced
+Amna M.,Digital art: first steps,Art,Baking,0,4.1,6,Beginner
+Zoya S.,Digital art: the basics,Art,Video,0,3.9,30,Beginner
+Kashif B.,Digital art: guided start,Art,Music,0,3.9,35,Beginner
+Taha H.,Digital art: practice session,Art,Gardening,100,4.3,59,Intermediate
+Hassan K.,Digital art: mini project,Art,Photography,0,4.3,12,Intermediate
+Noor T.,Digital art: fix common mistakes,Art,Coding,50,3.9,59,Intermediate
+Danish Z.,Digital art: advanced techniques,Art,Freelancing,200,4.8,30,Advanced
+Ahmed R.,Digital art: masterclass,Art,Math,300,3.9,7,Advanced
+Rida M.,Digital art: portfolio coaching,Art,Embroidery,350,3.9,10,Advanced
+Iqra S.,Portrait drawing: first steps,Art,Marketing,0,4.7,30,Beginner
+Hassan S.,Portrait drawing: the basics,Art,Makeup,0,4.2,8,Beginner
+Iqra M.,Portrait drawing: guided start,Art,Language,0,3.9,13,Beginner
+Iqra F.,Portrait drawing: practice session,Art,Math,100,3.8,30,Intermediate
+Rida A.,Portrait drawing: mini project,Art,Makeup,200,4.4,51,Intermediate
+Faizan H.,Portrait drawing: fix common mistakes,Art,Chess,200,4.4,2,Intermediate
+Fatima F.,Portrait drawing: advanced techniques,Art,Music,350,4.8,8,Advanced
+Ahmed M.,Portrait drawing: masterclass,Art,Crochet,250,4.9,47,Advanced
+Hira A.,Portrait drawing: portfolio coaching,Art,Freelancing,200,4.4,44,Advanced
+Hassan S.,Origami: first steps,Art,Embroidery,0,4.8,46,Beginner
+Zoya F.,Origami: the basics,Art,Data,0,4.0,18,Beginner
+Noor Z.,Origami: guided start,Art,Embroidery,0,4.9,47,Beginner
+Taha A.,Origami: practice session,Art,Photography,100,4.9,1,Intermediate
+Kashif M.,Origami: mini project,Art,Math,50,4.8,4,Intermediate
+Danish Z.,Origami: fix common mistakes,Art,Pottery,200,4.1,31,Intermediate
+Maryam S.,Origami: advanced techniques,Art,Cooking,300,4.1,12,Advanced
+Areeba F.,Origami: masterclass,Art,Mehndi,250,4.3,2,Advanced
+Laiba M.,Origami: portfolio coaching,Art,Chess,400,4.0,1,Advanced
+Ali F.,Kitchen gardening: first steps,Gardening,Freelancing,0,4.8,52,Beginner
+Zoya S.,Kitchen gardening: the basics,Gardening,Science,0,4.5,38,Beginner
+Saad K.,Kitchen gardening: guided start,Gardening,Baking,0,4.5,24,Beginner
+Saad F.,Kitchen gardening: practice session,Gardening,Math,100,4.0,26,Intermediate
+Ahmed F.,Kitchen gardening: mini project,Gardening,Baking,100,4.3,56,Intermediate
+Zoya R.,Kitchen gardening: fix common mistakes,Gardening,Cooking,0,4.9,37,Intermediate
+Saad K.,Kitchen gardening: advanced techniques,Gardening,Repairs,400,4.3,14,Advanced
+Umar A.,Kitchen gardening: masterclass,Gardening,Pottery,150,4.1,27,Advanced
+Taha F.,Kitchen gardening: portfolio coaching,Gardening,Art,250,3.9,48,Advanced
+Maryam T.,Potted herbs: first steps,Gardening,Public Speaking,0,3.9,24,Beginner
+Kashif T.,Potted herbs: the basics,Gardening,Public Speaking,0,4.6,15,Beginner
+Rida T.,Potted herbs: guided start,Gardening,Embroidery,0,4.3,23,Beginner
+Iqra Z.,Potted herbs: practice session,Gardening,Music,150,4.0,57,Intermediate
+Hira R.,Potted herbs: mini project,Gardening,Photography,200,4.9,16,Intermediate
+Hassan A.,Potted herbs: fix common mistakes,Gardening,Freelancing,100,4.6,43,Intermediate
+Noor A.,Potted herbs: advanced techniques,Gardening,Marketing,200,4.4,43,Advanced
+Taha S.,Potted herbs: masterclass,Gardening,Mehndi,400,4.7,48,Advanced
+Hassan H.,Potted herbs: portfolio coaching,Gardening,Science,200,4.3,27,Advanced
+Hira M.,Composting: first steps,Gardening,Fitness,0,4.6,8,Beginner
+Kashif M.,Composting: the basics,Gardening,Study,0,5.0,24,Beginner
+Danish K.,Composting: guided start,Gardening,Video,0,3.8,40,Beginner
+Amna Z.,Composting: practice session,Gardening,Art,50,4.6,56,Intermediate
+Zoya M.,Composting: mini project,Gardening,Public Speaking,100,4.5,37,Intermediate
+Areeba M.,Composting: fix common mistakes,Gardening,Stitching,100,4.8,45,Intermediate
+Taha R.,Composting: advanced techniques,Gardening,Photography,400,3.9,1,Advanced
+Maryam T.,Composting: masterclass,Gardening,Makeup,400,4.0,49,Advanced
+Laiba H.,Composting: portfolio coaching,Gardening,Photography,200,4.7,45,Advanced
+Iqra F.,Rose care: first steps,Gardening,Data,0,3.9,19,Beginner
+Laiba A.,Rose care: the basics,Gardening,Embroidery,0,4.9,29,Beginner
+Faizan R.,Rose care: guided start,Gardening,Fitness,0,4.5,38,Beginner
+Ali F.,Rose care: practice session,Gardening,Language,0,4.6,4,Intermediate
+Hira F.,Rose care: mini project,Gardening,Cooking,0,4.9,11,Intermediate
+Ali B.,Rose care: fix common mistakes,Gardening,Language,50,4.9,1,Intermediate
+Kashif M.,Rose care: advanced techniques,Gardening,Language,200,4.4,9,Advanced
+Areeba S.,Rose care: masterclass,Gardening,Woodwork,250,4.1,18,Advanced
+Hassan K.,Rose care: portfolio coaching,Gardening,Stitching,150,4.1,59,Advanced
+Shahzaib A.,Indoor plants: first steps,Gardening,Repairs,0,5.0,4,Beginner
+Noor M.,Indoor plants: the basics,Gardening,Math,0,4.4,8,Beginner
+Shahzaib T.,Indoor plants: guided start,Gardening,Accounting,0,3.9,12,Beginner
+Areeba R.,Indoor plants: practice session,Gardening,Calligraphy,50,4.7,53,Intermediate
+Hassan S.,Indoor plants: mini project,Gardening,Video,50,3.9,19,Intermediate
+Zoya S.,Indoor plants: fix common mistakes,Gardening,Accounting,50,4.8,12,Intermediate
+Kashif Z.,Indoor plants: advanced techniques,Gardening,Art,350,4.0,5,Advanced
+Laiba H.,Indoor plants: masterclass,Gardening,Video,200,4.8,59,Advanced
+Iqra T.,Indoor plants: portfolio coaching,Gardening,Art,300,4.4,15,Advanced
+Ahmed A.,Seed starting: first steps,Gardening,Baking,0,4.7,21,Beginner
+Rida K.,Seed starting: the basics,Gardening,Embroidery,0,4.6,14,Beginner
+Zoya Z.,Seed starting: guided start,Gardening,Embroidery,0,4.9,44,Beginner
+Iqra F.,Seed starting: practice session,Gardening,Stitching,50,3.9,19,Intermediate
+Noor K.,Seed starting: mini project,Gardening,Music,100,4.2,49,Intermediate
+Ahmed Z.,Seed starting: fix common mistakes,Gardening,Mehndi,200,3.9,19,Intermediate
+Rida H.,Seed starting: advanced techniques,Gardening,Study,150,4.0,20,Advanced
+Hira S.,Seed starting: masterclass,Gardening,Design,400,4.0,56,Advanced
+Rida T.,Seed starting: portfolio coaching,Gardening,Woodwork,150,4.2,50,Advanced
+Kashif T.,Balcony gardens: first steps,Gardening,Calligraphy,0,4.7,45,Beginner
+Hassan Z.,Balcony gardens: the basics,Gardening,Music,0,4.3,6,Beginner
+Iqra T.,Balcony gardens: guided start,Gardening,Baking,0,4.3,4,Beginner
+Areeba M.,Balcony gardens: practice session,Gardening,Science,100,4.3,60,Intermediate
+Noor Z.,Balcony gardens: mini project,Gardening,Coding,200,3.9,59,Intermediate
+Iqra F.,Balcony gardens: fix common mistakes,Gardening,Coding,100,4.8,5,Intermediate
+Hassan S.,Balcony gardens: advanced techniques,Gardening,Crochet,350,4.5,8,Advanced
+Hassan M.,Balcony gardens: masterclass,Gardening,Art,250,4.4,42,Advanced
+Umar A.,Balcony gardens: portfolio coaching,Gardening,Coding,200,4.1,25,Advanced
+Saad T.,Pruning: first steps,Gardening,Video,0,4.6,49,Beginner
+Taha T.,Pruning: the basics,Gardening,Freelancing,0,4.8,20,Beginner
+Hira F.,Pruning: guided start,Gardening,Music,0,4.7,10,Beginner
+Noor M.,Pruning: practice session,Gardening,Video,100,4.9,45,Intermediate
+Umar B.,Pruning: mini project,Gardening,Cooking,100,4.9,35,Intermediate
+Amna S.,Pruning: fix common mistakes,Gardening,Baking,200,4.9,57,Intermediate
+Maryam S.,Pruning: advanced techniques,Gardening,Music,350,4.7,51,Advanced
+Saad H.,Pruning: masterclass,Gardening,Writing,400,3.9,50,Advanced
+Hira A.,Pruning: portfolio coaching,Gardening,Cooking,350,4.4,21,Advanced
+Saad Z.,Social media: first steps,Marketing,Mehndi,0,4.2,52,Beginner
+Noor H.,Social media: the basics,Marketing,Crochet,0,4.3,46,Beginner
+Ali H.,Social media: guided start,Marketing,Public Speaking,0,4.2,52,Beginner
+Ahmed A.,Social media: practice session,Marketing,Mehndi,100,4.1,38,Intermediate
+Iqra M.,Social media: mini project,Marketing,Calligraphy,100,4.2,52,Intermediate
+Amna K.,Social media: fix common mistakes,Marketing,Video,100,4.9,25,Intermediate
+Areeba Z.,Social media: advanced techniques,Marketing,Chess,150,4.9,58,Advanced
+Ahmed F.,Social media: masterclass,Marketing,Chess,400,4.0,51,Advanced
+Rida M.,Social media: portfolio coaching,Marketing,Music,250,4.3,16,Advanced
+Saad H.,SEO: first steps,Marketing,Science,0,4.7,19,Beginner
+Ahmed M.,SEO: the basics,Marketing,Pottery,0,4.8,42,Beginner
+Noor F.,SEO: guided start,Marketing,Woodwork,0,4.9,54,Beginner
+Faizan A.,SEO: practice session,Marketing,Accounting,200,4.8,55,Intermediate
+Noor S.,SEO: mini project,Marketing,Accounting,150,4.4,29,Intermediate
+Danish M.,SEO: fix common mistakes,Marketing,Photography,200,4.1,55,Intermediate
+Noor A.,SEO: advanced techniques,Marketing,Pottery,150,4.8,7,Advanced
+Hassan Z.,SEO: masterclass,Marketing,Language,200,4.4,23,Advanced
+Zoya R.,SEO: portfolio coaching,Marketing,Calligraphy,150,4.8,12,Advanced
+Maryam Z.,Copywriting: first steps,Marketing,Writing,0,4.2,24,Beginner
+Maryam M.,Copywriting: the basics,Marketing,Public Speaking,0,4.9,22,Beginner
+Laiba T.,Copywriting: guided start,Marketing,Language,0,4.4,38,Beginner
+Hira H.,Copywriting: practice session,Marketing,Embroidery,100,0,0,Intermediate
+Fatima B.,Copywriting: mini project,Marketing,Makeup,100,4.9,34,Intermediate
+Laiba Z.,Copywriting: fix common mistakes,Marketing,Art,0,3.8,29,Intermediate
+Hassan F.,Copywriting: advanced techniques,Marketing,Math,200,4.1,27,Advanced
+Fatima B.,Copywriting: masterclass,Marketing,Baking,350,4.8,50,Advanced
+Ahmed H.,Copywriting: portfolio coaching,Marketing,Photography,350,4.9,51,Advanced
+Areeba F.,Meta ads: first steps,Marketing,Music,0,4.6,47,Beginner
+Areeba H.,Meta ads: the basics,Marketing,Mehndi,0,4.2,4,Beginner
+Rida F.,Meta ads: guided start,Marketing,Writing,0,4.5,21,Beginner
+Saad Z.,Meta ads: practice session,Marketing,Music,150,0,0,Intermediate
+Taha F.,Meta ads: mini project,Marketing,Design,150,4.9,57,Intermediate
+Umar Z.,Meta ads: fix common mistakes,Marketing,Photography,150,3.9,56,Intermediate
+Rida A.,Meta ads: advanced techniques,Marketing,Pottery,150,4.4,13,Advanced
+Danish T.,Meta ads: masterclass,Marketing,Gardening,400,4.9,57,Advanced
+Saad F.,Meta ads: portfolio coaching,Marketing,Makeup,350,4.3,13,Advanced
+Areeba F.,Email marketing: first steps,Marketing,Freelancing,0,4.6,1,Beginner
+Iqra H.,Email marketing: the basics,Marketing,Art,0,4.1,38,Beginner
+Zoya A.,Email marketing: guided start,Marketing,Language,0,4.7,40,Beginner
+Taha H.,Email marketing: practice session,Marketing,Science,100,4.1,57,Intermediate
+Taha H.,Email marketing: mini project,Marketing,Freelancing,150,4.0,52,Intermediate
+Umar S.,Email marketing: fix common mistakes,Marketing,Repairs,50,4.5,37,Intermediate
+Areeba T.,Email marketing: advanced techniques,Marketing,Coding,200,4.4,17,Advanced
+Hassan B.,Email marketing: masterclass,Marketing,Pottery,150,4.8,28,Advanced
+Saad M.,Email marketing: portfolio coaching,Marketing,Gardening,400,4.0,26,Advanced
+Faizan M.,Content planning: first steps,Marketing,Art,0,4.7,13,Beginner
+Danish H.,Content planning: the basics,Marketing,Stitching,0,4.8,15,Beginner
+Shahzaib R.,Content planning: guided start,Marketing,Calligraphy,0,4.2,22,Beginner
+Zoya B.,Content planning: practice session,Marketing,Study,200,4.0,13,Intermediate
+Rida K.,Content planning: mini project,Marketing,Stitching,100,4.3,7,Intermediate
+Laiba S.,Content planning: fix common mistakes,Marketing,Writing,100,4.9,49,Intermediate
+Danish S.,Content planning: advanced techniques,Marketing,Public Speaking,300,4.4,33,Advanced
+Hira B.,Content planning: masterclass,Marketing,Photography,350,4.6,10,Advanced
+Umar M.,Content planning: portfolio coaching,Marketing,Fitness,150,4.3,25,Advanced
+Amna F.,Personal branding: first steps,Marketing,Gardening,0,4.8,22,Beginner
+Faizan A.,Personal branding: the basics,Marketing,Coding,0,4.8,36,Beginner
+Kashif M.,Personal branding: guided start,Marketing,Math,0,4.6,46,Beginner
+Areeba Z.,Personal branding: practice session,Marketing,Calligraphy,200,4.0,25,Intermediate
+Ali F.,Personal branding: mini project,Marketing,Makeup,200,4.2,42,Intermediate
+Noor Z.,Personal branding: fix common mistakes,Marketing,Public Speaking,100,4.6,50,Intermediate
+Taha T.,Personal branding: advanced techniques,Marketing,Science,250,4.3,51,Advanced
+Umar F.,Personal branding: masterclass,Marketing,Pottery,200,4.9,18,Advanced
+Noor S.,Personal branding: portfolio coaching,Marketing,Gardening,150,4.4,39,Advanced
+Rida A.,WhatsApp selling: first steps,Marketing,Photography,0,4.5,23,Beginner
+Noor S.,WhatsApp selling: the basics,Marketing,Video,0,4.2,50,Beginner
+Shahzaib Z.,WhatsApp selling: guided start,Marketing,Public Speaking,0,4.7,24,Beginner
+Fatima R.,WhatsApp selling: practice session,Marketing,Language,100,4.2,1,Intermediate
+Ali K.,WhatsApp selling: mini project,Marketing,Pottery,200,4.2,34,Intermediate
+Amna A.,WhatsApp selling: fix common mistakes,Marketing,Language,100,4.0,10,Intermediate
+Saad F.,WhatsApp selling: advanced techniques,Marketing,Calligraphy,150,4.1,47,Advanced
+Iqra B.,WhatsApp selling: masterclass,Marketing,Fitness,150,5.0,27,Advanced
+Saad T.,WhatsApp selling: portfolio coaching,Marketing,Science,150,4.9,60,Advanced
+Saad R.,Blog writing: first steps,Writing,Data,0,4.0,5,Beginner
+Kashif R.,Blog writing: the basics,Writing,Art,0,3.9,47,Beginner
+Taha Z.,Blog writing: guided start,Writing,Study,0,5.0,55,Beginner
+Ahmed F.,Blog writing: practice session,Writing,Video,0,3.8,5,Intermediate
+Taha B.,Blog writing: mini project,Writing,Gardening,100,4.0,45,Intermediate
+Shahzaib M.,Blog writing: fix common mistakes,Writing,Crochet,50,4.9,12,Intermediate
+Umar R.,Blog writing: advanced techniques,Writing,Mehndi,200,4.3,23,Advanced
+Hira S.,Blog writing: masterclass,Writing,Design,250,5.0,28,Advanced
+Taha F.,Blog writing: portfolio coaching,Writing,Stitching,400,4.9,57,Advanced
+Fatima A.,CV writing: first steps,Writing,Gardening,0,4.4,50,Beginner
+Ahmed S.,CV writing: the basics,Writing,Science,0,4.7,43,Beginner
+Ali S.,CV writing: guided start,Writing,Gardening,0,4.9,36,Beginner
+Noor R.,CV writing: practice session,Writing,Math,150,4.9,40,Intermediate
+Faizan T.,CV writing: mini project,Writing,Study,0,4.4,58,Intermediate
+Taha A.,CV writing: fix common mistakes,Writing,Math,200,4.8,24,Intermediate
+Ali M.,CV writing: advanced techniques,Writing,Art,400,4.6,32,Advanced
+Amna R.,CV writing: masterclass,Writing,Mehndi,200,5.0,36,Advanced
+Shahzaib F.,CV writing: portfolio coaching,Writing,Mehndi,350,4.9,59,Advanced
+Iqra H.,Cover letters: first steps,Writing,Accounting,0,4.6,12,Beginner
+Ali Z.,Cover letters: the basics,Writing,Repairs,0,4.2,39,Beginner
+Faizan K.,Cover letters: guided start,Writing,Accounting,0,4.5,41,Beginner
+Faizan S.,Cover letters: practice session,Writing,Cooking,50,4.8,36,Intermediate
+Ahmed F.,Cover letters: mini project,Writing,Art,0,4.7,31,Intermediate
+Maryam Z.,Cover letters: fix common mistakes,Writing,Math,150,4.3,26,Intermediate
+Laiba F.,Cover letters: advanced techniques,Writing,Video,150,4.3,5,Advanced
+Areeba S.,Cover letters: masterclass,Writing,Pottery,150,4.7,38,Advanced
+Zoya M.,Cover letters: portfolio coaching,Writing,Video,250,3.8,5,Advanced
+Maryam H.,Story writing: first steps,Writing,Language,0,4.6,53,Beginner
+Fatima H.,Story writing: the basics,Writing,Math,0,4.9,17,Beginner
+Areeba Z.,Story writing: guided start,Writing,Repairs,0,4.8,33,Beginner
+Noor R.,Story writing: practice session,Writing,Crochet,100,4.9,29,Intermediate
+Ahmed F.,Story writing: mini project,Writing,Accounting,100,4.6,7,Intermediate
+Faizan F.,Story writing: fix common mistakes,Writing,Photography,0,4.6,38,Intermediate
+Hira K.,Story writing: advanced techniques,Writing,Data,300,4.4,54,Advanced
+Ali B.,Story writing: masterclass,Writing,Language,300,4.8,30,Advanced
+Zoya Z.,Story writing: portfolio coaching,Writing,Marketing,150,4.9,13,Advanced
+Maryam M.,Proofreading: first steps,Writing,Data,0,4.9,5,Beginner
+Saad B.,Proofreading: the basics,Writing,Makeup,0,4.0,11,Beginner
+Iqra M.,Proofreading: guided start,Writing,Stitching,0,4.0,32,Beginner
+Hira K.,Proofreading: practice session,Writing,Cooking,50,4.9,30,Intermediate
+Shahzaib K.,Proofreading: mini project,Writing,Chess,50,3.9,10,Intermediate
+Shahzaib S.,Proofreading: fix common mistakes,Writing,Embroidery,100,3.9,34,Intermediate
+Noor A.,Proofreading: advanced techniques,Writing,Fitness,300,4.3,51,Advanced
+Kashif T.,Proofreading: masterclass,Writing,Embroidery,400,4.9,29,Advanced
+Umar T.,Proofreading: portfolio coaching,Writing,Mehndi,200,4.3,33,Advanced
+Saad S.,Scriptwriting: first steps,Writing,Marketing,0,4.4,10,Beginner
+Laiba M.,Scriptwriting: the basics,Writing,Video,0,4.5,17,Beginner
+Laiba M.,Scriptwriting: guided start,Writing,Stitching,0,4.2,48,Beginner
+Amna B.,Scriptwriting: practice session,Writing,Study,0,4.4,23,Intermediate
+Amna Z.,Scriptwriting: mini project,Writing,Science,100,4.0,21,Intermediate
+Danish S.,Scriptwriting: fix common mistakes,Writing,Video,0,4.9,20,Intermediate
+Fatima Z.,Scriptwriting: advanced techniques,Writing,Chess,300,4.9,40,Advanced
+Fatima S.,Scriptwriting: masterclass,Writing,Makeup,400,4.0,44,Advanced
+Taha M.,Scriptwriting: portfolio coaching,Writing,Embroidery,400,4.5,42,Advanced
+Maryam H.,Poetry: first steps,Writing,Repairs,0,5.0,19,Beginner
+Areeba A.,Poetry: the basics,Writing,Embroidery,0,4.5,4,Beginner
+Rida T.,Poetry: guided start,Writing,Crochet,0,3.9,13,Beginner
+Umar K.,Poetry: practice session,Writing,Video,50,5.0,42,Intermediate
+Ali K.,Poetry: mini project,Writing,Coding,200,5.0,37,Intermediate
+Noor Z.,Poetry: fix common mistakes,Writing,Repairs,0,3.8,17,Intermediate
+Laiba T.,Poetry: advanced techniques,Writing,Data,300,4.0,22,Advanced
+Taha H.,Poetry: masterclass,Writing,Video,350,4.1,12,Advanced
+Laiba T.,Poetry: portfolio coaching,Writing,Mehndi,150,4.6,17,Advanced
+Amna A.,Translation: first steps,Writing,Language,0,4.5,24,Beginner
+Areeba B.,Translation: the basics,Writing,Data,0,4.7,44,Beginner
+Rida F.,Translation: guided start,Writing,Art,0,4.2,17,Beginner
+Ali A.,Translation: practice session,Writing,Art,200,4.5,1,Intermediate
+Taha M.,Translation: mini project,Writing,Fitness,200,4.2,24,Intermediate
+Fatima K.,Translation: fix common mistakes,Writing,Science,50,4.0,22,Intermediate
+Saad B.,Translation: advanced techniques,Writing,Public Speaking,200,4.8,9,Advanced
+Maryam T.,Translation: masterclass,Writing,Public Speaking,150,4.5,10,Advanced
+Areeba S.,Translation: portfolio coaching,Writing,Science,350,4.7,31,Advanced
+Ahmed H.,Algebra: first steps,Math,Art,0,4.0,46,Beginner
+Ali H.,Algebra: the basics,Math,Pottery,0,4.8,59,Beginner
+Hassan S.,Algebra: guided start,Math,Public Speaking,0,4.3,15,Beginner
+Ahmed H.,Algebra: practice session,Math,Crochet,100,5.0,30,Intermediate
+Rida H.,Algebra: mini project,Math,Coding,0,4.5,28,Intermediate
+Hassan K.,Algebra: fix common mistakes,Math,Language,50,4.7,12,Intermediate
+Hassan R.,Algebra: advanced techniques,Math,Chess,150,4.2,21,Advanced
+Zoya H.,Algebra: masterclass,Math,Crochet,350,4.0,49,Advanced
+Noor B.,Algebra: portfolio coaching,Math,Repairs,250,4.4,27,Advanced
+Taha Z.,Calculus: first steps,Math,Coding,0,4.4,59,Beginner
+Taha A.,Calculus: the basics,Math,Calligraphy,0,4.4,54,Beginner
+Ahmed B.,Calculus: guided start,Math,Writing,0,4.7,21,Beginner
+Rida R.,Calculus: practice session,Math,Stitching,200,4.1,12,Intermediate
+Iqra S.,Calculus: mini project,Math,Language,50,4.1,27,Intermediate
+Hira R.,Calculus: fix common mistakes,Math,Video,100,0,0,Intermediate
+Hassan T.,Calculus: advanced techniques,Math,Crochet,200,4.1,26,Advanced
+Hira K.,Calculus: masterclass,Math,Crochet,250,4.6,21,Advanced
+Amna R.,Calculus: portfolio coaching,Math,Repairs,200,4.8,2,Advanced
+Saad B.,Statistics: first steps,Math,Language,0,3.9,4,Beginner
+Iqra B.,Statistics: the basics,Math,Music,0,4.4,12,Beginner
+Iqra H.,Statistics: guided start,Math,Video,0,4.6,31,Beginner
+Zoya K.,Statistics: practice session,Math,Language,100,4.9,36,Intermediate
+Saad B.,Statistics: mini project,Math,Marketing,100,4.3,8,Intermediate
+Ali F.,Statistics: fix common mistakes,Math,Public Speaking,200,5.0,43,Intermediate
+Hassan B.,Statistics: advanced techniques,Math,Accounting,400,4.2,2,Advanced
+Laiba K.,Statistics: masterclass,Math,Photography,150,4.0,14,Advanced
+Iqra F.,Statistics: portfolio coaching,Math,Gardening,250,4.3,26,Advanced
+Saad B.,Linear algebra: first steps,Math,Science,0,0,0,Beginner
+Areeba H.,Linear algebra: the basics,Math,Makeup,0,4.9,46,Beginner
+Iqra B.,Linear algebra: guided start,Math,Video,0,4.8,42,Beginner
+Hira A.,Linear algebra: practice session,Math,Study,0,3.9,42,Intermediate
+Maryam Z.,Linear algebra: mini project,Math,Mehndi,100,4.8,5,Intermediate
+Faizan Z.,Linear algebra: fix common mistakes,Math,Gardening,200,5.0,50,Intermediate
+Laiba T.,Linear algebra: advanced techniques,Math,Embroidery,400,4.2,50,Advanced
+Noor F.,Linear algebra: masterclass,Math,Photography,200,4.2,30,Advanced
+Hira Z.,Linear algebra: portfolio coaching,Math,Cooking,350,4.6,37,Advanced
+Rida A.,Geometry: first steps,Math,Art,0,4.3,8,Beginner
+Taha A.,Geometry: the basics,Math,Science,0,4.2,38,Beginner
+Zoya M.,Geometry: guided start,Math,Writing,0,4.4,7,Beginner
+Rida T.,Geometry: practice session,Math,Music,200,4.5,59,Intermediate
+Ahmed K.,Geometry: mini project,Math,Marketing,100,4.2,25,Intermediate
+Zoya M.,Geometry: fix common mistakes,Math,Repairs,200,4.2,13,Intermediate
+Fatima H.,Geometry: advanced techniques,Math,Data,250,4.1,5,Advanced
+Iqra M.,Geometry: masterclass,Math,Repairs,300,3.8,41,Advanced
+Noor M.,Geometry: portfolio coaching,Math,Art,350,3.8,3,Advanced
+Rida K.,Discrete math: first steps,Math,Accounting,0,4.8,38,Beginner
+Noor S.,Discrete math: the basics,Math,Video,0,4.7,21,Beginner
+Taha S.,Discrete math: guided start,Math,Video,0,4.2,47,Beginner
+Kashif A.,Discrete math: practice session,Math,Repairs,100,4.0,57,Intermediate
+Areeba S.,Discrete math: mini project,Math,Calligraphy,100,4.3,54,Intermediate
+Taha F.,Discrete math: fix common mistakes,Math,Photography,100,4.1,9,Intermediate
+Hira M.,Discrete math: advanced techniques,Math,Coding,400,4.8,54,Advanced
+Areeba H.,Discrete math: masterclass,Math,Study,150,4.7,27,Advanced
+Umar B.,Discrete math: portfolio coaching,Math,Pottery,250,4.1,32,Advanced
+Amna Z.,Probability: first steps,Math,Cooking,0,5.0,32,Beginner
+Amna F.,Probability: the basics,Math,Music,0,4.7,25,Beginner
+Fatima B.,Probability: guided start,Math,Chess,0,4.2,47,Beginner
+Ahmed Z.,Probability: practice session,Math,Repairs,50,4.0,43,Intermediate
+Laiba Z.,Probability: mini project,Math,Baking,0,4.2,37,Intermediate
+Hira H.,Probability: fix common mistakes,Math,Marketing,50,4.5,45,Intermediate
+Noor B.,Probability: advanced techniques,Math,Coding,350,4.5,56,Advanced
+Shahzaib B.,Probability: masterclass,Math,Writing,350,4.4,41,Advanced
+Zoya K.,Probability: portfolio coaching,Math,Art,200,4.9,13,Advanced
+Hira B.,Mental math: first steps,Math,Mehndi,0,0,0,Beginner
+Hira R.,Mental math: the basics,Math,Baking,0,4.2,25,Beginner
+Amna A.,Mental math: guided start,Math,Writing,0,4.8,15,Beginner
+Kashif S.,Mental math: practice session,Math,Gardening,100,5.0,17,Intermediate
+Amna S.,Mental math: mini project,Math,Baking,0,4.5,42,Intermediate
+Shahzaib S.,Mental math: fix common mistakes,Math,Science,50,4.9,49,Intermediate
+Umar K.,Mental math: advanced techniques,Math,Chess,200,4.7,51,Advanced
+Hassan K.,Mental math: masterclass,Math,Gardening,300,4.8,60,Advanced
+Hassan B.,Mental math: portfolio coaching,Math,Pottery,400,0,0,Advanced
+Taha M.,Physics: first steps,Science,Design,0,4.3,5,Beginner
+Zoya K.,Physics: the basics,Science,Repairs,0,4.2,32,Beginner
+Taha B.,Physics: guided start,Science,Writing,0,4.4,23,Beginner
+Maryam T.,Physics: practice session,Science,Embroidery,0,4.1,23,Intermediate
+Noor Z.,Physics: mini project,Science,Freelancing,100,4.5,22,Intermediate
+Hassan Z.,Physics: fix common mistakes,Science,Repairs,100,4.2,18,Intermediate
+Faizan M.,Physics: advanced techniques,Science,Study,150,4.2,23,Advanced
+Taha R.,Physics: masterclass,Science,Design,150,4.9,21,Advanced
+Amna A.,Physics: portfolio coaching,Science,Stitching,250,5.0,14,Advanced
+Faizan S.,Chemistry: first steps,Science,Photography,0,4.3,12,Beginner
+Taha S.,Chemistry: the basics,Science,Stitching,0,4.8,14,Beginner
+Ahmed A.,Chemistry: guided start,Science,Music,0,4.1,23,Beginner
+Amna A.,Chemistry: practice session,Science,Marketing,100,4.5,43,Intermediate
+Taha B.,Chemistry: mini project,Science,Makeup,50,4.0,34,Intermediate
+Rida F.,Chemistry: fix common mistakes,Science,Repairs,50,4.5,16,Intermediate
+Rida M.,Chemistry: advanced techniques,Science,Calligraphy,200,4.5,42,Advanced
+Kashif Z.,Chemistry: masterclass,Science,Video,200,4.0,45,Advanced
+Danish T.,Chemistry: portfolio coaching,Science,Freelancing,250,4.7,19,Advanced
+Laiba H.,Biology: first steps,Science,Crochet,0,4.3,60,Beginner
+Noor Z.,Biology: the basics,Science,Study,0,4.7,53,Beginner
+Kashif S.,Biology: guided start,Science,Math,0,5.0,23,Beginner
+Umar B.,Biology: practice session,Science,Freelancing,0,4.5,41,Intermediate
+Rida F.,Biology: mini project,Science,Cooking,150,4.8,59,Intermediate
+Rida A.,Biology: fix common mistakes,Science,Design,0,4.5,11,Intermediate
+Hassan S.,Biology: advanced techniques,Science,Math,200,4.1,28,Advanced
+Noor M.,Biology: masterclass,Science,Freelancing,200,3.8,12,Advanced
+Hassan B.,Biology: portfolio coaching,Science,Design,250,4.5,23,Advanced
+Ahmed F.,Electronics: first steps,Science,Repairs,0,4.2,7,Beginner
+Maryam B.,Electronics: the basics,Science,Woodwork,0,4.0,17,Beginner
+Shahzaib K.,Electronics: guided start,Science,Math,0,4.9,28,Beginner
+Maryam H.,Electronics: practice session,Science,Calligraphy,0,3.9,46,Intermediate
+Kashif Z.,Electronics: mini project,Science,Freelancing,200,4.8,35,Intermediate
+Faizan S.,Electronics: fix common mistakes,Science,Music,50,4.7,24,Intermediate
+Danish H.,Electronics: advanced techniques,Science,Cooking,300,4.1,53,Advanced
+Saad K.,Electronics: masterclass,Science,Music,350,3.9,15,Advanced
+Zoya M.,Electronics: portfolio coaching,Science,Gardening,150,4.4,13,Advanced
+Kashif A.,Arduino: first steps,Science,Freelancing,0,4.7,32,Beginner
+Fatima R.,Arduino: the basics,Science,Embroidery,0,4.0,47,Beginner
+Amna F.,Arduino: guided start,Science,Writing,0,4.7,31,Beginner
+Taha S.,Arduino: practice session,Science,Writing,100,4.1,58,Intermediate
+Hira M.,Arduino: mini project,Science,Public Speaking,50,4.8,41,Intermediate
+Iqra M.,Arduino: fix common mistakes,Science,Makeup,0,3.9,16,Intermediate
+Laiba Z.,Arduino: advanced techniques,Science,Data,250,4.1,24,Advanced
+Ali K.,Arduino: masterclass,Science,Cooking,300,4.8,51,Advanced
+Faizan Z.,Arduino: portfolio coaching,Science,Public Speaking,200,4.6,35,Advanced
+Taha K.,Astronomy: first steps,Science,Crochet,0,4.8,8,Beginner
+Areeba S.,Astronomy: the basics,Science,Art,0,4.8,50,Beginner
+Areeba H.,Astronomy: guided start,Science,Woodwork,0,3.9,45,Beginner
+Rida F.,Astronomy: practice session,Science,Mehndi,100,4.1,11,Intermediate
+Iqra F.,Astronomy: mini project,Science,Video,100,4.0,24,Intermediate
+Danish F.,Astronomy: fix common mistakes,Science,Marketing,150,4.5,53,Intermediate
+Rida S.,Astronomy: advanced techniques,Science,Data,200,3.9,28,Advanced
+Ahmed Z.,Astronomy: masterclass,Science,Video,200,4.4,28,Advanced
+Maryam Z.,Astronomy: portfolio coaching,Science,Baking,200,4.9,54,Advanced
+Fatima M.,Lab reports: first steps,Science,Video,0,4.4,11,Beginner
+Taha K.,Lab reports: the basics,Science,Study,0,4.1,4,Beginner
+Umar A.,Lab reports: guided start,Science,Data,0,4.5,51,Beginner
+Hira H.,Lab reports: practice session,Science,Language,0,4.1,12,Intermediate
+Kashif F.,Lab reports: mini project,Science,Cooking,0,3.8,16,Intermediate
+Fatima H.,Lab reports: fix common mistakes,Science,Accounting,100,4.9,14,Intermediate
+Hira A.,Lab reports: advanced techniques,Science,Video,300,4.2,7,Advanced
+Kashif A.,Lab reports: masterclass,Science,Baking,150,4.1,28,Advanced
+Amna R.,Lab reports: portfolio coaching,Science,Makeup,150,4.9,20,Advanced
+Hira K.,Robotics: first steps,Science,Art,0,3.9,25,Beginner
+Rida S.,Robotics: the basics,Science,Crochet,0,4.3,60,Beginner
+Rida S.,Robotics: guided start,Science,Cooking,0,4.0,49,Beginner
+Areeba H.,Robotics: practice session,Science,Crochet,100,3.9,57,Intermediate
+Laiba H.,Robotics: mini project,Science,Math,50,4.4,29,Intermediate
+Fatima R.,Robotics: fix common mistakes,Science,Design,0,3.8,5,Intermediate
+Taha H.,Robotics: advanced techniques,Science,Marketing,400,4.8,31,Advanced
+Danish F.,Robotics: masterclass,Science,Makeup,250,4.3,27,Advanced
+Maryam A.,Robotics: portfolio coaching,Science,Music,150,4.3,42,Advanced
+Rida Z.,Debating: first steps,Public Speaking,Baking,0,4.2,20,Beginner
+Ahmed B.,Debating: the basics,Public Speaking,Calligraphy,0,3.9,8,Beginner
+Maryam T.,Debating: guided start,Public Speaking,Repairs,0,4.8,18,Beginner
+Hassan K.,Debating: practice session,Public Speaking,Design,0,4.7,5,Intermediate
+Taha Z.,Debating: mini project,Public Speaking,Music,100,4.6,45,Intermediate
+Umar B.,Debating: fix common mistakes,Public Speaking,Writing,200,4.4,26,Intermediate
+Amna B.,Debating: advanced techniques,Public Speaking,Art,300,4.9,28,Advanced
+Noor S.,Debating: masterclass,Public Speaking,Makeup,300,4.7,12,Advanced
+Rida T.,Debating: portfolio coaching,Public Speaking,Cooking,300,4.8,25,Advanced
+Ahmed S.,Storytelling: first steps,Public Speaking,Cooking,0,4.8,37,Beginner
+Saad S.,Storytelling: the basics,Public Speaking,Music,0,4.7,12,Beginner
+Fatima F.,Storytelling: guided start,Public Speaking,Freelancing,0,4.4,17,Beginner
+Iqra H.,Storytelling: practice session,Public Speaking,Video,100,4.5,9,Intermediate
+Ahmed Z.,Storytelling: mini project,Public Speaking,Gardening,100,4.6,5,Intermediate
+Laiba S.,Storytelling: fix common mistakes,Public Speaking,Repairs,100,4.7,58,Intermediate
+Umar R.,Storytelling: advanced techniques,Public Speaking,Calligraphy,150,4.4,59,Advanced
+Amna M.,Storytelling: masterclass,Public Speaking,Study,150,4.8,51,Advanced
+Ali F.,Storytelling: portfolio coaching,Public Speaking,Writing,150,4.1,1,Advanced
+Hassan T.,Interview practice: first steps,Public Speaking,Embroidery,0,4.5,5,Beginner
+Saad K.,Interview practice: the basics,Public Speaking,Data,0,5.0,4,Beginner
+Iqra Z.,Interview practice: guided start,Public Speaking,Baking,0,4.2,28,Beginner
+Umar T.,Interview practice: practice session,Public Speaking,Crochet,0,4.3,36,Intermediate
+Umar B.,Interview practice: mini project,Public Speaking,Art,150,3.9,3,Intermediate
+Laiba K.,Interview practice: fix common mistakes,Public Speaking,Crochet,200,4.4,13,Intermediate
+Areeba A.,Interview practice: advanced techniques,Public Speaking,Calligraphy,200,4.3,36,Advanced
+Faizan K.,Interview practice: masterclass,Public Speaking,Makeup,250,4.6,19,Advanced
+Rida S.,Interview practice: portfolio coaching,Public Speaking,Mehndi,150,4.1,6,Advanced
+Noor T.,Voice control: first steps,Public Speaking,Data,0,4.4,7,Beginner
+Maryam M.,Voice control: the basics,Public Speaking,Baking,0,4.3,46,Beginner
+Rida K.,Voice control: guided start,Public Speaking,Freelancing,0,5.0,57,Beginner
+Zoya K.,Voice control: practice session,Public Speaking,Data,50,4.8,27,Intermediate
+Faizan F.,Voice control: mini project,Public Speaking,Accounting,50,4.8,8,Intermediate
+Iqra F.,Voice control: fix common mistakes,Public Speaking,Photography,0,4.1,5,Intermediate
+Danish R.,Voice control: advanced techniques,Public Speaking,Gardening,350,4.0,59,Advanced
+Maryam B.,Voice control: masterclass,Public Speaking,Stitching,400,4.4,6,Advanced
+Areeba A.,Voice control: portfolio coaching,Public Speaking,Pottery,400,4.0,33,Advanced
+Amna R.,Stage confidence: first steps,Public Speaking,Embroidery,0,4.2,25,Beginner
+Faizan K.,Stage confidence: the basics,Public Speaking,Music,0,4.6,44,Beginner
+Rida R.,Stage confidence: guided start,Public Speaking,Embroidery,0,4.3,25,Beginner
+Noor T.,Stage confidence: practice session,Public Speaking,Gardening,50,3.8,32,Intermediate
+Hassan T.,Stage confidence: mini project,Public Speaking,Stitching,0,4.8,15,Intermediate
+Zoya S.,Stage confidence: fix common mistakes,Public Speaking,Mehndi,100,4.2,57,Intermediate
+Taha T.,Stage confidence: advanced techniques,Public Speaking,Crochet,250,4.0,51,Advanced
+Laiba T.,Stage confidence: masterclass,Public Speaking,Embroidery,150,4.4,9,Advanced
+Saad F.,Stage confidence: portfolio coaching,Public Speaking,Repairs,150,4.5,33,Advanced
+Noor K.,Hosting: first steps,Public Speaking,Calligraphy,0,3.9,54,Beginner
+Amna A.,Hosting: the basics,Public Speaking,Art,0,4.1,13,Beginner
+Ali S.,Hosting: guided start,Public Speaking,Woodwork,0,4.6,29,Beginner
+Hira R.,Hosting: practice session,Public Speaking,Cooking,0,4.1,6,Intermediate
+Zoya R.,Hosting: mini project,Public Speaking,Science,150,4.6,6,Intermediate
+Zoya K.,Hosting: fix common mistakes,Public Speaking,Embroidery,0,5.0,15,Intermediate
+Ahmed B.,Hosting: advanced techniques,Public Speaking,Chess,250,4.8,36,Advanced
+Laiba S.,Hosting: masterclass,Public Speaking,Math,150,4.0,40,Advanced
+Faizan S.,Hosting: portfolio coaching,Public Speaking,Cooking,300,4.2,9,Advanced
+Danish B.,Pitching: first steps,Public Speaking,Repairs,0,5.0,10,Beginner
+Noor Z.,Pitching: the basics,Public Speaking,Art,0,4.9,50,Beginner
+Maryam Z.,Pitching: guided start,Public Speaking,Crochet,0,4.2,51,Beginner
+Rida B.,Pitching: practice session,Public Speaking,Coding,150,4.2,23,Intermediate
+Iqra K.,Pitching: mini project,Public Speaking,Art,200,4.7,47,Intermediate
+Zoya S.,Pitching: fix common mistakes,Public Speaking,Chess,100,4.5,28,Intermediate
+Shahzaib F.,Pitching: advanced techniques,Public Speaking,Accounting,150,3.9,44,Advanced
+Saad H.,Pitching: masterclass,Public Speaking,Study,400,4.1,43,Advanced
+Danish M.,Pitching: portfolio coaching,Public Speaking,Fitness,400,4.3,21,Advanced
+Ahmed F.,Group discussion: first steps,Public Speaking,Data,0,5.0,50,Beginner
+Zoya B.,Group discussion: the basics,Public Speaking,Language,0,4.3,11,Beginner
+Kashif R.,Group discussion: guided start,Public Speaking,Writing,0,4.9,1,Beginner
+Saad A.,Group discussion: practice session,Public Speaking,Science,100,4.3,14,Intermediate
+Kashif R.,Group discussion: mini project,Public Speaking,Music,100,3.9,19,Intermediate
+Noor A.,Group discussion: fix common mistakes,Public Speaking,Freelancing,150,0,0,Intermediate
+Hira M.,Group discussion: advanced techniques,Public Speaking,Design,300,3.8,12,Advanced
+Areeba S.,Group discussion: masterclass,Public Speaking,Repairs,150,4.4,54,Advanced
+Umar Z.,Group discussion: portfolio coaching,Public Speaking,Music,250,4.5,53,Advanced
+Amna K.,Fiverr profile: first steps,Freelancing,Art,0,0,0,Beginner
+Hassan S.,Fiverr profile: the basics,Freelancing,Math,0,4.4,39,Beginner
+Kashif B.,Fiverr profile: guided start,Freelancing,Music,0,4.6,6,Beginner
+Areeba T.,Fiverr profile: practice session,Freelancing,Public Speaking,100,3.8,46,Intermediate
+Kashif K.,Fiverr profile: mini project,Freelancing,Coding,200,4.5,38,Intermediate
+Shahzaib K.,Fiverr profile: fix common mistakes,Freelancing,Crochet,100,4.9,42,Intermediate
+Hira M.,Fiverr profile: advanced techniques,Freelancing,Science,300,4.4,57,Advanced
+Shahzaib Z.,Fiverr profile: masterclass,Freelancing,Coding,150,4.2,18,Advanced
+Laiba R.,Fiverr profile: portfolio coaching,Freelancing,Pottery,350,4.5,15,Advanced
+Ali R.,Upwork proposals: first steps,Freelancing,Gardening,0,4.9,42,Beginner
+Laiba F.,Upwork proposals: the basics,Freelancing,Public Speaking,0,4.7,40,Beginner
+Faizan A.,Upwork proposals: guided start,Freelancing,Repairs,0,4.1,19,Beginner
+Saad M.,Upwork proposals: practice session,Freelancing,Repairs,200,0,0,Intermediate
+Hira A.,Upwork proposals: mini project,Freelancing,Makeup,200,4.0,3,Intermediate
+Amna H.,Upwork proposals: fix common mistakes,Freelancing,Fitness,100,4.6,15,Intermediate
+Noor Z.,Upwork proposals: advanced techniques,Freelancing,Science,350,4.0,38,Advanced
+Zoya T.,Upwork proposals: masterclass,Freelancing,Pottery,150,4.3,15,Advanced
+Zoya F.,Upwork proposals: portfolio coaching,Freelancing,Woodwork,250,4.5,9,Advanced
+Maryam M.,Client messaging: first steps,Freelancing,Design,0,4.4,49,Beginner
+Kashif A.,Client messaging: the basics,Freelancing,Video,0,4.0,50,Beginner
+Ali R.,Client messaging: guided start,Freelancing,Data,0,4.5,53,Beginner
+Noor M.,Client messaging: practice session,Freelancing,Language,200,4.0,4,Intermediate
+Maryam T.,Client messaging: mini project,Freelancing,Repairs,50,3.8,59,Intermediate
+Zoya T.,Client messaging: fix common mistakes,Freelancing,Chess,0,4.0,54,Intermediate
+Saad K.,Client messaging: advanced techniques,Freelancing,Baking,150,4.9,13,Advanced
+Iqra B.,Client messaging: masterclass,Freelancing,Pottery,150,4.7,55,Advanced
+Rida M.,Client messaging: portfolio coaching,Freelancing,Data,300,4.0,40,Advanced
+Noor R.,Pricing work: first steps,Freelancing,Crochet,0,4.0,11,Beginner
+Laiba S.,Pricing work: the basics,Freelancing,Cooking,0,4.8,43,Beginner
+Faizan F.,Pricing work: guided start,Freelancing,Study,0,4.5,38,Beginner
+Saad H.,Pricing work: practice session,Freelancing,Repairs,100,4.6,56,Intermediate
+Umar H.,Pricing work: mini project,Freelancing,Chess,200,4.2,55,Intermediate
+Noor B.,Pricing work: fix common mistakes,Freelancing,Fitness,0,4.1,19,Intermediate
+Faizan F.,Pricing work: advanced techniques,Freelancing,Gardening,400,3.9,29,Advanced
+Taha F.,Pricing work: masterclass,Freelancing,Embroidery,250,3.9,25,Advanced
+Amna B.,Pricing work: portfolio coaching,Freelancing,Study,150,4.1,5,Advanced
+Ahmed R.,Portfolio building: first steps,Freelancing,Makeup,0,4.3,42,Beginner
+Amna M.,Portfolio building: the basics,Freelancing,Embroidery,0,4.1,1,Beginner
+Areeba M.,Portfolio building: guided start,Freelancing,Accounting,0,4.3,50,Beginner
+Saad R.,Portfolio building: practice session,Freelancing,Language,100,4.2,44,Intermediate
+Umar H.,Portfolio building: mini project,Freelancing,Art,100,4.2,18,Intermediate
+Kashif K.,Portfolio building: fix common mistakes,Freelancing,Music,100,4.5,12,Intermediate
+Umar S.,Portfolio building: advanced techniques,Freelancing,Language,150,4.5,60,Advanced
+Kashif K.,Portfolio building: masterclass,Freelancing,Music,300,3.9,16,Advanced
+Taha T.,Portfolio building: portfolio coaching,Freelancing,Art,350,4.0,44,Advanced
+Kashif R.,Virtual assistance: first steps,Freelancing,Data,0,0,0,Beginner
+Noor R.,Virtual assistance: the basics,Freelancing,Makeup,0,3.9,53,Beginner
+Hassan R.,Virtual assistance: guided start,Freelancing,Crochet,0,4.0,40,Beginner
+Saad K.,Virtual assistance: practice session,Freelancing,Mehndi,100,4.3,32,Intermediate
+Laiba S.,Virtual assistance: mini project,Freelancing,Public Speaking,100,5.0,18,Intermediate
+Iqra T.,Virtual assistance: fix common mistakes,Freelancing,Woodwork,50,3.8,11,Intermediate
+Ali K.,Virtual assistance: advanced techniques,Freelancing,Woodwork,400,4.4,51,Advanced
+Danish R.,Virtual assistance: masterclass,Freelancing,Chess,300,3.8,23,Advanced
+Danish B.,Virtual assistance: portfolio coaching,Freelancing,Language,300,4.6,46,Advanced
+Maryam R.,Data entry: first steps,Freelancing,Embroidery,0,4.3,14,Beginner
+Zoya R.,Data entry: the basics,Freelancing,Photography,0,4.3,36,Beginner
+Hassan K.,Data entry: guided start,Freelancing,Writing,0,3.9,14,Beginner
+Areeba M.,Data entry: practice session,Freelancing,Science,200,4.3,28,Intermediate
+Laiba T.,Data entry: mini project,Freelancing,Math,50,5.0,15,Intermediate
+Amna M.,Data entry: fix common mistakes,Freelancing,Marketing,100,4.7,16,Intermediate
+Laiba T.,Data entry: advanced techniques,Freelancing,Embroidery,150,4.6,31,Advanced
+Fatima K.,Data entry: masterclass,Freelancing,Accounting,200,3.9,3,Advanced
+Kashif K.,Data entry: portfolio coaching,Freelancing,Gardening,200,4.9,15,Advanced
+Faizan B.,Invoicing: first steps,Freelancing,Coding,0,4.7,26,Beginner
+Danish B.,Invoicing: the basics,Freelancing,Music,0,4.0,11,Beginner
+Maryam M.,Invoicing: guided start,Freelancing,Language,0,4.0,33,Beginner
+Areeba H.,Invoicing: practice session,Freelancing,Video,100,3.9,41,Intermediate
+Ahmed R.,Invoicing: mini project,Freelancing,Makeup,100,4.7,20,Intermediate
+Hira K.,Invoicing: fix common mistakes,Freelancing,Stitching,100,4.4,28,Intermediate
+Zoya M.,Invoicing: advanced techniques,Freelancing,Chess,200,4.8,52,Advanced
+Amna T.,Invoicing: masterclass,Freelancing,Language,350,4.0,45,Advanced
+Iqra T.,Invoicing: portfolio coaching,Freelancing,Baking,250,4.6,43,Advanced
+Faizan M.,Everyday makeup: first steps,Makeup,Music,0,4.1,6,Beginner
+Noor A.,Everyday makeup: the basics,Makeup,Design,0,4.3,53,Beginner
+Areeba M.,Everyday makeup: guided start,Makeup,Calligraphy,0,4.4,55,Beginner
+Hira K.,Everyday makeup: practice session,Makeup,Embroidery,150,4.7,45,Intermediate
+Kashif Z.,Everyday makeup: mini project,Makeup,Photography,100,4.8,35,Intermediate
+Ali Z.,Everyday makeup: fix common mistakes,Makeup,Pottery,100,4.7,5,Intermediate
+Amna M.,Everyday makeup: advanced techniques,Makeup,Marketing,350,4.0,34,Advanced
+Shahzaib H.,Everyday makeup: masterclass,Makeup,Marketing,400,5.0,35,Advanced
+Danish M.,Everyday makeup: portfolio coaching,Makeup,Marketing,300,4.7,49,Advanced
+Iqra K.,Bridal makeup: first steps,Makeup,Crochet,0,4.6,44,Beginner
+Zoya Z.,Bridal makeup: the basics,Makeup,Crochet,0,4.8,8,Beginner
+Faizan S.,Bridal makeup: guided start,Makeup,Public Speaking,0,4.0,18,Beginner
+Amna M.,Bridal makeup: practice session,Makeup,Design,50,3.9,19,Intermediate
+Danish Z.,Bridal makeup: mini project,Makeup,Study,100,4.0,58,Intermediate
+Umar M.,Bridal makeup: fix common mistakes,Makeup,Chess,200,4.5,18,Intermediate
+Iqra T.,Bridal makeup: advanced techniques,Makeup,Art,150,4.1,19,Advanced
+Maryam T.,Bridal makeup: masterclass,Makeup,Mehndi,300,4.1,60,Advanced
+Hira M.,Bridal makeup: portfolio coaching,Makeup,Baking,400,0,0,Advanced
+Danish R.,Eye makeup: first steps,Makeup,Cooking,0,4.9,20,Beginner
+Maryam K.,Eye makeup: the basics,Makeup,Design,0,4.4,1,Beginner
+Saad H.,Eye makeup: guided start,Makeup,Photography,0,3.9,17,Beginner
+Umar T.,Eye makeup: practice session,Makeup,Stitching,100,4.3,21,Intermediate
+Zoya S.,Eye makeup: mini project,Makeup,Calligraphy,0,4.2,37,Intermediate
+Ahmed M.,Eye makeup: fix common mistakes,Makeup,Art,150,4.9,49,Intermediate
+Taha S.,Eye makeup: advanced techniques,Makeup,Marketing,250,4.2,35,Advanced
+Iqra Z.,Eye makeup: masterclass,Makeup,Repairs,200,3.9,15,Advanced
+Hira A.,Eye makeup: portfolio coaching,Makeup,Embroidery,200,4.6,56,Advanced
+Saad T.,Skin preparation: first steps,Makeup,Crochet,0,4.8,15,Beginner
+Kashif M.,Skin preparation: the basics,Makeup,Crochet,0,3.9,22,Beginner
+Hira R.,Skin preparation: guided start,Makeup,Writing,0,5.0,42,Beginner
+Noor A.,Skin preparation: practice session,Makeup,Language,50,4.1,2,Intermediate
+Saad T.,Skin preparation: mini project,Makeup,Writing,0,4.9,31,Intermediate
+Rida Z.,Skin preparation: fix common mistakes,Makeup,Study,200,4.8,6,Intermediate
+Danish Z.,Skin preparation: advanced techniques,Makeup,Chess,200,4.2,19,Advanced
+Kashif M.,Skin preparation: masterclass,Makeup,Accounting,150,4.3,59,Advanced
+Kashif S.,Skin preparation: portfolio coaching,Makeup,Embroidery,250,4.0,1,Advanced
+Umar S.,Hair styling: first steps,Makeup,Chess,0,5.0,32,Beginner
+Shahzaib B.,Hair styling: the basics,Makeup,Mehndi,0,5.0,14,Beginner
+Danish T.,Hair styling: guided start,Makeup,Fitness,0,4.6,6,Beginner
+Hassan R.,Hair styling: practice session,Makeup,Video,100,4.7,43,Intermediate
+Amna S.,Hair styling: mini project,Makeup,Marketing,0,4.1,19,Intermediate
+Faizan A.,Hair styling: fix common mistakes,Makeup,Embroidery,100,4.4,19,Intermediate
+Fatima Z.,Hair styling: advanced techniques,Makeup,Art,150,4.0,13,Advanced
+Hassan B.,Hair styling: masterclass,Makeup,Writing,400,4.6,60,Advanced
+Shahzaib F.,Hair styling: portfolio coaching,Makeup,Design,400,4.4,2,Advanced
+Zoya Z.,Hijab styling: first steps,Makeup,Crochet,0,4.8,31,Beginner
+Ali R.,Hijab styling: the basics,Makeup,Science,0,4.1,17,Beginner
+Iqra F.,Hijab styling: guided start,Makeup,Gardening,0,5.0,2,Beginner
+Danish H.,Hijab styling: practice session,Makeup,Study,200,3.8,55,Intermediate
+Laiba K.,Hijab styling: mini project,Makeup,Study,200,4.4,42,Intermediate
+Ali R.,Hijab styling: fix common mistakes,Makeup,Art,100,4.6,60,Intermediate
+Kashif Z.,Hijab styling: advanced techniques,Makeup,Data,350,4.8,6,Advanced
+Saad S.,Hijab styling: masterclass,Makeup,Chess,150,4.4,25,Advanced
+Rida R.,Hijab styling: portfolio coaching,Makeup,Accounting,200,4.9,49,Advanced
+Areeba K.,Nail art: first steps,Makeup,Cooking,0,3.9,32,Beginner
+Zoya M.,Nail art: the basics,Makeup,Science,0,3.9,7,Beginner
+Rida T.,Nail art: guided start,Makeup,Writing,0,4.0,54,Beginner
+Saad A.,Nail art: practice session,Makeup,Language,150,4.2,13,Intermediate
+Umar A.,Nail art: mini project,Makeup,Art,100,4.0,14,Intermediate
+Kashif S.,Nail art: fix common mistakes,Makeup,Woodwork,0,4.9,58,Intermediate
+Danish R.,Nail art: advanced techniques,Makeup,Calligraphy,400,4.7,56,Advanced
+Saad T.,Nail art: masterclass,Makeup,Crochet,400,4.5,13,Advanced
+Ahmed M.,Nail art: portfolio coaching,Makeup,Math,300,4.8,10,Advanced
+Noor B.,Party looks: first steps,Makeup,Fitness,0,4.1,51,Beginner
+Umar M.,Party looks: the basics,Makeup,Freelancing,0,4.4,6,Beginner
+Rida Z.,Party looks: guided start,Makeup,Math,0,4.0,60,Beginner
+Ahmed K.,Party looks: practice session,Makeup,Science,200,3.8,41,Intermediate
+Areeba Z.,Party looks: mini project,Makeup,Coding,150,4.0,48,Intermediate
+Areeba B.,Party looks: fix common mistakes,Makeup,Art,100,4.1,40,Intermediate
+Rida R.,Party looks: advanced techniques,Makeup,Study,350,4.3,23,Advanced
+Shahzaib B.,Party looks: masterclass,Makeup,Gardening,250,3.8,19,Advanced
+Amna S.,Party looks: portfolio coaching,Makeup,Gardening,400,4.0,7,Advanced
+Fatima A.,Scarves: first steps,Crochet,Baking,0,4.5,7,Beginner
+Ahmed K.,Scarves: the basics,Crochet,Woodwork,0,4.4,9,Beginner
+Ahmed H.,Scarves: guided start,Crochet,Data,0,4.6,20,Beginner
+Kashif S.,Scarves: practice session,Crochet,Music,100,3.9,16,Intermediate
+Fatima B.,Scarves: mini project,Crochet,Photography,50,4.5,51,Intermediate
+Zoya F.,Scarves: fix common mistakes,Crochet,Coding,200,4.3,45,Intermediate
+Zoya Z.,Scarves: advanced techniques,Crochet,Marketing,200,4.7,4,Advanced
+Umar Z.,Scarves: masterclass,Crochet,Design,350,4.3,8,Advanced
+Umar Z.,Scarves: portfolio coaching,Crochet,Baking,200,4.3,32,Advanced
+Laiba M.,Bags: first steps,Crochet,Language,0,4.3,13,Beginner
+Taha T.,Bags: the basics,Crochet,Mehndi,0,5.0,52,Beginner
+Hassan M.,Bags: guided start,Crochet,Woodwork,0,4.5,46,Beginner
+Areeba Z.,Bags: practice session,Crochet,Stitching,0,4.6,16,Intermediate
+Ahmed S.,Bags: mini project,Crochet,Video,100,4.2,53,Intermediate
+Maryam T.,Bags: fix common mistakes,Crochet,Public Speaking,50,4.0,10,Intermediate
+Iqra Z.,Bags: advanced techniques,Crochet,Makeup,350,4.1,17,Advanced
+Maryam K.,Bags: masterclass,Crochet,Repairs,400,4.3,9,Advanced
+Laiba H.,Bags: portfolio coaching,Crochet,Gardening,350,4.0,10,Advanced
+Noor F.,Amigurumi: first steps,Crochet,Music,0,4.8,13,Beginner
+Amna S.,Amigurumi: the basics,Crochet,Music,0,4.0,19,Beginner
+Ahmed R.,Amigurumi: guided start,Crochet,Data,0,4.9,23,Beginner
+Rida M.,Amigurumi: practice session,Crochet,Makeup,100,4.0,11,Intermediate
+Saad F.,Amigurumi: mini project,Crochet,Pottery,100,4.9,52,Intermediate
+Zoya T.,Amigurumi: fix common mistakes,Crochet,Writing,200,4.5,52,Intermediate
+Noor T.,Amigurumi: advanced techniques,Crochet,Cooking,200,3.8,11,Advanced
+Areeba F.,Amigurumi: masterclass,Crochet,Language,400,5.0,47,Advanced
+Umar K.,Amigurumi: portfolio coaching,Crochet,Math,150,4.4,13,Advanced
+Hira K.,Baby blankets: first steps,Crochet,Data,0,4.1,38,Beginner
+Ahmed Z.,Baby blankets: the basics,Crochet,Freelancing,0,4.6,22,Beginner
+Ahmed A.,Baby blankets: guided start,Crochet,Stitching,0,4.5,36,Beginner
+Laiba R.,Baby blankets: practice session,Crochet,Embroidery,150,4.1,5,Intermediate
+Noor S.,Baby blankets: mini project,Crochet,Coding,150,4.8,48,Intermediate
+Umar R.,Baby blankets: fix common mistakes,Crochet,Freelancing,100,4.7,16,Intermediate
+Umar H.,Baby blankets: advanced techniques,Crochet,Accounting,350,4.8,19,Advanced
+Noor K.,Baby blankets: masterclass,Crochet,Cooking,350,4.1,41,Advanced
+Ahmed B.,Baby blankets: portfolio coaching,Crochet,Public Speaking,150,4.3,14,Advanced
+Taha R.,Caps: first steps,Crochet,Mehndi,0,4.9,36,Beginner
+Taha T.,Caps: the basics,Crochet,Writing,0,4.2,15,Beginner
+Umar T.,Caps: guided start,Crochet,Stitching,0,3.8,36,Beginner
+Rida S.,Caps: practice session,Crochet,Study,100,4.5,32,Intermediate
+Laiba S.,Caps: mini project,Crochet,Stitching,200,3.9,26,Intermediate
+Noor F.,Caps: fix common mistakes,Crochet,Design,0,4.5,1,Intermediate
+Maryam K.,Caps: advanced techniques,Crochet,Data,200,4.8,8,Advanced
+Rida F.,Caps: masterclass,Crochet,Accounting,400,4.9,6,Advanced
+Faizan K.,Caps: portfolio coaching,Crochet,Mehndi,400,4.0,9,Advanced
+Taha S.,Flowers: first steps,Crochet,Music,0,4.0,28,Beginner
+Amna F.,Flowers: the basics,Crochet,Math,0,4.2,19,Beginner
+Amna M.,Flowers: guided start,Crochet,Accounting,0,4.7,15,Beginner
+Shahzaib S.,Flowers: practice session,Crochet,Woodwork,150,4.7,21,Intermediate
+Faizan T.,Flowers: mini project,Crochet,Accounting,0,4.6,48,Intermediate
+Iqra Z.,Flowers: fix common mistakes,Crochet,Video,0,4.0,36,Intermediate
+Areeba A.,Flowers: advanced techniques,Crochet,Math,250,3.9,20,Advanced
+Areeba K.,Flowers: masterclass,Crochet,Mehndi,200,3.9,45,Advanced
+Iqra B.,Flowers: portfolio coaching,Crochet,Photography,400,4.2,48,Advanced
+Saad S.,Coasters: first steps,Crochet,Gardening,0,4.6,41,Beginner
+Noor K.,Coasters: the basics,Crochet,Mehndi,0,4.7,2,Beginner
+Noor A.,Coasters: guided start,Crochet,Photography,0,4.7,6,Beginner
+Fatima T.,Coasters: practice session,Crochet,Math,150,4.5,25,Intermediate
+Saad B.,Coasters: mini project,Crochet,Accounting,100,4.8,17,Intermediate
+Danish R.,Coasters: fix common mistakes,Crochet,Coding,200,3.8,5,Intermediate
+Faizan T.,Coasters: advanced techniques,Crochet,Stitching,350,4.3,18,Advanced
+Hassan F.,Coasters: masterclass,Crochet,Baking,350,3.9,34,Advanced
+Zoya Z.,Coasters: portfolio coaching,Crochet,Accounting,200,4.8,43,Advanced
+Hira A.,Cardigans: first steps,Crochet,Baking,0,0,0,Beginner
+Hira F.,Cardigans: the basics,Crochet,Music,0,0,0,Beginner
+Saad F.,Cardigans: guided start,Crochet,Woodwork,0,4.4,34,Beginner
+Amna S.,Cardigans: practice session,Crochet,Accounting,200,4.1,36,Intermediate
+Noor K.,Cardigans: mini project,Crochet,Math,50,4.7,43,Intermediate
+Ahmed M.,Cardigans: fix common mistakes,Crochet,Art,100,4.9,59,Intermediate
+Zoya F.,Cardigans: advanced techniques,Crochet,Science,400,4.5,39,Advanced
+Noor A.,Cardigans: masterclass,Crochet,Repairs,400,4.9,33,Advanced
+Kashif T.,Cardigans: portfolio coaching,Crochet,Woodwork,400,4.5,45,Advanced
+Noor S.,Mobile screens: first steps,Repairs,Crochet,0,0,0,Beginner
+Amna M.,Mobile screens: the basics,Repairs,Science,0,5.0,53,Beginner
+Kashif A.,Mobile screens: guided start,Repairs,Video,0,4.4,41,Beginner
+Amna M.,Mobile screens: practice session,Repairs,Baking,0,4.1,36,Intermediate
+Hassan S.,Mobile screens: mini project,Repairs,Math,100,4.8,41,Intermediate
+Zoya Z.,Mobile screens: fix common mistakes,Repairs,Calligraphy,150,4.4,59,Intermediate
+Kashif H.,Mobile screens: advanced techniques,Repairs,Data,350,4.3,22,Advanced
+Rida M.,Mobile screens: masterclass,Repairs,Crochet,300,4.0,7,Advanced
+Danish H.,Mobile screens: portfolio coaching,Repairs,Baking,300,4.1,58,Advanced
+Ali R.,Laptop cleanup: first steps,Repairs,Cooking,0,4.1,21,Beginner
+Rida R.,Laptop cleanup: the basics,Repairs,Calligraphy,0,0,0,Beginner
+Faizan R.,Laptop cleanup: guided start,Repairs,Public Speaking,0,4.7,58,Beginner
+Taha S.,Laptop cleanup: practice session,Repairs,Gardening,200,4.4,36,Intermediate
+Ahmed B.,Laptop cleanup: mini project,Repairs,Gardening,100,4.9,25,Intermediate
+Rida A.,Laptop cleanup: fix common mistakes,Repairs,Woodwork,100,4.7,11,Intermediate
+Taha H.,Laptop cleanup: advanced techniques,Repairs,Cooking,300,4.2,55,Advanced
+Umar M.,Laptop cleanup: masterclass,Repairs,Design,350,4.5,38,Advanced
+Shahzaib B.,Laptop cleanup: portfolio coaching,Repairs,Woodwork,250,4.9,24,Advanced
+Noor K.,Bike maintenance: first steps,Repairs,Study,0,4.0,21,Beginner
+Laiba B.,Bike maintenance: the basics,Repairs,Gardening,0,4.5,1,Beginner
+Noor H.,Bike maintenance: guided start,Repairs,Writing,0,3.9,46,Beginner
+Areeba T.,Bike maintenance: practice session,Repairs,Cooking,100,4.9,13,Intermediate
+Ali B.,Bike maintenance: mini project,Repairs,Math,100,4.1,34,Intermediate
+Fatima B.,Bike maintenance: fix common mistakes,Repairs,Science,150,4.5,41,Intermediate
+Amna Z.,Bike maintenance: advanced techniques,Repairs,Cooking,400,4.9,60,Advanced
+Areeba A.,Bike maintenance: masterclass,Repairs,Calligraphy,150,4.1,22,Advanced
+Laiba A.,Bike maintenance: portfolio coaching,Repairs,Baking,250,4.5,3,Advanced
+Zoya B.,Home wiring safety: first steps,Repairs,Public Speaking,0,4.9,33,Beginner
+Faizan K.,Home wiring safety: the basics,Repairs,Photography,0,3.9,4,Beginner
+Zoya S.,Home wiring safety: guided start,Repairs,Accounting,0,4.1,4,Beginner
+Faizan K.,Home wiring safety: practice session,Repairs,Writing,50,4.2,59,Intermediate
+Iqra R.,Home wiring safety: mini project,Repairs,Public Speaking,200,4.5,30,Intermediate
+Ali T.,Home wiring safety: fix common mistakes,Repairs,Math,50,4.8,5,Intermediate
+Zoya M.,Home wiring safety: advanced techniques,Repairs,Stitching,150,4.3,9,Advanced
+Areeba H.,Home wiring safety: masterclass,Repairs,Design,350,4.6,18,Advanced
+Saad F.,Home wiring safety: portfolio coaching,Repairs,Cooking,400,4.3,34,Advanced
+Taha A.,Plumbing basics: first steps,Repairs,Chess,0,3.8,37,Beginner
+Fatima M.,Plumbing basics: the basics,Repairs,Design,0,3.9,54,Beginner
+Hira H.,Plumbing basics: guided start,Repairs,Science,0,3.9,16,Beginner
+Hassan H.,Plumbing basics: practice session,Repairs,Video,100,4.1,13,Intermediate
+Laiba B.,Plumbing basics: mini project,Repairs,Mehndi,0,4.3,28,Intermediate
+Taha R.,Plumbing basics: fix common mistakes,Repairs,Marketing,100,4.6,59,Intermediate
+Zoya F.,Plumbing basics: advanced techniques,Repairs,Math,250,3.9,24,Advanced
+Zoya T.,Plumbing basics: masterclass,Repairs,Marketing,400,3.9,6,Advanced
+Fatima F.,Plumbing basics: portfolio coaching,Repairs,Language,400,4.5,15,Advanced
+Areeba S.,Fan servicing: first steps,Repairs,Marketing,0,4.3,48,Beginner
+Shahzaib R.,Fan servicing: the basics,Repairs,Marketing,0,4.0,8,Beginner
+Maryam T.,Fan servicing: guided start,Repairs,Video,0,4.9,29,Beginner
+Noor M.,Fan servicing: practice session,Repairs,Baking,150,4.5,10,Intermediate
+Hira S.,Fan servicing: mini project,Repairs,Crochet,200,4.8,15,Intermediate
+Kashif R.,Fan servicing: fix common mistakes,Repairs,Math,100,4.6,32,Intermediate
+Hira M.,Fan servicing: advanced techniques,Repairs,Data,200,5.0,13,Advanced
+Maryam B.,Fan servicing: masterclass,Repairs,Marketing,150,4.0,4,Advanced
+Zoya A.,Fan servicing: portfolio coaching,Repairs,Music,300,3.9,40,Advanced
+Rida R.,PC building: first steps,Repairs,Embroidery,0,3.8,2,Beginner
+Saad H.,PC building: the basics,Repairs,Chess,0,4.8,33,Beginner
+Noor H.,PC building: guided start,Repairs,Photography,0,4.6,26,Beginner
+Iqra H.,PC building: practice session,Repairs,Chess,50,4.9,34,Intermediate
+Rida A.,PC building: mini project,Repairs,Coding,50,4.6,20,Intermediate
+Umar A.,PC building: fix common mistakes,Repairs,Chess,0,5.0,39,Intermediate
+Areeba S.,PC building: advanced techniques,Repairs,Photography,350,5.0,53,Advanced
+Shahzaib S.,PC building: masterclass,Repairs,Study,150,4.5,58,Advanced
+Zoya M.,PC building: portfolio coaching,Repairs,Science,200,4.1,53,Advanced
+Faizan S.,Furniture fixing: first steps,Repairs,Design,0,4.1,58,Beginner
+Fatima A.,Furniture fixing: the basics,Repairs,Language,0,4.7,57,Beginner
+Zoya A.,Furniture fixing: guided start,Repairs,Writing,0,4.3,4,Beginner
+Kashif B.,Furniture fixing: practice session,Repairs,Accounting,0,4.9,50,Intermediate
+Amna B.,Furniture fixing: mini project,Repairs,Pottery,100,0,0,Intermediate
+Rida H.,Furniture fixing: fix common mistakes,Repairs,Music,150,4.8,53,Intermediate
+Noor Z.,Furniture fixing: advanced techniques,Repairs,Design,150,4.6,43,Advanced
+Laiba Z.,Furniture fixing: masterclass,Repairs,Stitching,350,5.0,26,Advanced
+Ali B.,Furniture fixing: portfolio coaching,Repairs,Stitching,400,4.7,59,Advanced
+Taha M.,Running form: first steps,Fitness,Mehndi,0,4.3,14,Beginner
+Ahmed M.,Running form: the basics,Fitness,Art,0,4.6,55,Beginner
+Kashif H.,Running form: guided start,Fitness,Crochet,0,4.2,32,Beginner
+Danish M.,Running form: practice session,Fitness,Art,0,4.0,49,Intermediate
+Hira K.,Running form: mini project,Fitness,Coding,100,4.8,44,Intermediate
+Laiba H.,Running form: fix common mistakes,Fitness,Art,200,4.9,24,Intermediate
+Hassan B.,Running form: advanced techniques,Fitness,Video,300,4.2,4,Advanced
+Ahmed B.,Running form: masterclass,Fitness,Repairs,150,4.6,31,Advanced
+Ahmed F.,Running form: portfolio coaching,Fitness,Data,150,4.9,13,Advanced
+Hira Z.,Yoga: first steps,Fitness,Science,0,4.3,33,Beginner
+Iqra M.,Yoga: the basics,Fitness,Study,0,4.6,15,Beginner
+Zoya F.,Yoga: guided start,Fitness,Gardening,0,4.1,21,Beginner
+Ahmed K.,Yoga: practice session,Fitness,Embroidery,150,4.4,29,Intermediate
+Laiba Z.,Yoga: mini project,Fitness,Science,100,4.7,19,Intermediate
+Ali T.,Yoga: fix common mistakes,Fitness,Accounting,150,4.7,23,Intermediate
+Hira F.,Yoga: advanced techniques,Fitness,Woodwork,150,3.8,7,Advanced
+Ali T.,Yoga: masterclass,Fitness,Cooking,300,4.2,10,Advanced
+Ali K.,Yoga: portfolio coaching,Fitness,Makeup,200,4.1,30,Advanced
+Saad R.,Stretching: first steps,Fitness,Cooking,0,4.2,20,Beginner
+Saad A.,Stretching: the basics,Fitness,Writing,0,4.8,20,Beginner
+Shahzaib S.,Stretching: guided start,Fitness,Makeup,0,3.8,47,Beginner
+Kashif S.,Stretching: practice session,Fitness,Makeup,50,4.0,5,Intermediate
+Saad B.,Stretching: mini project,Fitness,Writing,100,4.3,57,Intermediate
+Noor F.,Stretching: fix common mistakes,Fitness,Public Speaking,0,0,0,Intermediate
+Danish Z.,Stretching: advanced techniques,Fitness,Public Speaking,350,4.8,43,Advanced
+Ali H.,Stretching: masterclass,Fitness,Data,350,4.5,4,Advanced
+Umar F.,Stretching: portfolio coaching,Fitness,Gardening,250,4.2,4,Advanced
+Laiba R.,Bodyweight training: first steps,Fitness,Cooking,0,4.9,12,Beginner
+Amna Z.,Bodyweight training: the basics,Fitness,Video,0,4.6,16,Beginner
+Iqra R.,Bodyweight training: guided start,Fitness,Art,0,3.9,14,Beginner
+Taha F.,Bodyweight training: practice session,Fitness,Woodwork,150,4.1,11,Intermediate
+Saad T.,Bodyweight training: mini project,Fitness,Chess,200,4.8,42,Intermediate
+Faizan F.,Bodyweight training: fix common mistakes,Fitness,Embroidery,50,4.1,31,Intermediate
+Hassan S.,Bodyweight training: advanced techniques,Fitness,Photography,200,4.6,25,Advanced
+Hassan H.,Bodyweight training: masterclass,Fitness,Language,250,4.5,41,Advanced
+Ali B.,Bodyweight training: portfolio coaching,Fitness,Science,350,4.5,1,Advanced
+Hassan B.,Cricket batting: first steps,Fitness,Chess,0,4.2,38,Beginner
+Laiba R.,Cricket batting: the basics,Fitness,Writing,0,5.0,59,Beginner
+Amna Z.,Cricket batting: guided start,Fitness,Art,0,4.5,23,Beginner
+Faizan A.,Cricket batting: practice session,Fitness,Calligraphy,200,4.7,10,Intermediate
+Laiba R.,Cricket batting: mini project,Fitness,Gardening,50,4.9,10,Intermediate
+Kashif H.,Cricket batting: fix common mistakes,Fitness,Repairs,100,4.7,50,Intermediate
+Areeba R.,Cricket batting: advanced techniques,Fitness,Crochet,300,4.1,50,Advanced
+Iqra S.,Cricket batting: masterclass,Fitness,Crochet,250,4.9,27,Advanced
+Fatima T.,Cricket batting: portfolio coaching,Fitness,Design,300,4.6,31,Advanced
+Faizan K.,Football drills: first steps,Fitness,Calligraphy,0,3.9,10,Beginner
+Hassan B.,Football drills: the basics,Fitness,Pottery,0,4.0,30,Beginner
+Fatima S.,Football drills: guided start,Fitness,Writing,0,4.1,28,Beginner
+Shahzaib F.,Football drills: practice session,Fitness,Gardening,100,3.8,24,Intermediate
+Fatima K.,Football drills: mini project,Fitness,Study,150,4.2,5,Intermediate
+Areeba S.,Football drills: fix common mistakes,Fitness,Public Speaking,100,4.8,20,Intermediate
+Saad H.,Football drills: advanced techniques,Fitness,Pottery,150,4.2,9,Advanced
+Amna F.,Football drills: masterclass,Fitness,Science,300,4.3,21,Advanced
+Ahmed Z.,Football drills: portfolio coaching,Fitness,Public Speaking,350,4.8,33,Advanced
+Noor A.,Badminton: first steps,Fitness,Repairs,0,4.9,15,Beginner
+Laiba Z.,Badminton: the basics,Fitness,Language,0,4.9,34,Beginner
+Fatima R.,Badminton: guided start,Fitness,Freelancing,0,4.4,19,Beginner
+Rida M.,Badminton: practice session,Fitness,Embroidery,100,4.1,58,Intermediate
+Kashif K.,Badminton: mini project,Fitness,Stitching,50,4.4,14,Intermediate
+Danish S.,Badminton: fix common mistakes,Fitness,Accounting,150,4.8,7,Intermediate
+Iqra B.,Badminton: advanced techniques,Fitness,Video,300,4.7,32,Advanced
+Kashif H.,Badminton: masterclass,Fitness,Marketing,150,3.9,22,Advanced
+Iqra F.,Badminton: portfolio coaching,Fitness,Marketing,300,4.0,23,Advanced
+Taha H.,Swimming: first steps,Fitness,Science,0,4.4,53,Beginner
+Saad H.,Swimming: the basics,Fitness,Marketing,0,4.1,38,Beginner
+Umar R.,Swimming: guided start,Fitness,Cooking,0,0,0,Beginner
+Hira T.,Swimming: practice session,Fitness,Woodwork,200,4.5,58,Intermediate
+Shahzaib A.,Swimming: mini project,Fitness,Cooking,0,4.8,18,Intermediate
+Hira F.,Swimming: fix common mistakes,Fitness,Public Speaking,50,4.4,58,Intermediate
+Saad S.,Swimming: advanced techniques,Fitness,Design,350,4.0,29,Advanced
+Faizan M.,Swimming: masterclass,Fitness,Calligraphy,400,4.1,50,Advanced
+Noor S.,Swimming: portfolio coaching,Fitness,Language,150,4.1,59,Advanced
+Zoya F.,Openings: first steps,Chess,Cooking,0,4.7,16,Beginner
+Umar F.,Openings: the basics,Chess,Baking,0,4.4,55,Beginner
+Zoya F.,Openings: guided start,Chess,Video,0,4.2,13,Beginner
+Amna F.,Openings: practice session,Chess,Stitching,100,4.0,33,Intermediate
+Shahzaib S.,Openings: mini project,Chess,Video,100,0,0,Intermediate
+Hassan R.,Openings: fix common mistakes,Chess,Stitching,0,4.1,48,Intermediate
+Hira A.,Openings: advanced techniques,Chess,Mehndi,150,3.9,14,Advanced
+Amna T.,Openings: masterclass,Chess,Photography,150,3.9,49,Advanced
+Rida F.,Openings: portfolio coaching,Chess,Math,400,4.4,2,Advanced
+Laiba S.,Endgames: first steps,Chess,Data,0,4.2,30,Beginner
+Noor B.,Endgames: the basics,Chess,Video,0,4.3,53,Beginner
+Ahmed H.,Endgames: guided start,Chess,Cooking,0,4.5,21,Beginner
+Noor M.,Endgames: practice session,Chess,Video,150,4.6,3,Intermediate
+Shahzaib S.,Endgames: mini project,Chess,Video,100,4.1,15,Intermediate
+Ali Z.,Endgames: fix common mistakes,Chess,Study,200,4.5,8,Intermediate
+Ali B.,Endgames: advanced techniques,Chess,Stitching,400,0,0,Advanced
+Iqra H.,Endgames: masterclass,Chess,Woodwork,250,4.9,36,Advanced
+Noor H.,Endgames: portfolio coaching,Chess,Math,150,5.0,50,Advanced
+Ali F.,Tactics: first steps,Chess,Public Speaking,0,4.0,53,Beginner
+Rida T.,Tactics: the basics,Chess,Coding,0,3.9,26,Beginner
+Taha A.,Tactics: guided start,Chess,Language,0,4.7,14,Beginner
+Amna T.,Tactics: practice session,Chess,Music,100,4.2,16,Intermediate
+Hira B.,Tactics: mini project,Chess,Science,0,4.3,37,Intermediate
+Areeba S.,Tactics: fix common mistakes,Chess,Science,0,4.3,23,Intermediate
+Areeba F.,Tactics: advanced techniques,Chess,Coding,350,4.5,40,Advanced
+Kashif A.,Tactics: masterclass,Chess,Crochet,250,4.0,37,Advanced
+Noor T.,Tactics: portfolio coaching,Chess,Public Speaking,350,4.4,16,Advanced
+Zoya B.,Middlegame: first steps,Chess,Calligraphy,0,3.9,55,Beginner
+Rida A.,Middlegame: the basics,Chess,Math,0,4.8,8,Beginner
+Kashif H.,Middlegame: guided start,Chess,Photography,0,4.2,24,Beginner
+Maryam M.,Middlegame: practice session,Chess,Baking,50,4.2,53,Intermediate
+Shahzaib A.,Middlegame: mini project,Chess,Design,150,4.8,40,Intermediate
+Noor Z.,Middlegame: fix common mistakes,Chess,Gardening,200,4.1,19,Intermediate
+Amna M.,Middlegame: advanced techniques,Chess,Baking,250,4.7,10,Advanced
+Laiba B.,Middlegame: masterclass,Chess,Video,400,4.1,29,Advanced
+Ahmed K.,Middlegame: portfolio coaching,Chess,Freelancing,250,4.6,54,Advanced
+Kashif T.,Blitz play: first steps,Chess,Crochet,0,4.9,31,Beginner
+Ali T.,Blitz play: the basics,Chess,Photography,0,4.1,30,Beginner
+Ahmed S.,Blitz play: guided start,Chess,Music,0,3.8,29,Beginner
+Hassan Z.,Blitz play: practice session,Chess,Design,100,4.4,12,Intermediate
+Hira F.,Blitz play: mini project,Chess,Language,100,4.3,22,Intermediate
+Amna Z.,Blitz play: fix common mistakes,Chess,Video,100,4.6,44,Intermediate
+Ahmed R.,Blitz play: advanced techniques,Chess,Gardening,350,4.4,2,Advanced
+Saad A.,Blitz play: masterclass,Chess,Photography,150,3.9,38,Advanced
+Taha H.,Blitz play: portfolio coaching,Chess,Crochet,150,4.8,34,Advanced
+Hassan K.,Game review: first steps,Chess,Gardening,0,5.0,55,Beginner
+Noor F.,Game review: the basics,Chess,Stitching,0,4.8,26,Beginner
+Fatima A.,Game review: guided start,Chess,Video,0,3.9,45,Beginner
+Shahzaib S.,Game review: practice session,Chess,Pottery,150,4.9,54,Intermediate
+Noor F.,Game review: mini project,Chess,Fitness,150,4.2,36,Intermediate
+Zoya A.,Game review: fix common mistakes,Chess,Pottery,50,4.6,57,Intermediate
+Saad B.,Game review: advanced techniques,Chess,Language,400,4.7,13,Advanced
+Amna M.,Game review: masterclass,Chess,Marketing,350,5.0,34,Advanced
+Taha T.,Game review: portfolio coaching,Chess,Repairs,250,4.9,45,Advanced
+Faizan M.,Checkmate patterns: first steps,Chess,Cooking,0,4.6,31,Beginner
+Hira S.,Checkmate patterns: the basics,Chess,Science,0,4.1,45,Beginner
+Maryam T.,Checkmate patterns: guided start,Chess,Baking,0,4.0,26,Beginner
+Fatima R.,Checkmate patterns: practice session,Chess,Language,100,4.7,30,Intermediate
+Iqra K.,Checkmate patterns: mini project,Chess,Video,100,3.9,3,Intermediate
+Noor A.,Checkmate patterns: fix common mistakes,Chess,Crochet,100,4.9,9,Intermediate
+Danish T.,Checkmate patterns: advanced techniques,Chess,Science,300,4.0,30,Advanced
+Saad K.,Checkmate patterns: masterclass,Chess,Calligraphy,400,4.8,30,Advanced
+Rida S.,Checkmate patterns: portfolio coaching,Chess,Marketing,350,4.0,52,Advanced
+Faizan A.,Tournament prep: first steps,Chess,Makeup,0,4.2,60,Beginner
+Iqra T.,Tournament prep: the basics,Chess,Language,0,4.6,2,Beginner
+Kashif H.,Tournament prep: guided start,Chess,Calligraphy,0,4.3,10,Beginner
+Taha Z.,Tournament prep: practice session,Chess,Repairs,0,4.6,41,Intermediate
+Faizan H.,Tournament prep: mini project,Chess,Cooking,100,3.8,53,Intermediate
+Faizan B.,Tournament prep: fix common mistakes,Chess,Fitness,100,4.9,23,Intermediate
+Kashif R.,Tournament prep: advanced techniques,Chess,Math,400,4.4,17,Advanced
+Ahmed M.,Tournament prep: masterclass,Chess,Language,300,4.6,4,Advanced
+Kashif K.,Tournament prep: portfolio coaching,Chess,Data,350,4.1,3,Advanced
+Ahmed M.,Bookkeeping: first steps,Accounting,Design,0,4.9,42,Beginner
+Noor K.,Bookkeeping: the basics,Accounting,Public Speaking,0,4.4,57,Beginner
+Umar M.,Bookkeeping: guided start,Accounting,Calligraphy,0,3.9,6,Beginner
+Zoya H.,Bookkeeping: practice session,Accounting,Photography,150,4.9,7,Intermediate
+Shahzaib H.,Bookkeeping: mini project,Accounting,Language,0,4.6,46,Intermediate
+Danish R.,Bookkeeping: fix common mistakes,Accounting,Art,200,4.2,41,Intermediate
+Fatima T.,Bookkeeping: advanced techniques,Accounting,Mehndi,250,4.1,33,Advanced
+Laiba B.,Bookkeeping: masterclass,Accounting,Marketing,350,3.9,41,Advanced
+Rida S.,Bookkeeping: portfolio coaching,Accounting,Design,400,4.0,23,Advanced
+Danish A.,QuickBooks: first steps,Accounting,Mehndi,0,4.5,40,Beginner
+Rida F.,QuickBooks: the basics,Accounting,Study,0,4.7,47,Beginner
+Saad M.,QuickBooks: guided start,Accounting,Crochet,0,4.0,23,Beginner
+Faizan F.,QuickBooks: practice session,Accounting,Woodwork,100,4.2,52,Intermediate
+Danish K.,QuickBooks: mini project,Accounting,Marketing,100,5.0,30,Intermediate
+Ahmed S.,QuickBooks: fix common mistakes,Accounting,Mehndi,0,4.7,3,Intermediate
+Taha M.,QuickBooks: advanced techniques,Accounting,Music,350,4.2,60,Advanced
+Danish S.,QuickBooks: masterclass,Accounting,Math,150,4.4,34,Advanced
+Rida S.,QuickBooks: portfolio coaching,Accounting,Study,350,4.0,17,Advanced
+Rida B.,Tax basics: first steps,Accounting,Chess,0,4.3,33,Beginner
+Ahmed R.,Tax basics: the basics,Accounting,Pottery,0,4.0,2,Beginner
+Ahmed T.,Tax basics: guided start,Accounting,Study,0,4.8,56,Beginner
+Umar S.,Tax basics: practice session,Accounting,Art,150,4.7,26,Intermediate
+Rida K.,Tax basics: mini project,Accounting,Coding,100,4.9,25,Intermediate
+Saad T.,Tax basics: fix common mistakes,Accounting,Photography,50,4.0,45,Intermediate
+Fatima M.,Tax basics: advanced techniques,Accounting,Stitching,250,4.9,2,Advanced
+Areeba H.,Tax basics: masterclass,Accounting,Mehndi,250,4.4,58,Advanced
+Kashif R.,Tax basics: portfolio coaching,Accounting,Freelancing,150,4.6,17,Advanced
+Hira S.,Financial statements: first steps,Accounting,Science,0,4.5,18,Beginner
+Shahzaib R.,Financial statements: the basics,Accounting,Art,0,3.9,45,Beginner
+Kashif F.,Financial statements: guided start,Accounting,Photography,0,4.0,7,Beginner
+Noor H.,Financial statements: practice session,Accounting,Data,50,4.1,56,Intermediate
+Taha S.,Financial statements: mini project,Accounting,Study,50,4.6,53,Intermediate
+Iqra B.,Financial statements: fix common mistakes,Accounting,Chess,200,3.9,37,Intermediate
+Shahzaib T.,Financial statements: advanced techniques,Accounting,Gardening,300,4.7,27,Advanced
+Fatima B.,Financial statements: masterclass,Accounting,Freelancing,250,3.9,30,Advanced
+Hassan M.,Financial statements: portfolio coaching,Accounting,Calligraphy,300,4.2,49,Advanced
+Iqra A.,Budgeting: first steps,Accounting,Embroidery,0,4.8,32,Beginner
+Rida H.,Budgeting: the basics,Accounting,Photography,0,5.0,4,Beginner
+Zoya F.,Budgeting: guided start,Accounting,Data,0,4.3,55,Beginner
+Fatima K.,Budgeting: practice session,Accounting,Public Speaking,50,4.1,12,Intermediate
+Saad R.,Budgeting: mini project,Accounting,Science,100,4.0,27,Intermediate
+Iqra H.,Budgeting: fix common mistakes,Accounting,Video,150,4.1,31,Intermediate
+Laiba K.,Budgeting: advanced techniques,Accounting,Data,300,4.5,36,Advanced
+Hassan H.,Budgeting: masterclass,Accounting,Data,250,4.6,2,Advanced
+Noor A.,Budgeting: portfolio coaching,Accounting,Language,350,4.0,49,Advanced
+Rida H.,Payroll: first steps,Accounting,Music,0,4.0,59,Beginner
+Danish A.,Payroll: the basics,Accounting,Baking,0,4.1,19,Beginner
+Ahmed T.,Payroll: guided start,Accounting,Language,0,5.0,8,Beginner
+Fatima B.,Payroll: practice session,Accounting,Writing,150,4.4,31,Intermediate
+Faizan A.,Payroll: mini project,Accounting,Art,100,4.6,45,Intermediate
+Amna Z.,Payroll: fix common mistakes,Accounting,Pottery,150,4.2,2,Intermediate
+Taha R.,Payroll: advanced techniques,Accounting,Public Speaking,250,3.9,60,Advanced
+Faizan A.,Payroll: masterclass,Accounting,Study,400,4.7,12,Advanced
+Rida A.,Payroll: portfolio coaching,Accounting,Music,200,3.8,36,Advanced
+Hira Z.,Cost accounting: first steps,Accounting,Video,0,5.0,10,Beginner
+Areeba T.,Cost accounting: the basics,Accounting,Stitching,0,3.8,42,Beginner
+Kashif A.,Cost accounting: guided start,Accounting,Embroidery,0,4.8,50,Beginner
+Danish B.,Cost accounting: practice session,Accounting,Music,100,4.8,5,Intermediate
+Zoya H.,Cost accounting: mini project,Accounting,Coding,150,4.6,37,Intermediate
+Kashif Z.,Cost accounting: fix common mistakes,Accounting,Language,50,4.7,24,Intermediate
+Zoya A.,Cost accounting: advanced techniques,Accounting,Music,350,4.2,18,Advanced
+Laiba T.,Cost accounting: masterclass,Accounting,Public Speaking,350,4.1,52,Advanced
+Ahmed B.,Cost accounting: portfolio coaching,Accounting,Study,300,4.2,58,Advanced
+Ali S.,Auditing: first steps,Accounting,Data,0,4.5,52,Beginner
+Zoya R.,Auditing: the basics,Accounting,Calligraphy,0,4.8,37,Beginner
+Faizan Z.,Auditing: guided start,Accounting,Woodwork,0,4.1,41,Beginner
+Zoya Z.,Auditing: practice session,Accounting,Video,0,4.4,15,Intermediate
+Ahmed Z.,Auditing: mini project,Accounting,Baking,50,3.9,5,Intermediate
+Areeba Z.,Auditing: fix common mistakes,Accounting,Design,100,4.5,48,Intermediate
+Umar T.,Auditing: advanced techniques,Accounting,Art,400,4.4,32,Advanced
+Umar S.,Auditing: masterclass,Accounting,Freelancing,300,4.7,11,Advanced
+Fatima M.,Auditing: portfolio coaching,Accounting,Video,350,4.5,30,Advanced
+Faizan Z.,Power BI: first steps,Data,Stitching,0,4.2,33,Beginner
+Danish S.,Power BI: the basics,Data,Study,0,4.8,29,Beginner
+Danish M.,Power BI: guided start,Data,Public Speaking,0,4.4,11,Beginner
+Zoya R.,Power BI: practice session,Data,Calligraphy,200,4.8,15,Intermediate
+Ali R.,Power BI: mini project,Data,Music,100,4.1,25,Intermediate
+Kashif M.,Power BI: fix common mistakes,Data,Woodwork,100,4.6,27,Intermediate
+Ali H.,Power BI: advanced techniques,Data,Photography,300,4.1,49,Advanced
+Taha H.,Power BI: masterclass,Data,Language,350,3.9,18,Advanced
+Hassan T.,Power BI: portfolio coaching,Data,Study,250,3.9,9,Advanced
+Rida M.,Tableau: first steps,Data,Stitching,0,4.6,17,Beginner
+Zoya T.,Tableau: the basics,Data,Baking,0,4.8,12,Beginner
+Umar T.,Tableau: guided start,Data,Design,0,4.6,7,Beginner
+Faizan S.,Tableau: practice session,Data,Calligraphy,0,4.5,51,Intermediate
+Shahzaib T.,Tableau: mini project,Data,Stitching,150,4.3,11,Intermediate
+Saad B.,Tableau: fix common mistakes,Data,Writing,0,4.3,45,Intermediate
+Rida T.,Tableau: advanced techniques,Data,Pottery,250,4.7,29,Advanced
+Hassan Z.,Tableau: masterclass,Data,Chess,350,4.3,17,Advanced
+Rida F.,Tableau: portfolio coaching,Data,Stitching,300,4.4,4,Advanced
+Taha A.,Data cleaning: first steps,Data,Mehndi,0,4.7,51,Beginner
+Fatima T.,Data cleaning: the basics,Data,Coding,0,4.8,46,Beginner
+Danish B.,Data cleaning: guided start,Data,Coding,0,4.6,8,Beginner
+Danish K.,Data cleaning: practice session,Data,Design,0,4.6,10,Intermediate
+Noor B.,Data cleaning: mini project,Data,Writing,50,4.4,22,Intermediate
+Umar S.,Data cleaning: fix common mistakes,Data,Fitness,100,5.0,28,Intermediate
+Kashif B.,Data cleaning: advanced techniques,Data,Pottery,150,4.1,10,Advanced
+Taha F.,Data cleaning: masterclass,Data,Embroidery,400,4.2,33,Advanced
+Danish M.,Data cleaning: portfolio coaching,Data,Public Speaking,200,3.8,46,Advanced
+Fatima Z.,Pandas: first steps,Data,Accounting,0,4.2,4,Beginner
+Maryam T.,Pandas: the basics,Data,Photography,0,4.6,23,Beginner
+Amna Z.,Pandas: guided start,Data,Repairs,0,4.9,15,Beginner
+Hira K.,Pandas: practice session,Data,Accounting,100,4.7,8,Intermediate
+Faizan K.,Pandas: mini project,Data,Crochet,0,3.9,9,Intermediate
+Rida S.,Pandas: fix common mistakes,Data,Math,0,4.7,30,Intermediate
+Saad K.,Pandas: advanced techniques,Data,Science,150,4.6,32,Advanced
+Taha H.,Pandas: masterclass,Data,Gardening,300,4.9,13,Advanced
+Ali K.,Pandas: portfolio coaching,Data,Cooking,250,4.5,47,Advanced
+Umar T.,Dashboards: first steps,Data,Marketing,0,0,0,Beginner
+Maryam T.,Dashboards: the basics,Data,Math,0,4.5,30,Beginner
+Taha S.,Dashboards: guided start,Data,Pottery,0,4.0,4,Beginner
+Umar R.,Dashboards: practice session,Data,Pottery,100,3.8,45,Intermediate
+Ahmed T.,Dashboards: mini project,Data,Makeup,100,4.0,15,Intermediate
+Noor Z.,Dashboards: fix common mistakes,Data,Stitching,100,4.7,57,Intermediate
+Shahzaib S.,Dashboards: advanced techniques,Data,Writing,400,4.4,25,Advanced
+Iqra S.,Dashboards: masterclass,Data,Woodwork,200,4.0,60,Advanced
+Iqra B.,Dashboards: portfolio coaching,Data,Writing,250,4.6,44,Advanced
+Rida A.,Surveys: first steps,Data,Gardening,0,4.2,11,Beginner
+Danish M.,Surveys: the basics,Data,Gardening,0,3.9,27,Beginner
+Iqra S.,Surveys: guided start,Data,Accounting,0,4.0,18,Beginner
+Shahzaib R.,Surveys: practice session,Data,Woodwork,100,4.0,51,Intermediate
+Areeba M.,Surveys: mini project,Data,Writing,150,4.3,59,Intermediate
+Ali B.,Surveys: fix common mistakes,Data,Language,150,3.8,22,Intermediate
+Umar B.,Surveys: advanced techniques,Data,Accounting,250,4.8,26,Advanced
+Danish M.,Surveys: masterclass,Data,Accounting,350,4.4,41,Advanced
+Ahmed B.,Surveys: portfolio coaching,Data,Science,150,4.1,46,Advanced
+Noor H.,Charting: first steps,Data,Study,0,4.8,54,Beginner
+Zoya Z.,Charting: the basics,Data,Stitching,0,4.0,51,Beginner
+Kashif B.,Charting: guided start,Data,Design,0,4.5,15,Beginner
+Saad K.,Charting: practice session,Data,Pottery,0,4.7,28,Intermediate
+Noor T.,Charting: mini project,Data,Science,100,5.0,47,Intermediate
+Amna T.,Charting: fix common mistakes,Data,Public Speaking,150,4.1,34,Intermediate
+Areeba M.,Charting: advanced techniques,Data,Freelancing,250,4.9,42,Advanced
+Taha Z.,Charting: masterclass,Data,Writing,400,5.0,7,Advanced
+Shahzaib M.,Charting: portfolio coaching,Data,Chess,150,4.7,18,Advanced
+Hassan B.,Machine learning: first steps,Data,Marketing,0,4.9,22,Beginner
+Shahzaib R.,Machine learning: the basics,Data,Mehndi,0,4.3,36,Beginner
+Laiba S.,Machine learning: guided start,Data,Calligraphy,0,4.1,34,Beginner
+Umar T.,Machine learning: practice session,Data,Woodwork,50,3.8,40,Intermediate
+Fatima A.,Machine learning: mini project,Data,Pottery,50,4.8,8,Intermediate
+Maryam K.,Machine learning: fix common mistakes,Data,Marketing,150,3.9,20,Intermediate
+Rida A.,Machine learning: advanced techniques,Data,Public Speaking,200,4.1,13,Advanced
+Saad B.,Machine learning: masterclass,Data,Writing,300,4.2,36,Advanced
+Umar B.,Machine learning: portfolio coaching,Data,Woodwork,150,4.8,8,Advanced
+Shahzaib A.,Shelves: first steps,Woodwork,Public Speaking,0,4.8,56,Beginner
+Hira Z.,Shelves: the basics,Woodwork,Calligraphy,0,3.9,53,Beginner
+Hassan S.,Shelves: guided start,Woodwork,Coding,0,3.9,25,Beginner
+Saad A.,Shelves: practice session,Woodwork,Science,100,3.9,14,Intermediate
+Saad K.,Shelves: mini project,Woodwork,Makeup,200,4.4,50,Intermediate
+Danish R.,Shelves: fix common mistakes,Woodwork,Data,100,5.0,30,Intermediate
+Shahzaib F.,Shelves: advanced techniques,Woodwork,Coding,400,4.2,44,Advanced
+Rida H.,Shelves: masterclass,Woodwork,Science,350,4.5,49,Advanced
+Faizan T.,Shelves: portfolio coaching,Woodwork,Cooking,400,4.1,48,Advanced
+Danish S.,Wood carving: first steps,Woodwork,Design,0,4.3,33,Beginner
+Saad H.,Wood carving: the basics,Woodwork,Writing,0,4.4,42,Beginner
+Laiba A.,Wood carving: guided start,Woodwork,Gardening,0,4.9,37,Beginner
+Ali T.,Wood carving: practice session,Woodwork,Design,200,4.7,29,Intermediate
+Umar K.,Wood carving: mini project,Woodwork,Art,200,4.2,27,Intermediate
+Kashif K.,Wood carving: fix common mistakes,Woodwork,Gardening,100,5.0,13,Intermediate
+Fatima T.,Wood carving: advanced techniques,Woodwork,Crochet,400,4.4,19,Advanced
+Maryam R.,Wood carving: masterclass,Woodwork,Writing,250,4.9,10,Advanced
+Saad S.,Wood carving: portfolio coaching,Woodwork,Chess,250,4.5,44,Advanced
+Fatima M.,Photo frames: first steps,Woodwork,Gardening,0,4.7,28,Beginner
+Amna T.,Photo frames: the basics,Woodwork,Fitness,0,4.2,26,Beginner
+Fatima F.,Photo frames: guided start,Woodwork,Design,0,3.9,57,Beginner
+Taha S.,Photo frames: practice session,Woodwork,Marketing,100,4.0,21,Intermediate
+Areeba H.,Photo frames: mini project,Woodwork,Baking,200,4.2,42,Intermediate
+Iqra A.,Photo frames: fix common mistakes,Woodwork,Accounting,0,4.8,20,Intermediate
+Maryam K.,Photo frames: advanced techniques,Woodwork,Baking,400,4.6,56,Advanced
+Ali T.,Photo frames: masterclass,Woodwork,Baking,200,0,0,Advanced
+Maryam R.,Photo frames: portfolio coaching,Woodwork,Freelancing,150,5.0,5,Advanced
+Shahzaib Z.,Polishing: first steps,Woodwork,Freelancing,0,3.9,9,Beginner
+Taha F.,Polishing: the basics,Woodwork,Baking,0,4.1,14,Beginner
+Faizan B.,Polishing: guided start,Woodwork,Embroidery,0,4.0,2,Beginner
+Hassan K.,Polishing: practice session,Woodwork,Study,50,5.0,2,Intermediate
+Saad B.,Polishing: mini project,Woodwork,Music,50,4.5,42,Intermediate
+Ali T.,Polishing: fix common mistakes,Woodwork,Calligraphy,100,4.8,6,Intermediate
+Ahmed A.,Polishing: advanced techniques,Woodwork,Video,250,4.5,47,Advanced
+Danish R.,Polishing: masterclass,Woodwork,Cooking,200,4.6,32,Advanced
+Umar F.,Polishing: portfolio coaching,Woodwork,Study,400,4.7,45,Advanced
+Laiba S.,Joinery: first steps,Woodwork,Repairs,0,4.1,2,Beginner
+Faizan A.,Joinery: the basics,Woodwork,Embroidery,0,4.1,48,Beginner
+Fatima S.,Joinery: guided start,Woodwork,Design,0,4.0,30,Beginner
+Rida F.,Joinery: practice session,Woodwork,Freelancing,150,4.3,23,Intermediate
+Rida S.,Joinery: mini project,Woodwork,Fitness,200,5.0,47,Intermediate
+Faizan S.,Joinery: fix common mistakes,Woodwork,Art,0,4.0,12,Intermediate
+Hira K.,Joinery: advanced techniques,Woodwork,Chess,300,4.7,1,Advanced
+Hira T.,Joinery: masterclass,Woodwork,Study,400,3.9,29,Advanced
+Umar R.,Joinery: portfolio coaching,Woodwork,Gardening,200,4.0,47,Advanced
+Shahzaib S.,Small stools: first steps,Woodwork,Freelancing,0,3.9,45,Beginner
+Umar A.,Small stools: the basics,Woodwork,Science,0,4.0,54,Beginner
+Maryam F.,Small stools: guided start,Woodwork,Fitness,0,4.5,54,Beginner
+Shahzaib F.,Small stools: practice session,Woodwork,Chess,150,5.0,48,Intermediate
+Shahzaib F.,Small stools: mini project,Woodwork,Embroidery,150,4.9,36,Intermediate
+Shahzaib K.,Small stools: fix common mistakes,Woodwork,Marketing,100,5.0,45,Intermediate
+Amna B.,Small stools: advanced techniques,Woodwork,Calligraphy,250,4.7,40,Advanced
+Noor T.,Small stools: masterclass,Woodwork,Pottery,150,3.9,40,Advanced
+Hassan B.,Small stools: portfolio coaching,Woodwork,Pottery,300,4.4,46,Advanced
+Umar T.,Wooden toys: first steps,Woodwork,Mehndi,0,4.4,50,Beginner
+Saad F.,Wooden toys: the basics,Woodwork,Baking,0,4.8,51,Beginner
+Fatima T.,Wooden toys: guided start,Woodwork,Stitching,0,4.9,9,Beginner
+Ali B.,Wooden toys: practice session,Woodwork,Art,100,3.9,47,Intermediate
+Taha B.,Wooden toys: mini project,Woodwork,Calligraphy,0,4.5,8,Intermediate
+Hira A.,Wooden toys: fix common mistakes,Woodwork,Writing,100,3.9,33,Intermediate
+Amna A.,Wooden toys: advanced techniques,Woodwork,Language,400,4.5,12,Advanced
+Ahmed Z.,Wooden toys: masterclass,Woodwork,Stitching,400,3.9,23,Advanced
+Faizan A.,Wooden toys: portfolio coaching,Woodwork,Fitness,350,4.3,35,Advanced
+Faizan T.,Fretwork: first steps,Woodwork,Photography,0,4.9,15,Beginner
+Ali Z.,Fretwork: the basics,Woodwork,Gardening,0,4.1,16,Beginner
+Maryam T.,Fretwork: guided start,Woodwork,Math,0,4.3,27,Beginner
+Hassan R.,Fretwork: practice session,Woodwork,Study,150,5.0,25,Intermediate
+Rida Z.,Fretwork: mini project,Woodwork,Fitness,100,4.1,52,Intermediate
+Ali R.,Fretwork: fix common mistakes,Woodwork,Coding,100,4.7,47,Intermediate
+Shahzaib H.,Fretwork: advanced techniques,Woodwork,Design,200,4.5,15,Advanced
+Fatima B.,Fretwork: masterclass,Woodwork,Design,200,4.9,19,Advanced
+Fatima Z.,Fretwork: portfolio coaching,Woodwork,Accounting,150,3.9,6,Advanced
+Zoya A.,Hand building: first steps,Pottery,Coding,0,4.0,38,Beginner
+Noor M.,Hand building: the basics,Pottery,Study,0,3.8,41,Beginner
+Rida R.,Hand building: guided start,Pottery,Public Speaking,0,0,0,Beginner
+Areeba F.,Hand building: practice session,Pottery,Science,150,4.2,43,Intermediate
+Taha M.,Hand building: mini project,Pottery,Fitness,50,4.6,16,Intermediate
+Areeba S.,Hand building: fix common mistakes,Pottery,Public Speaking,100,3.9,60,Intermediate
+Iqra F.,Hand building: advanced techniques,Pottery,Woodwork,150,4.4,36,Advanced
+Kashif Z.,Hand building: masterclass,Pottery,Crochet,350,4.9,56,Advanced
+Zoya S.,Hand building: portfolio coaching,Pottery,Baking,400,3.8,55,Advanced
+Maryam H.,Wheel throwing: first steps,Pottery,Accounting,0,4.8,57,Beginner
+Noor K.,Wheel throwing: the basics,Pottery,Art,0,4.7,25,Beginner
+Rida M.,Wheel throwing: guided start,Pottery,Art,0,4.9,9,Beginner
+Laiba M.,Wheel throwing: practice session,Pottery,Embroidery,50,4.9,33,Intermediate
+Areeba Z.,Wheel throwing: mini project,Pottery,Mehndi,100,4.6,21,Intermediate
+Saad Z.,Wheel throwing: fix common mistakes,Pottery,Gardening,150,4.6,13,Intermediate
+Amna F.,Wheel throwing: advanced techniques,Pottery,Data,150,4.3,11,Advanced
+Shahzaib K.,Wheel throwing: masterclass,Pottery,Baking,150,4.5,52,Advanced
+Noor A.,Wheel throwing: portfolio coaching,Pottery,Math,200,4.7,40,Advanced
+Umar S.,Glazing: first steps,Pottery,Fitness,0,4.3,37,Beginner
+Fatima R.,Glazing: the basics,Pottery,Writing,0,0,0,Beginner
+Noor H.,Glazing: guided start,Pottery,Woodwork,0,4.2,31,Beginner
+Hira M.,Glazing: practice session,Pottery,Marketing,50,4.2,51,Intermediate
+Hira A.,Glazing: mini project,Pottery,Makeup,0,4.4,26,Intermediate
+Shahzaib R.,Glazing: fix common mistakes,Pottery,Math,100,4.4,40,Intermediate
+Fatima T.,Glazing: advanced techniques,Pottery,Public Speaking,150,4.0,44,Advanced
+Danish K.,Glazing: masterclass,Pottery,Marketing,150,4.2,27,Advanced
+Iqra M.,Glazing: portfolio coaching,Pottery,Mehndi,200,4.5,8,Advanced
+Ali H.,Clay painting: first steps,Pottery,Language,0,4.2,21,Beginner
+Noor B.,Clay painting: the basics,Pottery,Embroidery,0,4.6,54,Beginner
+Hira A.,Clay painting: guided start,Pottery,Fitness,0,4.4,56,Beginner
+Umar S.,Clay painting: practice session,Pottery,Baking,50,4.3,11,Intermediate
+Saad B.,Clay painting: mini project,Pottery,Calligraphy,150,4.0,37,Intermediate
+Kashif A.,Clay painting: fix common mistakes,Pottery,Study,200,5.0,59,Intermediate
+Iqra H.,Clay painting: advanced techniques,Pottery,Calligraphy,200,4.6,44,Advanced
+Rida H.,Clay painting: masterclass,Pottery,Writing,350,3.9,60,Advanced
+Ali A.,Clay painting: portfolio coaching,Pottery,Woodwork,400,4.4,60,Advanced
+Shahzaib F.,Planters: first steps,Pottery,Art,0,3.8,8,Beginner
+Iqra H.,Planters: the basics,Pottery,Science,0,4.9,3,Beginner
+Noor M.,Planters: guided start,Pottery,Video,0,4.1,31,Beginner
+Faizan A.,Planters: practice session,Pottery,Makeup,100,4.6,4,Intermediate
+Hira A.,Planters: mini project,Pottery,Public Speaking,150,4.2,38,Intermediate
+Laiba K.,Planters: fix common mistakes,Pottery,Gardening,50,4.4,5,Intermediate
+Umar K.,Planters: advanced techniques,Pottery,Gardening,150,4.1,35,Advanced
+Faizan R.,Planters: masterclass,Pottery,Cooking,250,4.3,39,Advanced
+Fatima M.,Planters: portfolio coaching,Pottery,Fitness,300,3.9,14,Advanced
+Maryam H.,Mugs: first steps,Pottery,Embroidery,0,3.8,24,Beginner
+Iqra F.,Mugs: the basics,Pottery,Mehndi,0,4.4,43,Beginner
+Noor F.,Mugs: guided start,Pottery,Marketing,0,4.9,4,Beginner
+Amna T.,Mugs: practice session,Pottery,Study,100,4.4,17,Intermediate
+Ahmed T.,Mugs: mini project,Pottery,Crochet,100,4.9,6,Intermediate
+Zoya A.,Mugs: fix common mistakes,Pottery,Study,0,4.0,25,Intermediate
+Faizan K.,Mugs: advanced techniques,Pottery,Writing,150,4.0,15,Advanced
+Ali S.,Mugs: masterclass,Pottery,Coding,350,4.4,30,Advanced
+Hassan R.,Mugs: portfolio coaching,Pottery,Freelancing,350,4.5,56,Advanced
+Faizan H.,Tiles: first steps,Pottery,Accounting,0,4.8,21,Beginner
+Saad R.,Tiles: the basics,Pottery,Video,0,4.0,50,Beginner
+Noor K.,Tiles: guided start,Pottery,Art,0,4.7,7,Beginner
+Amna A.,Tiles: practice session,Pottery,Writing,200,4.1,48,Intermediate
+Noor T.,Tiles: mini project,Pottery,Repairs,200,4.5,3,Intermediate
+Noor Z.,Tiles: fix common mistakes,Pottery,Public Speaking,200,4.6,55,Intermediate
+Maryam A.,Tiles: advanced techniques,Pottery,Photography,250,4.0,24,Advanced
+Amna K.,Tiles: masterclass,Pottery,Fitness,400,4.1,30,Advanced
+Kashif F.,Tiles: portfolio coaching,Pottery,Mehndi,300,5.0,39,Advanced
+Umar F.,Sculpting: first steps,Pottery,Art,0,4.9,32,Beginner
+Amna Z.,Sculpting: the basics,Pottery,Accounting,0,3.9,17,Beginner
+Laiba S.,Sculpting: guided start,Pottery,Mehndi,0,3.8,13,Beginner
+Noor F.,Sculpting: practice session,Pottery,Stitching,50,4.1,44,Intermediate
+Laiba M.,Sculpting: mini project,Pottery,Crochet,50,4.2,17,Intermediate
+Iqra Z.,Sculpting: fix common mistakes,Pottery,Makeup,50,3.9,48,Intermediate
+Kashif T.,Sculpting: advanced techniques,Pottery,Fitness,400,4.2,45,Advanced
+Ali H.,Sculpting: masterclass,Pottery,Marketing,300,4.6,22,Advanced
+Taha S.,Sculpting: portfolio coaching,Pottery,Science,150,4.3,31,Advanced
